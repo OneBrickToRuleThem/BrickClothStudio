@@ -4,17 +4,17 @@
   Name: Short Cape (LEGO 99464)
   ID: cape-ldraw-99464-short
   Category: cape
-  Size: 35.744 x 28.275 mm
+  Size: 35.731 x 28.323 mm
   Source: https://library.ldraw.org/library/official/parts/99464.dat
   Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Retrieved: 2026-12-17
-  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.071 mm); near-circular holes replaced by fitted circles
   LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="35.744mm" height="28.275mm" viewBox="0 0 35.744 28.275" data-catalog-id="cape-ldraw-99464-short">
+<svg xmlns="http://www.w3.org/2000/svg" width="35.731mm" height="28.323mm" viewBox="0 0 35.731 28.323" data-catalog-id="cape-ldraw-99464-short">
   <title>Short Cape (LEGO 99464)</title>
-  <path id="outline" class="outline" d="M 11.512,0.003 L 14.781,0.003 L 15.597,0.388 L 16.187,1.047 L 17.013,1.397 L 17.784,1.425 L 17.869,1.466 L 17.869,9.734 L 17.187,9.928 L 16.659,10.45 L 16.447,11.188 L 16.659,11.95 L 17.187,12.472 L 17.859,12.65 L 18.572,12.462 L 19.109,11.925 L 19.297,11.263 L 19.294,11.116 L 19.109,10.475 L 18.572,9.938 L 17.963,9.772 L 17.897,9.712 L 17.9,1.466 L 17.984,1.425 L 18.756,1.397 L 19.456,1.097 L 19.684,0.925 L 20.147,0.388 L 20.984,0 L 24.231,0.003 L 25.256,0.203 L 26.359,0.875 L 27.309,1.95 L 28.084,3.125 L 28.819,4.466 L 29.569,6.016 L 31.444,10.816 L 33.219,15.691 L 33.894,17.966 L 34.844,21.516 L 35.744,25.366 L 35.731,25.472 L 32.381,26.447 L 29.756,27.047 L 26.856,27.572 L 24.159,27.95 L 21.434,28.2 L 17.109,28.275 L 14.309,28.2 L 11.609,27.95 L 8.887,27.572 L 5.887,27.022 L 3.262,26.422 L 0,25.459 L 0.975,21.266 L 1.825,18.091 L 2.5,15.816 L 4.35,10.716 L 6.275,5.816 L 6.95,4.441 L 7.684,3.1 L 8.484,1.9 L 9.259,1.025 L 9.497,0.787 L 10.487,0.203 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="12.884" cy="5.313" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="22.884" cy="5.313" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path id="outline" class="outline" d="M17.869 1.523L17.869 9.791C15.61 10.402 16.459 12.718 17.875 12.688 19.285 12.659 19.786 10.725 18.566 10.011 18.378 9.901 18.104 9.843 17.897 9.769L17.9 1.523C20.015 1.275 19.326 0.752 20.818 0.129 21.418-0.121 24.571 0.029 25.224 0.262 27.365 1.026 29.022 4.673 29.799 6.662 31.852 11.92 33.768 16.972 35.057 22.486 35.293 23.494 35.579 24.507 35.731 25.529 22.988 29.238 12.741 29.275 0 25.516 0.751 22.286 1.462 19.023 2.503 15.869 3.469 12.945 4.624 10.075 5.75 7.21 6.63 4.968 8.106 1.337 10.432 0.297 11.038 0.026 14.37-0.114 14.95 0.135 16.47 0.786 15.676 1.265 17.869 1.523Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="12.884" cy="5.37" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="22.884" cy="5.37" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
 </svg>

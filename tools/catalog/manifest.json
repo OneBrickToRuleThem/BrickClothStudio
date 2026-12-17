@@ -11,7 +11,7 @@
     { "kind": "ldraw", "part": "42450", "id": "cape-ldraw-42450-pointed-collar", "category": "cape", "name": "Cape with Pointed Ends and Collar (LEGO 42450 / BL 43906, Dracula)", "rotate": 180, "notes": "Double-ended: the upper half folds over as a pointed collar." },
     { "kind": "ldraw", "part": "20551", "id": "cape-ldraw-20551-high-collar", "category": "cape", "name": "High Rounded Collar (LEGO 20551)", "rotate": 180 },
     { "kind": "ldraw", "part": "21490", "id": "cape-ldraw-21490-friends-hearts", "category": "cape", "name": "Friends Short Cape with Heart Holes (LEGO 21490)", "rotate": 180, "notes": "Sized for mini-doll (Friends) figures. Heart-shaped decorative holes are emitted as cutout paths." },
-    { "kind": "ldraw", "part": "u9490", "id": "cape-ldraw-u9490-tattered-pixelated", "category": "cape", "name": "Tattered Pixelated Cape (BL 35904, Minecraft)", "rotate": 180 },
+    { "kind": "ldraw", "part": "u9490", "id": "cape-ldraw-u9490-tattered-pixelated", "category": "cape", "name": "Tattered Pixelated Cape (BL 35904, Minecraft)", "rotate": 180, "smooth": false },
     { "kind": "ldraw", "part": "103435", "id": "cape-ldraw-103435-asymmetric-4-points", "category": "cape", "name": "Asymmetrical Cape, 4 Points (LEGO 103435, DREAMZzz/Dune)", "rotate": 180, "unofficial": true },
     { "kind": "ldraw", "part": "71941", "id": "cape-ldraw-71941-5-points-triangular", "category": "cape", "name": "Cape with 5 Points, Triangular (LEGO 71941, Adventurers)", "rotate": 180, "unofficial": true },
     { "kind": "ldraw", "part": "u9661", "id": "cape-ldraw-u9661-round-lobes", "category": "cape", "name": "Cape with Round Lobes (Castle / Dragon Masters)", "rotate": 180, "unofficial": true },

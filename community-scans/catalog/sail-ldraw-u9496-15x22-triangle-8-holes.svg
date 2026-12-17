@@ -4,23 +4,23 @@
   Name: Sail 15 x 22 Triangular with 8 Holes (BL sailbb08)
   ID: sail-ldraw-u9496-15x22-triangle-8-holes
   Category: sail
-  Size: 115.65 x 176.797 mm
+  Size: 115.69 x 176.766 mm
   Source: https://library.ldraw.org/library/official/parts/u9496.dat
   Author: Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Retrieved: 2026-12-17
-  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles
   LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="115.65mm" height="176.797mm" viewBox="0 0 115.65 176.797" data-catalog-id="sail-ldraw-u9496-15x22-triangle-8-holes">
+<svg xmlns="http://www.w3.org/2000/svg" width="115.69mm" height="176.766mm" viewBox="0 0 115.69 176.766" data-catalog-id="sail-ldraw-u9496-15x22-triangle-8-holes">
   <title>Sail 15 x 22 Triangular with 8 Holes (BL sailbb08)</title>
-  <path id="outline" class="outline" d="M 7.041,0 L 7.259,0 L 9.809,0.85 L 15.816,3.119 L 27.616,6.794 L 39.788,9.422 L 52.163,10.797 L 64.138,11.797 L 71.638,12.197 L 79.638,12.197 L 88.709,10.819 L 106.641,6.825 L 108.888,6.397 L 111.259,6.8 L 113.2,8.159 L 115.047,10.588 L 115.65,12.409 L 115.65,14.609 L 115.147,16.506 L 113.213,19.447 L 88.888,58.947 L 64.338,97.472 L 39.613,135.647 L 15.488,173.747 L 14.025,175.409 L 12.109,176.569 L 9.763,176.797 L 9.566,176.794 L 6.791,175.994 L 4.588,174.172 L 3.003,171.206 L 2.6,168.259 L 3.6,152.959 L 4.4,127.359 L 4.8,88.134 L 4,56.084 L 1.625,26.384 L 0,9.484 L 0.203,4.987 L 1.787,1.822 L 4.191,0.2 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="6.825" cy="7.597" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="108.825" cy="13.397" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="93.025" cy="39.197" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="76.825" cy="64.997" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="59.825" cy="90.797" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="43.625" cy="118.197" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="26.625" cy="143.597" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="10.025" cy="169.197" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path id="outline" class="outline" d="M7.008 0.034C9.167 0.235 23.613 5.747 27.693 6.798 41.299 10.306 59.15 12.223 73.224 12.192 82.597 12.172 91.395 10.207 100.512 8.176 103.129 7.594 105.897 6.654 108.573 6.467 111.561 6.258 114.228 8.553 115.276 11.253 116.837 15.276 113.624 18.724 111.665 21.907 106.931 29.597 102.193 37.286 97.458 44.976 77.277 77.747 55.957 109.782 35.37 142.294 29.698 151.251 24.026 160.208 18.355 169.165 16.295 172.419 14.207 177.207 9.597 176.737 5.93 176.362 3.235 173.361 2.752 169.78 2.108 165.012 3.665 149.957 3.854 143.91 4.977 107.972 5.25 72.067 2.382 36.21 1.798 28.903-0.273 14.452 0.03 8.05 0.231 3.811 1.956-0.437 7.008 0.034Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="6.796" cy="7.59" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="108.796" cy="13.39" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="92.996" cy="39.19" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="76.796" cy="64.99" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="59.796" cy="90.79" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="43.596" cy="118.19" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="26.596" cy="143.59" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="9.996" cy="169.19" r="2.609" fill="none" stroke="#ff0000" stroke-width="0.1"/>
 </svg>

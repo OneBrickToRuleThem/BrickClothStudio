@@ -4,18 +4,18 @@
   Name: Skirt 1.1L Straight Bottom (LEGO 600880 / BL 99257)
   ID: skirt-ldraw-600880-straight-1-1l
   Category: skirt
-  Size: 44.125 x 16.797 mm
+  Size: 44.265 x 16.879 mm
   Source: https://library.ldraw.org/library/official/parts/600880.dat
   Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Retrieved: 2026-12-17
-  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles
   LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="44.125mm" height="16.797mm" viewBox="0 0 44.125 16.797" data-catalog-id="skirt-ldraw-600880-straight-1-1l">
+<svg xmlns="http://www.w3.org/2000/svg" width="44.265mm" height="16.879mm" viewBox="0 0 44.265 16.879" data-catalog-id="skirt-ldraw-600880-straight-1-1l">
   <title>Skirt 1.1L Straight Bottom (LEGO 600880 / BL 99257)</title>
-  <path id="outline" class="outline" d="M 1.941,0.003 L 6.387,0 L 7.134,0.153 L 7.813,0.625 L 8.222,1.241 L 8.375,1.987 L 8.375,7.963 L 8.412,8 L 13.722,7.984 L 13.728,1.916 L 13.878,1.216 L 14.303,0.591 L 15.041,0.128 L 15.688,0 L 20.112,0 L 20.859,0.153 L 21.537,0.625 L 21.947,1.241 L 22.1,2.012 L 22.1,7.963 L 22.138,8 L 35.734,7.997 L 35.75,2.013 L 35.903,1.241 L 36.313,0.625 L 36.991,0.153 L 37.738,0 L 42.162,0 L 42.884,0.153 L 43.534,0.578 L 43.763,0.9 L 43.972,1.216 L 44.125,1.938 L 44.122,16.784 L 0.016,16.797 L 0,1.963 L 0.153,1.241 L 0.578,0.591 L 1.241,0.153 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="4.175" cy="4" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="17.9" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="39.95" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path id="outline" class="outline" d="M8.444 8.045L8.481 8.082 13.791 8.066C13.792 6.795 13.547 2.033 14.026 1.176 14.284 0.715 14.733 0.327 15.247 0.18 16.112-0.068 19.986-0.064 20.827 0.217 21.234 0.353 21.604 0.68 21.835 1.034 22.505 2.059 22.169 6.61 22.169 8.045L22.207 8.082 35.803 8.079C35.807 6.58 35.467 2.008 36.215 0.941 36.428 0.637 36.775 0.359 37.127 0.229 37.937-0.07 42.01-0.058 42.844 0.213 43.349 0.378 43.79 0.787 44.009 1.268 44.443 2.22 44.193 4.821 44.193 5.959 44.192 9.594 44.192 13.23 44.191 16.866L0.085 16.879C0.081 13.246 0.077 9.613 0.073 5.98 0.072 4.837-0.179 2.254 0.253 1.294 0.474 0.805 0.887 0.398 1.398 0.22 2.213-0.063 6.294-0.061 7.111 0.22 7.462 0.341 7.817 0.62 8.032 0.919 8.799 1.987 8.444 6.54 8.444 8.045Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.244" cy="4.082" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.969" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="40.019" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
 </svg>

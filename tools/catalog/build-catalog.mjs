@@ -27,6 +27,7 @@ import path from 'path';
 import svgpath from 'svgpath';
 import { ldrawToOutline, readHeader, makeResolver } from './ldraw-to-outline.mjs';
 import { flattenPath, bbox, polygonArea, fmt, polyToPathD, rasterPng } from './lib.mjs';
+import { smoothClosed } from './smooth.mjs';
 
 const REPO = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const OUT = path.join(REPO, 'community-scans/catalog');
@@ -86,18 +87,46 @@ function buildLdraw(e) {
   const editors = [...new Set(hdr.history.map((h) => (h.match(/\[([^\]]+)\]/) || [])[1]).filter((u) => u && !/^PTadmin$/i.test(u)))];
   const url = `https://library.ldraw.org/library/${unofficial ? 'unofficial' : 'official'}/parts/${e.part}.dat`;
   const license = hdr.license.replace(/\s*:\s*see CAreadme\.txt/i, '').replace(/^Licensed under\s*/i, '');
+  // Smooth the faceted/traced polylines into Bezier curves (keeps real corners sharp).
+  // Opt out per entry with "smooth": false (e.g. deliberately pixelated shapes).
+  const doSmooth = e.smooth !== false;
+  const size = Math.max(r.widthMm, r.heightMm);
+  const sOpts = {
+    tol: Math.min(0.3, Math.max(0.04, size * 0.002)),
+    cornerDeg: e.cornerDeg ?? 40,
+    windowMm: 0.35,
+    stepMm: Math.max(0.12, size / 300),
+    iters: 12,
+  };
+  let outlineD, cutoutDs, holes = r.holes, w = r.widthMm, h = r.heightMm;
+  if (doSmooth) {
+    const ds = [r.outline, ...r.cutouts].map((p) => smoothClosed(p, sOpts).d);
+    // re-normalise origin to the smoothed outline's bbox
+    const b = bbox(flattenPath(ds[0], { steps: 32 })[0]);
+    const mv = (d) => svgpath(d).translate(-b.x0, -b.y0).round(3).toString();
+    [outlineD, ...cutoutDs] = ds.map(mv);
+    holes = r.holes.map((c) => ({ cx: c.cx - b.x0, cy: c.cy - b.y0, r: c.r }));
+    w = b.w; h = b.h;
+  } else {
+    outlineD = polyToPathD(r.outline);
+    cutoutDs = r.cutouts.map(polyToPathD);
+  }
+  const polys = [outlineD, ...cutoutDs].map((d) => flattenPath(d, { steps: 16 })[0]);
   const modified = [
     `Flat (unformed) LDraw geometry projected onto its plane (${r.plane}), converted LDU -> mm (1 LDU = 0.4 mm)`,
     `rotated ${e.rotate ?? 0} deg so the attachment edge is at the top`,
     `outline traced from a ${r.res} px/mm raster of the faces and simplified (tolerance 0.03 mm)`,
+    doSmooth
+      ? `facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > ${sOpts.cornerDeg} deg kept sharp, fit tolerance ${fmt(sOpts.tol)} mm)`
+      : 'kept as straight segments (deliberately angular shape)',
     'near-circular holes replaced by fitted circles',
   ].join('; ');
   return {
-    w: r.widthMm, h: r.heightMm,
-    outlineD: polyToPathD(r.outline),
-    holes: r.holes,
-    cutouts: r.cutouts.map(polyToPathD),
-    polys: [r.outline, ...r.cutouts],
+    w, h,
+    outlineD,
+    holes,
+    cutouts: cutoutDs,
+    polys,
     source: {
       url,
       author: hdr.author + (editors.length ? `; edits by ${editors.join(', ')}` : '') + '; LDraw.org Parts Library',

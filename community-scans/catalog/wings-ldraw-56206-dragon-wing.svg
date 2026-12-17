@@ -4,19 +4,19 @@
   Name: Dragon Wing Sheet 15 x 22 Triangular, 3 Holes (LEGO 56206)
   ID: wings-ldraw-56206-dragon-wing
   Category: wings
-  Size: 122.45 x 182.397 mm
+  Size: 122.009 x 182.387 mm
   Source: https://library.ldraw.org/library/official/parts/56206.dat
   Author: Takeshi Takahashi [RainbowDolphin]; edits by OrionP; LDraw.org Parts Library
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Retrieved: 2026-12-17
-  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles
   Notes: Fabric dragon wing (sets 4894, 6751). One wing; mirror for the pair.
   LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="122.45mm" height="182.397mm" viewBox="0 0 122.45 182.397" data-catalog-id="wings-ldraw-56206-dragon-wing">
+<svg xmlns="http://www.w3.org/2000/svg" width="122.009mm" height="182.387mm" viewBox="0 0 122.009 182.387" data-catalog-id="wings-ldraw-56206-dragon-wing">
   <title>Dragon Wing Sheet 15 x 22 Triangular, 3 Holes (LEGO 56206)</title>
-  <path id="outline" class="outline" d="M 95.016,0 L 96.763,0.097 L 98.159,0.375 L 99.484,0.825 L 100.009,1.075 L 100.859,1.5 L 102.075,2.309 L 103.075,3.184 L 103.988,4.197 L 104.947,5.588 L 105.622,6.963 L 106.072,8.288 L 106.347,9.663 L 106.45,11.409 L 105.65,26.984 L 105.25,46.609 L 105.25,75.359 L 107.25,107.259 L 110.053,127.231 L 115.603,151.031 L 121.572,167.363 L 122.422,171.038 L 122.45,171.359 L 122.35,172.709 L 122.072,174.106 L 121.622,175.431 L 121.372,175.956 L 120.947,176.806 L 120.138,178.022 L 119.263,179.022 L 118.075,180.084 L 116.875,180.884 L 115.484,181.569 L 114.159,182.019 L 112.763,182.297 L 111.413,182.397 L 111.138,182.397 L 95.338,180.422 L 79.238,177.997 L 63.413,177.197 L 47.163,177.997 L 27.413,179.972 L 14.684,181.969 L 11.313,182.397 L 9.688,182.297 L 8.291,182.019 L 6.966,181.569 L 6.441,181.319 L 5.591,180.894 L 4.375,180.084 L 3.188,179.022 L 2.313,178.022 L 1.513,176.822 L 0.828,175.431 L 0.378,174.106 L 0.1,172.709 L 0,171.359 L 0.003,171.163 L 0.778,167.288 L 5.178,155.238 L 17.553,127.288 L 34.453,95.088 L 50.728,65.638 L 67.228,35.938 L 79.213,15.572 L 87.113,3.522 L 87.375,3.184 L 88.375,2.309 L 89.575,1.509 L 90.966,0.825 L 92.291,0.375 L 93.688,0.097 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="95.225" cy="11.197" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="11.225" cy="171.197" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="111.225" cy="171.197" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path id="outline" class="outline" d="M94.862 0.001C97.313-0.029 99.721 0.699 101.703 2.152 108.17 6.891 106.077 15.681 105.724 22.559 105.474 27.421 105.389 32.283 105.29 37.151 104.59 71.49 104.899 105.777 112.734 139.375 113.933 144.52 114.961 149.678 116.774 154.646 119.43 161.924 125.689 172.356 119.082 179.034 117.228 180.907 114.713 182.129 112.079 182.345 105.918 182.85 86.554 178.697 78.925 177.993 61.797 176.411 44.381 177.824 27.355 179.963 18.98 181.015 6.318 186.128 1.173 176.454-1.235 171.929 0.554 167.478 2.176 163.033 5.173 154.82 8.715 146.898 12.253 138.906 21.851 117.227 33.525 96.482 44.988 75.74 52.437 62.261 59.676 48.623 67.433 35.32 72.644 26.383 77.831 17.439 83.503 8.788 86.407 4.358 88.914 0.075 94.862 0.001Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="95.072" cy="11.189" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="11.072" cy="171.189" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="111.072" cy="171.189" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
 </svg>

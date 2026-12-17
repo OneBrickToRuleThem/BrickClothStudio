@@ -4,18 +4,18 @@
   Name: Sail 11 x 9 Trapezoidal
   ID: sail-ldraw-u768-11x9-trapezoid
   Category: sail
-  Size: 69.7 x 85.319 mm
+  Size: 69.751 x 85.294 mm
   Source: https://library.ldraw.org/library/official/parts/u768.dat
   Author: Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Retrieved: 2026-12-17
-  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.171 mm); near-circular holes replaced by fitted circles
   LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="69.7mm" height="85.319mm" viewBox="0 0 69.7 85.319" data-catalog-id="sail-ldraw-u768-11x9-trapezoid">
+<svg xmlns="http://www.w3.org/2000/svg" width="69.751mm" height="85.294mm" viewBox="0 0 69.751 85.294" data-catalog-id="sail-ldraw-u768-11x9-trapezoid">
   <title>Sail 11 x 9 Trapezoidal</title>
-  <path id="outline" class="outline" d="M 63.291,0 L 64.934,0 L 66.709,0.825 L 66.875,0.909 L 68.438,2.497 L 69.322,4.288 L 69.7,7.934 L 69.6,56.084 L 68.947,59.656 L 67.688,62.122 L 66.038,64.447 L 64.134,66.019 L 59.709,68.044 L 49.809,71.894 L 40.034,75.669 L 29.866,79.5 L 15.509,85.069 L 13.341,85.319 L 11.691,85.044 L 10.45,84.309 L 8.803,81.956 L 8.356,78.359 L 9.1,72.309 L 9.875,59.609 L 9.875,59.134 L 8.525,38.809 L 6.047,26.888 L 2.078,15.006 L 0.228,9.206 L 0,6.734 L 0.428,4.463 L 1.563,2.572 L 3.05,1.134 L 5.587,0.047 L 60.037,0.047 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="6.862" cy="6.684" r="2.665" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="62.863" cy="14.284" r="2.665" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="62.863" cy="58.284" r="2.665" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path id="outline" class="outline" d="M63.271 0C70.56-0.045 69.681 7.949 69.67 13.033 69.65 22.891 69.629 32.749 69.609 42.608 69.598 47.984 70.206 54.106 68.992 59.334 68.823 60.064 68.377 60.725 68.044 61.39 65.919 65.634 61.949 67.163 57.757 68.794 47.686 72.712 37.566 76.504 27.492 80.411 24.311 81.645 16.279 85.386 13.306 85.294 9.647 85.18 8.299 81.436 8.359 78.284 8.4 76.119 8.978 73.954 9.114 71.79 9.375 67.661 9.899 63.435 9.856 59.3 9.818 55.716 9.388 52.093 9.151 48.517 8.939 45.319 8.906 42.048 8.502 38.87 7.576 31.581 5.194 24.389 2.878 17.455 1.722 13.996-1.32 7.497 0.641 4.055 3.084-0.231 5.709 0.045 10.094 0.045 12.463 0.045 14.833 0.045 17.203 0.045 32.559 0.045 47.916 0.094 63.271 0Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="6.843" cy="6.682" r="2.665" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="62.843" cy="14.282" r="2.665" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="62.843" cy="58.282" r="2.665" fill="none" stroke="#ff0000" stroke-width="0.1"/>
 </svg>

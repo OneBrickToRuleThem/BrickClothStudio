@@ -4,19 +4,19 @@
   Name: Short Skirt with 7 Points (LEGO 26701)
   ID: skirt-ldraw-26701-short-7-points
   Category: skirt
-  Size: 48.05 x 17.6 mm
+  Size: 48.233 x 17.681 mm
   Source: https://library.ldraw.org/library/unofficial/parts/26701.dat
   Author: Evert-Jan Boer [ejboer]; LDraw.org Parts Library
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Retrieved: 2026-12-17
-  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.096 mm); near-circular holes replaced by fitted circles
   LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="48.05mm" height="17.6mm" viewBox="0 0 48.05 17.6" data-catalog-id="skirt-ldraw-26701-short-7-points">
+<svg xmlns="http://www.w3.org/2000/svg" width="48.233mm" height="17.681mm" viewBox="0 0 48.233 17.681" data-catalog-id="skirt-ldraw-26701-short-7-points">
   <title>Short Skirt with 7 Points (LEGO 26701)</title>
-  <path id="outline" class="outline" d="M 0.341,0.003 L 7.688,0 L 7.809,0.028 L 7.962,0.15 L 8.05,0.362 L 8.05,7.963 L 8.087,8 L 15.984,7.997 L 16,0.363 L 16.087,0.15 L 16.241,0.028 L 16.362,0 L 31.809,0.028 L 31.963,0.15 L 32.05,0.362 L 32.066,7.997 L 39.984,7.997 L 40,0.363 L 40.088,0.15 L 40.241,0.028 L 40.363,0 L 47.809,0.028 L 47.963,0.15 L 48.05,0.362 L 48.047,12.009 L 47.522,13.434 L 46.797,15.034 L 45.938,16.475 L 45.175,17.363 L 44.809,17.572 L 44.638,17.6 L 44.391,17.572 L 44.075,17.388 L 43.287,16.5 L 42.378,14.959 L 41.678,13.409 L 41.159,12.103 L 40.672,13.359 L 39.997,14.859 L 39.088,16.425 L 38.25,17.388 L 37.934,17.572 L 37.516,17.572 L 37.175,17.363 L 36.412,16.475 L 35.578,15.084 L 34.828,13.434 L 34.287,12.081 L 33.822,13.334 L 33.047,15.059 L 32.138,16.55 L 31.425,17.363 L 31.084,17.572 L 30.666,17.572 L 30.325,17.363 L 29.537,16.45 L 28.703,15.059 L 27.416,12.103 L 26.922,13.434 L 26.172,15.084 L 25.338,16.475 L 24.575,17.363 L 24.234,17.572 L 23.816,17.572 L 23.475,17.363 L 22.713,16.475 L 21.853,15.034 L 21.128,13.434 L 20.616,12.103 L 20.047,13.509 L 19.347,15.059 L 18.513,16.45 L 17.725,17.363 L 17.384,17.572 L 16.966,17.572 L 16.625,17.363 L 15.912,16.55 L 15.003,15.059 L 14.228,13.334 L 13.763,12.081 L 13.222,13.434 L 12.472,15.084 L 11.638,16.475 L 10.875,17.363 L 10.534,17.572 L 10.116,17.572 L 9.8,17.388 L 8.962,16.425 L 8.053,14.859 L 7.378,13.359 L 6.891,12.103 L 6.372,13.409 L 5.672,14.959 L 4.762,16.5 L 3.975,17.388 L 3.659,17.572 L 3.241,17.572 L 2.875,17.363 L 2.113,16.475 L 1.278,15.084 L 0.528,13.434 L 0.003,12.009 L 0,0.363 L 0.087,0.15 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="4.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="20.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="28.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
-  <circle class="hole" cx="44.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path id="outline" class="outline" d="M8.141 8.048L8.178 8.085 16.075 8.082C16.079 6.219 16.083 4.356 16.087 2.493 16.088 2.034 15.946 0.607 16.168 0.271 16.377-0.046 19.519 0.091 20.084 0.092 24.023 0.099 27.962 0.106 31.9 0.113 31.992 0.262 32.104 0.313 32.139 0.502 32.349 1.635 32.154 6.559 32.157 8.082L40.075 8.082C40.079 6.115 40.083 4.147 40.087 2.18 40.088 1.731 39.866 0.463 40.264 0.17 40.558-0.046 41.902 0.09 42.318 0.092 44.179 0.099 46.039 0.106 47.9 0.113 48.396 0.919 48.14 2.858 48.14 3.869 48.14 5.777 48.355 10.459 48.129 12.042 48.028 12.742 47.626 13.495 47.334 14.134 46.969 14.936 45.648 17.813 44.606 17.677 43.349 17.514 41.694 13.306 41.25 12.188 40.815 13.31 39.196 17.551 37.887 17.668 36.553 17.788 34.806 13.236 34.378 12.166 33.981 13.237 32.236 17.812 30.889 17.667 29.567 17.525 27.999 13.318 27.507 12.188 27.112 13.251 25.376 17.821 24.034 17.666 22.717 17.515 21.144 13.325 20.707 12.188 20.249 13.32 18.663 17.532 17.34 17.668 15.993 17.805 14.252 13.239 13.854 12.166 13.426 13.236 11.679 17.788 10.345 17.668 9.036 17.551 7.417 13.31 6.982 12.188 6.539 13.304 4.887 17.507 3.635 17.665 2.342 17.828 0.43 13.294 0.138 12.213-0.119 11.256 0.093 9.284 0.093 8.22 0.093 6.238-0.166 1.945 0.178 0.235 1.38-0.185 4.749 0.086 6.2 0.086 6.622 0.085 7.774-0.125 8.051 0.25 8.357 0.664 8.141 1.803 8.141 2.306 8.141 4.22 8.141 6.134 8.141 8.048Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.116" cy="4.085" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="20.116" cy="4.085" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="28.116" cy="4.085" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="44.116" cy="4.085" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
 </svg>

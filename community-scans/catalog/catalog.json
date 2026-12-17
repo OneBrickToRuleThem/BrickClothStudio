@@ -4,17 +4,17 @@
     "name": "Standard Cape (LEGO 50231 / BL 522)",
     "category": "cape",
     "file": "cape-ldraw-50231-standard.svg",
-    "widthMm": 38.988,
-    "heightMm": 37.55,
+    "widthMm": 38.963,
+    "heightMm": 37.658,
     "holes": [
       {
         "cx": 14.5,
-        "cy": 5.313,
+        "cy": 5.37,
         "r": 2.543
       },
       {
         "cx": 24.5,
-        "cy": 5.313,
+        "cy": 5.37,
         "r": 2.543
       }
     ],
@@ -31,24 +31,24 @@
       "ldrawKeywords": "BrickLink 522, Brickowl 411487, Cloak, Drape, Neckwear, Poncho, Shawl",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-99464-short",
     "name": "Short Cape (LEGO 99464)",
     "category": "cape",
     "file": "cape-ldraw-99464-short.svg",
-    "widthMm": 35.744,
-    "heightMm": 28.275,
+    "widthMm": 35.731,
+    "heightMm": 28.323,
     "holes": [
       {
         "cx": 12.884,
-        "cy": 5.313,
+        "cy": 5.37,
         "r": 2.543
       },
       {
         "cx": 22.884,
-        "cy": 5.313,
+        "cy": 5.37,
         "r": 2.543
       }
     ],
@@ -65,24 +65,24 @@
       "ldrawKeywords": "Cloak, Drape, Neckwear, Poncho, Shawl",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.071 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-56630-scalloped-5",
     "name": "Scalloped Cape, 5 Points (LEGO 56630, Batman)",
     "category": "cape",
     "file": "cape-ldraw-56630-scalloped-5.svg",
-    "widthMm": 38.925,
-    "heightMm": 34.925,
+    "widthMm": 38.923,
+    "heightMm": 34.982,
     "holes": [
       {
-        "cx": 14.462,
-        "cy": 5.313,
+        "cx": 14.434,
+        "cy": 5.37,
         "r": 2.543
       },
       {
-        "cx": 24.463,
-        "cy": 5.313,
+        "cx": 24.434,
+        "cy": 5.37,
         "r": 2.543
       }
     ],
@@ -99,19 +99,19 @@
       "ldrawKeywords": "Batgirl, Batman, Cloak, Drape, Neckwear, Poncho, Robin, Shawl",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-38301-scalloped-6",
     "name": "Scalloped Cape, 6 Points (LEGO 38301)",
     "category": "cape",
     "file": "cape-ldraw-38301-scalloped-6.svg",
-    "widthMm": 40.544,
-    "heightMm": 34.269,
+    "widthMm": 40.456,
+    "heightMm": 34.261,
     "holes": [
       {
-        "cx": 20.272,
-        "cy": 7.634,
+        "cx": 20.222,
+        "cy": 7.626,
         "r": 2.353
       }
     ],
@@ -127,24 +127,24 @@
       "ldrawStatus": "Part UPDATE 2023-03",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.081 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-86038-tattered-holes",
     "name": "Tattered Cape with Holes (LEGO 86038)",
     "category": "cape",
     "file": "cape-ldraw-86038-tattered-holes.svg",
-    "widthMm": 46.05,
-    "heightMm": 39.647,
+    "widthMm": 46.036,
+    "heightMm": 39.677,
     "holes": [
       {
         "cx": 18.112,
-        "cy": 5.313,
+        "cy": 5.343,
         "r": 2.543
       },
       {
         "cx": 28.112,
-        "cy": 5.313,
+        "cy": 5.343,
         "r": 2.543
       }
     ],
@@ -161,23 +161,23 @@
       "ldrawKeywords": "Cloak, Drape, Neckwear, Poncho, Shawl",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.092 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-65384-straight-side",
     "name": "Cape with Straight Side (LEGO 65384, Mandalorian)",
     "category": "cape",
     "file": "cape-ldraw-65384-straight-side.svg",
-    "widthMm": 25.175,
-    "heightMm": 38.95,
+    "widthMm": 25.258,
+    "heightMm": 38.948,
     "holes": [
       {
-        "cx": 7.1,
+        "cx": 7.142,
         "cy": 5.975,
         "r": 2.552
       },
       {
-        "cx": 18.075,
+        "cx": 18.117,
         "cy": 5.975,
         "r": 2.552
       }
@@ -195,33 +195,33 @@
       "ldrawKeywords": "Cloak, Drape, Mandalorian, Neckwear, Poncho, Shawl, Star Wars, SW",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-42450-pointed-collar",
     "name": "Cape with Pointed Ends and Collar (LEGO 42450 / BL 43906, Dracula)",
     "category": "cape",
     "file": "cape-ldraw-42450-pointed-collar.svg",
-    "widthMm": 40.6,
-    "heightMm": 64.069,
+    "widthMm": 40.477,
+    "heightMm": 64.061,
     "holes": [
       {
-        "cx": 15.112,
+        "cx": 15.048,
         "cy": 19.872,
         "r": 2.511
       },
       {
-        "cx": 25.512,
+        "cx": 25.448,
         "cy": 19.872,
         "r": 2.511
       },
       {
-        "cx": 15.137,
+        "cx": 15.073,
         "cy": 32.122,
         "r": 2.511
       },
       {
-        "cx": 25.463,
+        "cx": 25.398,
         "cy": 32.122,
         "r": 2.511
       }
@@ -239,7 +239,7 @@
       "ldrawKeywords": "Bricklink 43906, Brickowl 480836, Cloak, Dracula, vampire",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.128 mm); near-circular holes replaced by fitted circles",
     "notes": "Double-ended: the upper half folds over as a pointed collar."
   },
   {
@@ -247,17 +247,17 @@
     "name": "High Rounded Collar (LEGO 20551)",
     "category": "cape",
     "file": "cape-ldraw-20551-high-collar.svg",
-    "widthMm": 30.597,
-    "heightMm": 16.95,
+    "widthMm": 30.585,
+    "heightMm": 16.997,
     "holes": [
       {
-        "cx": 10.225,
-        "cy": 4.363,
+        "cx": 10.22,
+        "cy": 4.351,
         "r": 2.543
       },
       {
-        "cx": 20.388,
-        "cy": 4.363,
+        "cx": 20.382,
+        "cy": 4.351,
         "r": 2.543
       }
     ],
@@ -274,7 +274,7 @@
       "ldrawKeywords": "Brickowl 805190, Cloak, Neckwear",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.061 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-21490-friends-hearts",
@@ -282,21 +282,21 @@
     "category": "cape",
     "file": "cape-ldraw-21490-friends-hearts.svg",
     "widthMm": 30.681,
-    "heightMm": 28.547,
+    "heightMm": 28.6,
     "holes": [
       {
         "cx": 8.612,
-        "cy": 4.834,
+        "cy": 4.85,
         "r": 1.761
       },
       {
         "cx": 22.063,
-        "cy": 4.834,
+        "cy": 4.85,
         "r": 1.76
       },
       {
         "cx": 15.338,
-        "cy": 12.522,
+        "cy": 12.538,
         "r": 1.761
       }
     ],
@@ -313,7 +313,7 @@
       "ldrawKeywords": "Cloak, Drape, Neckwear, Poncho, Shawl",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.061 mm); near-circular holes replaced by fitted circles",
     "notes": "Sized for mini-doll (Friends) figures. Heart-shaped decorative holes are emitted as cutout paths."
   },
   {
@@ -343,7 +343,7 @@
       "ldrawKeywords": "Bricklink 35904, Brickowl 775852, Brickset 35904, Minecraft, Rebrickable 35904, Stray",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); kept as straight segments (deliberately angular shape); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-ldraw-103435-asymmetric-4-points",
@@ -351,21 +351,21 @@
     "category": "cape",
     "file": "cape-ldraw-103435-asymmetric-4-points.svg",
     "widthMm": 40.063,
-    "heightMm": 36.547,
+    "heightMm": 36.577,
     "holes": [
       {
         "cx": 8.675,
-        "cy": 5.997,
+        "cy": 5.999,
         "r": 2.551
       },
       {
         "cx": 19.675,
-        "cy": 5.997,
+        "cy": 5.999,
         "r": 2.551
       },
       {
         "cx": 14.15,
-        "cy": 11.997,
+        "cy": 11.999,
         "r": 0.958
       }
     ],
@@ -382,7 +382,7 @@
       "ldrawKeywords": "Dreamzzz, Dune",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.08 mm); near-circular holes replaced by fitted circles",
     "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
   },
   {
@@ -390,17 +390,17 @@
     "name": "Cape with 5 Points, Triangular (LEGO 71941, Adventurers)",
     "category": "cape",
     "file": "cape-ldraw-71941-5-points-triangular.svg",
-    "widthMm": 39,
-    "heightMm": 36.322,
+    "widthMm": 38.947,
+    "heightMm": 36.38,
     "holes": [
       {
-        "cx": 14.513,
-        "cy": 5.313,
+        "cx": 14.485,
+        "cy": 5.375,
         "r": 2.543
       },
       {
-        "cx": 24.513,
-        "cy": 5.313,
+        "cx": 24.485,
+        "cy": 5.375,
         "r": 2.543
       }
     ],
@@ -417,7 +417,7 @@
       "ldrawKeywords": "Achu, Adventurers, cape, Jungle God Cloak, Set 5906, set 5976, set 5986",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles",
     "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
   },
   {
@@ -425,12 +425,12 @@
     "name": "Cape with Round Lobes (Castle / Dragon Masters)",
     "category": "cape",
     "file": "cape-ldraw-u9661-round-lobes.svg",
-    "widthMm": 34.05,
-    "heightMm": 35.997,
+    "widthMm": 34.028,
+    "heightMm": 35.978,
     "holes": [
       {
-        "cx": 17.025,
-        "cy": 4.997,
+        "cx": 17.014,
+        "cy": 4.996,
         "r": 2.353
       }
     ],
@@ -447,7 +447,7 @@
       "ldrawKeywords": "Castle, Cloak, Dragon Masters, Royal Knights",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.072 mm); near-circular holes replaced by fitted circles",
     "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
   },
   {
@@ -456,11 +456,11 @@
     "category": "cape",
     "file": "cape-ldraw-101658-stepped-shoulders.svg",
     "widthMm": 41.009,
-    "heightMm": 35.672,
+    "heightMm": 35.638,
     "holes": [
       {
         "cx": 20.513,
-        "cy": 5.572,
+        "cy": 5.56,
         "r": 2.552
       }
     ],
@@ -477,7 +477,7 @@
       "ldrawKeywords": "Gandalf",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.082 mm); near-circular holes replaced by fitted circles",
     "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
   },
   {
@@ -485,22 +485,22 @@
     "name": "Robe Cloth 13L Tall (LEGO 106700)",
     "category": "cloak",
     "file": "cloak-ldraw-106700-robe-13l.svg",
-    "widthMm": 57.65,
-    "heightMm": 115.797,
+    "widthMm": 57.853,
+    "heightMm": 115.949,
     "holes": [
       {
-        "cx": 5.475,
-        "cy": 5.472,
+        "cx": 5.576,
+        "cy": 5.424,
         "r": 2.452
       },
       {
-        "cx": 28.825,
-        "cy": 5.472,
+        "cx": 28.926,
+        "cy": 5.424,
         "r": 2.449
       },
       {
-        "cx": 52.175,
-        "cy": 5.472,
+        "cx": 52.276,
+        "cy": 5.424,
         "r": 2.452
       }
     ],
@@ -517,7 +517,7 @@
       "ldrawKeywords": "Neckwear",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.232 mm); near-circular holes replaced by fitted circles",
     "notes": "Full-length robe/cloak; long slits separate the front panels. Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
   },
   {
@@ -525,22 +525,22 @@
     "name": "Skirt 1.5L Fringed (LEGO 14295, Leia)",
     "category": "skirt",
     "file": "skirt-ldraw-14295-fringed.svg",
-    "widthMm": 44.125,
-    "heightMm": 20.272,
+    "widthMm": 44.289,
+    "heightMm": 20.355,
     "holes": [
       {
-        "cx": 4.175,
-        "cy": 4,
+        "cx": 4.261,
+        "cy": 4.083,
         "r": 2.552
       },
       {
-        "cx": 17.9,
-        "cy": 4,
+        "cx": 17.986,
+        "cy": 4.083,
         "r": 2.55
       },
       {
-        "cx": 39.95,
-        "cy": 4,
+        "cx": 40.036,
+        "cy": 4.083,
         "r": 2.55
       }
     ],
@@ -557,29 +557,29 @@
       "ldrawKeywords": "Leia",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "skirt-ldraw-16820-diamond-points",
     "name": "Skirt 0.7L with 11 Diamond Points (LEGO 16820)",
     "category": "skirt",
     "file": "skirt-ldraw-16820-diamond-points.svg",
-    "widthMm": 44.125,
-    "heightMm": 13.875,
+    "widthMm": 44.229,
+    "heightMm": 13.961,
     "holes": [
       {
-        "cx": 4.175,
-        "cy": 4,
+        "cx": 4.231,
+        "cy": 4.082,
         "r": 2.552
       },
       {
-        "cx": 17.9,
-        "cy": 4,
+        "cx": 17.956,
+        "cy": 4.082,
         "r": 2.55
       },
       {
-        "cx": 39.95,
-        "cy": 4,
+        "cx": 40.006,
+        "cy": 4.082,
         "r": 2.55
       }
     ],
@@ -596,29 +596,29 @@
       "ldrawKeywords": "Lisa, Simpson, Simpsons",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "skirt-ldraw-18200-fringed-stepped",
     "name": "Skirt 1.5L Fringed with Stepped Edge (LEGO 18200)",
     "category": "skirt",
     "file": "skirt-ldraw-18200-fringed-stepped.svg",
-    "widthMm": 44.122,
-    "heightMm": 20.397,
+    "widthMm": 44.22,
+    "heightMm": 20.479,
     "holes": [
       {
-        "cx": 4.172,
-        "cy": 4,
+        "cx": 4.2,
+        "cy": 4.082,
         "r": 2.552
       },
       {
-        "cx": 17.897,
-        "cy": 4,
+        "cx": 17.925,
+        "cy": 4.082,
         "r": 2.55
       },
       {
-        "cx": 39.947,
-        "cy": 4,
+        "cx": 39.975,
+        "cy": 4.082,
         "r": 2.55
       }
     ],
@@ -635,29 +635,29 @@
       "ldrawKeywords": "Battle Goddess, Collectible, Series 12, Set 71007",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "skirt-ldraw-600880-straight-1-1l",
     "name": "Skirt 1.1L Straight Bottom (LEGO 600880 / BL 99257)",
     "category": "skirt",
     "file": "skirt-ldraw-600880-straight-1-1l.svg",
-    "widthMm": 44.125,
-    "heightMm": 16.797,
+    "widthMm": 44.265,
+    "heightMm": 16.879,
     "holes": [
       {
-        "cx": 4.175,
-        "cy": 4,
+        "cx": 4.244,
+        "cy": 4.082,
         "r": 2.552
       },
       {
-        "cx": 17.9,
-        "cy": 4,
+        "cx": 17.969,
+        "cy": 4.082,
         "r": 2.55
       },
       {
-        "cx": 39.95,
-        "cy": 4,
+        "cx": 40.019,
+        "cy": 4.082,
         "r": 2.55
       }
     ],
@@ -674,29 +674,29 @@
       "ldrawKeywords": "BrickLink 99257, Rebrickable 99257",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "skirt-ldraw-u9209-straight-1-4l",
     "name": "Skirt 1.4L Straight Bottom (BL 16816)",
     "category": "skirt",
     "file": "skirt-ldraw-u9209-straight-1-4l.svg",
-    "widthMm": 44.125,
-    "heightMm": 19.197,
+    "widthMm": 44.284,
+    "heightMm": 19.279,
     "holes": [
       {
-        "cx": 4.175,
-        "cy": 4,
+        "cx": 4.254,
+        "cy": 4.082,
         "r": 2.552
       },
       {
-        "cx": 17.9,
-        "cy": 4,
+        "cx": 17.979,
+        "cy": 4.082,
         "r": 2.55
       },
       {
-        "cx": 39.95,
-        "cy": 4,
+        "cx": 40.029,
+        "cy": 4.082,
         "r": 2.55
       }
     ],
@@ -713,24 +713,24 @@
       "ldrawKeywords": "BrickLink 16816, Marge, Rebrickable 16816, Simpson, Simpsons",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "skirt-ldraw-75674-round-roman",
     "name": "Round Roman Skirt (LEGO 75674)",
     "category": "skirt",
     "file": "skirt-ldraw-75674-round-roman.svg",
-    "widthMm": 23.875,
-    "heightMm": 23.494,
+    "widthMm": 23.884,
+    "heightMm": 23.487,
     "holes": [
       {
-        "cx": 7.938,
-        "cy": 11.734,
+        "cx": 7.947,
+        "cy": 11.727,
         "r": 2.787
       },
       {
-        "cx": 15.938,
-        "cy": 11.734,
+        "cx": 15.947,
+        "cy": 11.727,
         "r": 2.787
       }
     ],
@@ -747,34 +747,34 @@
       "ldrawKeywords": "Brickowl 79053",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.048 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "skirt-ldraw-26701-short-7-points",
     "name": "Short Skirt with 7 Points (LEGO 26701)",
     "category": "skirt",
     "file": "skirt-ldraw-26701-short-7-points.svg",
-    "widthMm": 48.05,
-    "heightMm": 17.6,
+    "widthMm": 48.233,
+    "heightMm": 17.681,
     "holes": [
       {
-        "cx": 4.025,
-        "cy": 4,
+        "cx": 4.116,
+        "cy": 4.085,
         "r": 2.809
       },
       {
-        "cx": 20.025,
-        "cy": 4,
+        "cx": 20.116,
+        "cy": 4.085,
         "r": 2.809
       },
       {
-        "cx": 28.025,
-        "cy": 4,
+        "cx": 28.116,
+        "cy": 4.085,
         "r": 2.809
       },
       {
-        "cx": 44.025,
-        "cy": 4,
+        "cx": 44.116,
+        "cy": 4.085,
         "r": 2.809
       }
     ],
@@ -790,7 +790,7 @@
       "ldrawStatus": "unofficial (Parts Tracker, not yet certified)",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.096 mm); near-circular holes replaced by fitted circles",
     "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
   },
   {
@@ -798,22 +798,22 @@
     "name": "Dragon Wing Sheet 15 x 22 Triangular, 3 Holes (LEGO 56206)",
     "category": "wings",
     "file": "wings-ldraw-56206-dragon-wing.svg",
-    "widthMm": 122.45,
-    "heightMm": 182.397,
+    "widthMm": 122.009,
+    "heightMm": 182.387,
     "holes": [
       {
-        "cx": 95.225,
-        "cy": 11.197,
+        "cx": 95.072,
+        "cy": 11.189,
         "r": 2.749
       },
       {
-        "cx": 11.225,
-        "cy": 171.197,
+        "cx": 11.072,
+        "cy": 171.189,
         "r": 2.749
       },
       {
-        "cx": 111.225,
-        "cy": 171.197,
+        "cx": 111.072,
+        "cy": 171.189,
         "r": 2.749
       }
     ],
@@ -830,7 +830,7 @@
       "ldrawKeywords": "Creator, creature, dragon, Set 4894, Set 6751",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles",
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles",
     "notes": "Fabric dragon wing (sets 4894, 6751). One wing; mirror for the pair."
   },
   {
@@ -838,27 +838,27 @@
     "name": "Sail 28 x 17 Trapezoidal (LEGO 64991, Black Pearl)",
     "category": "sail",
     "file": "sail-ldraw-64991-28x17-trapezoid.svg",
-    "widthMm": 222.771,
-    "heightMm": 136.486,
+    "widthMm": 222.861,
+    "heightMm": 136.804,
     "holes": [
       {
-        "cx": 7.986,
-        "cy": 7.757,
+        "cx": 8.06,
+        "cy": 7.826,
         "r": 2.752
       },
       {
-        "cx": 214.786,
-        "cy": 7.757,
+        "cx": 214.86,
+        "cy": 7.826,
         "r": 2.752
       },
       {
-        "cx": 47.386,
-        "cy": 128.914,
+        "cx": 47.46,
+        "cy": 128.983,
         "r": 2.753
       },
       {
-        "cx": 175.386,
-        "cy": 128.914,
+        "cx": 175.46,
+        "cy": 128.983,
         "r": 2.753
       }
     ],
@@ -875,34 +875,34 @@
       "ldrawKeywords": "Black Pearl, set 4184",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 35 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 35 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-u9494-27x17-trapezoid",
     "name": "Sail 27 x 17 Trapezoidal (Black Pearl)",
     "category": "sail",
     "file": "sail-ldraw-u9494-27x17-trapezoid.svg",
-    "widthMm": 218.438,
-    "heightMm": 141,
+    "widthMm": 218.018,
+    "heightMm": 141.137,
     "holes": [
       {
-        "cx": 7.83,
-        "cy": 7.597,
+        "cx": 7.68,
+        "cy": 7.591,
         "r": 2.61
       },
       {
-        "cx": 210.622,
-        "cy": 7.597,
+        "cx": 210.472,
+        "cy": 7.591,
         "r": 2.611
       },
       {
-        "cx": 45.219,
-        "cy": 133.597,
+        "cx": 45.069,
+        "cy": 133.591,
         "r": 2.61
       },
       {
-        "cx": 173.219,
-        "cy": 133.597,
+        "cx": 173.069,
+        "cy": 133.591,
         "r": 2.61
       }
     ],
@@ -919,34 +919,34 @@
       "ldrawKeywords": "BrickLink 64991, Rebrickable 64991, set 4184, The Black Pearl",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-u9495-30x15-trapezoid",
     "name": "Sail 30 x 15 Trapezoidal",
     "category": "sail",
     "file": "sail-ldraw-u9495-30x15-trapezoid.svg",
-    "widthMm": 250.063,
-    "heightMm": 119.406,
+    "widthMm": 249.911,
+    "heightMm": 119.532,
     "holes": [
       {
-        "cx": 7.438,
-        "cy": 7.609,
+        "cx": 7.346,
+        "cy": 7.6,
         "r": 2.607
       },
       {
-        "cx": 242.625,
-        "cy": 7.609,
+        "cx": 242.534,
+        "cy": 7.6,
         "r": 2.607
       },
       {
-        "cx": 37.031,
-        "cy": 112,
+        "cx": 36.94,
+        "cy": 111.991,
         "r": 2.607
       },
       {
-        "cx": 213.031,
-        "cy": 112,
+        "cx": 212.94,
+        "cy": 111.991,
         "r": 2.607
       }
     ],
@@ -962,33 +962,33 @@
       "ldrawStatus": "Part UPDATE 2025-05",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 32 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 32 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-u9499-25x25-square",
     "name": "Sail 25 x 25 Square",
     "category": "sail",
     "file": "sail-ldraw-u9499-25x25-square.svg",
-    "widthMm": 218.438,
+    "widthMm": 218.03,
     "heightMm": 205.191,
     "holes": [
       {
-        "cx": 7.83,
-        "cy": 7.594,
+        "cx": 7.596,
+        "cy": 7.593,
         "r": 2.61
       },
       {
-        "cx": 210.622,
-        "cy": 7.594,
+        "cx": 210.387,
+        "cy": 7.593,
         "r": 2.611
       },
       {
-        "cx": 45.219,
+        "cx": 44.984,
         "cy": 197.788,
         "r": 2.61
       },
       {
-        "cx": 173.219,
+        "cx": 172.984,
         "cy": 197.788,
         "r": 2.61
       }
@@ -1005,29 +1005,29 @@
       "ldrawStatus": "Part UPDATE 2025-05",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-85651-17x21-triangle",
     "name": "Sail 17 x 21 Triangular (LEGO 85651, Black Pearl)",
     "category": "sail",
     "file": "sail-ldraw-85651-17x21-triangle.svg",
-    "widthMm": 139.294,
-    "heightMm": 166.472,
+    "widthMm": 139.082,
+    "heightMm": 166.428,
     "holes": [
       {
-        "cx": 131.5,
-        "cy": 7.597,
+        "cx": 131.34,
+        "cy": 7.55,
         "r": 2.654
       },
       {
-        "cx": 7.5,
-        "cy": 13.197,
+        "cx": 7.34,
+        "cy": 13.15,
         "r": 2.654
       },
       {
-        "cx": 7.5,
-        "cy": 158.797,
+        "cx": 7.34,
+        "cy": 158.75,
         "r": 2.654
       }
     ],
@@ -1044,34 +1044,34 @@
       "ldrawKeywords": "Black Pearl, set 4184",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-96714-17x12-trapezoid",
     "name": "Sail 17.5 x 12.5 Trapezoidal (LEGO 96714, Black Pearl)",
     "category": "sail",
     "file": "sail-ldraw-96714-17x12-trapezoid.svg",
-    "widthMm": 148.925,
-    "heightMm": 100.85,
+    "widthMm": 148.673,
+    "heightMm": 100.982,
     "holes": [
       {
-        "cx": 6.875,
-        "cy": 7.525,
+        "cx": 6.632,
+        "cy": 7.613,
         "r": 2.748
       },
       {
-        "cx": 142.075,
-        "cy": 7.525,
+        "cx": 141.832,
+        "cy": 7.613,
         "r": 2.748
       },
       {
-        "cx": 34.475,
-        "cy": 94,
+        "cx": 34.232,
+        "cy": 94.088,
         "r": 2.748
       },
       {
-        "cx": 114.475,
-        "cy": 94,
+        "cx": 114.232,
+        "cy": 94.088,
         "r": 2.748
       }
     ],
@@ -1088,49 +1088,49 @@
       "ldrawKeywords": "Black Pearl, set 4184",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.298 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-u767-12x10-trapezoid",
     "name": "Sail 12 x 10 Trapezoidal",
     "category": "sail",
     "file": "sail-ldraw-u767-12x10-trapezoid.svg",
-    "widthMm": 99.422,
-    "heightMm": 81.422,
+    "widthMm": 99.24,
+    "heightMm": 81.359,
     "holes": [
       {
-        "cx": 5.722,
-        "cy": 5.684,
+        "cx": 5.696,
+        "cy": 5.649,
         "r": 2.748
       },
       {
-        "cx": 93.722,
-        "cy": 5.684,
+        "cx": 93.696,
+        "cy": 5.649,
         "r": 2.748
       },
       {
-        "cx": 21.722,
-        "cy": 63.372,
+        "cx": 21.696,
+        "cy": 63.337,
         "r": 2.748
       },
       {
-        "cx": 37.597,
-        "cy": 63.572,
+        "cx": 37.571,
+        "cy": 63.537,
         "r": 2.748
       },
       {
-        "cx": 61.834,
-        "cy": 63.572,
+        "cx": 61.808,
+        "cy": 63.537,
         "r": 2.748
       },
       {
-        "cx": 77.722,
-        "cy": 63.372,
+        "cx": 77.696,
+        "cy": 63.337,
         "r": 2.748
       },
       {
-        "cx": 49.722,
-        "cy": 75.684,
+        "cx": 49.696,
+        "cy": 75.649,
         "r": 2.748
       }
     ],
@@ -1146,29 +1146,29 @@
       "ldrawStatus": "Part UPDATE 2025-04",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.199 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-u768-11x9-trapezoid",
     "name": "Sail 11 x 9 Trapezoidal",
     "category": "sail",
     "file": "sail-ldraw-u768-11x9-trapezoid.svg",
-    "widthMm": 69.7,
-    "heightMm": 85.319,
+    "widthMm": 69.751,
+    "heightMm": 85.294,
     "holes": [
       {
-        "cx": 6.862,
-        "cy": 6.684,
+        "cx": 6.843,
+        "cy": 6.682,
         "r": 2.665
       },
       {
-        "cx": 62.863,
-        "cy": 14.284,
+        "cx": 62.843,
+        "cy": 14.282,
         "r": 2.665
       },
       {
-        "cx": 62.863,
-        "cy": 58.284,
+        "cx": 62.843,
+        "cy": 58.282,
         "r": 2.665
       }
     ],
@@ -1184,54 +1184,54 @@
       "ldrawStatus": "Part UPDATE 2024-01",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.171 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-u9496-15x22-triangle-8-holes",
     "name": "Sail 15 x 22 Triangular with 8 Holes (BL sailbb08)",
     "category": "sail",
     "file": "sail-ldraw-u9496-15x22-triangle-8-holes.svg",
-    "widthMm": 115.65,
-    "heightMm": 176.797,
+    "widthMm": 115.69,
+    "heightMm": 176.766,
     "holes": [
       {
-        "cx": 6.825,
-        "cy": 7.597,
+        "cx": 6.796,
+        "cy": 7.59,
         "r": 2.609
       },
       {
-        "cx": 108.825,
-        "cy": 13.397,
+        "cx": 108.796,
+        "cy": 13.39,
         "r": 2.609
       },
       {
-        "cx": 93.025,
-        "cy": 39.197,
+        "cx": 92.996,
+        "cy": 39.19,
         "r": 2.609
       },
       {
-        "cx": 76.825,
-        "cy": 64.997,
+        "cx": 76.796,
+        "cy": 64.99,
         "r": 2.609
       },
       {
-        "cx": 59.825,
-        "cy": 90.797,
+        "cx": 59.796,
+        "cy": 90.79,
         "r": 2.609
       },
       {
-        "cx": 43.625,
-        "cy": 118.197,
+        "cx": 43.596,
+        "cy": 118.19,
         "r": 2.609
       },
       {
-        "cx": 26.625,
-        "cy": 143.597,
+        "cx": 26.596,
+        "cy": 143.59,
         "r": 2.609
       },
       {
-        "cx": 10.025,
-        "cy": 169.197,
+        "cx": 9.996,
+        "cy": 169.19,
         "r": 2.609
       }
     ],
@@ -1248,34 +1248,34 @@
       "ldrawKeywords": "BrickLink sailbb08, Rebrickable 71308, set 6271",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "sail-ldraw-28981-oval-10x5",
     "name": "Fabric Oval 10 x 5 (LEGO 28981, hammock / small sail)",
     "category": "sail",
     "file": "sail-ldraw-28981-oval-10x5.svg",
-    "widthMm": 79.622,
-    "heightMm": 37.272,
+    "widthMm": 79.61,
+    "heightMm": 37.078,
     "holes": [
       {
-        "cx": 6.487,
-        "cy": 13.122,
+        "cx": 6.48,
+        "cy": 13.02,
         "r": 2.536
       },
       {
-        "cx": 73.125,
-        "cy": 13.122,
+        "cx": 73.117,
+        "cy": 13.02,
         "r": 2.536
       },
       {
-        "cx": 6.487,
-        "cy": 24.159,
+        "cx": 6.48,
+        "cy": 24.058,
         "r": 2.536
       },
       {
-        "cx": 73.125,
-        "cy": 24.159,
+        "cx": 73.117,
+        "cy": 24.058,
         "r": 2.536
       }
     ],
@@ -1292,7 +1292,7 @@
       "ldrawKeywords": "Hammock, Set 31063, Set 60153",
       "contributorAgreement": "https://www.ldraw.org/article/349.html"
     },
-    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles"
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.159 mm); near-circular holes replaced by fitted circles"
   },
   {
     "id": "cape-obtrt-standard",

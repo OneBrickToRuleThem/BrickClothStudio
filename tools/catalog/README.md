@@ -7,6 +7,7 @@ These scripts generate `community-scans/catalog/` (normalised SVGs, `catalog.jso
 | `manifest.json` | **Input.** One entry per catalogue design: id, name, category, plus either an LDraw part number + rotation, or a source SVG + licence + scale rule |
 | `build-catalog.mjs` | Builds every manifest entry and writes `community-scans/catalog/*.svg`, `catalog.json`, and the attribution table in the catalogue README |
 | `ldraw-to-outline.mjs` | Library + CLI that turns a flat LDraw sheet-fabric part into a 2D mm outline with holes |
+| `smooth.mjs` | Polyline → smooth Bézier path: corner detection, Taubin smoothing between corners, Schneider cubic fitting |
 | `lib.mjs` | Geometry helpers: path flattening (via svgpath), bbox, polygon area, RDP simplification, path formatting, and a tiny dependency-free PNG rasteriser for previews |
 | `sources/brick-capes-svg-standard-cape.svg` | Verbatim copy of `Capes/standard-cape.svg` from [OneBrickToRuleThem/brick-capes-svg](https://github.com/OneBrickToRuleThem/brick-capes-svg) (same author as this repo), used as build input |
 
@@ -44,6 +45,8 @@ LDraw models unformed cloth parts (`!CATEGORY Minifig Neckwear`, `Sheet Fabric`,
 3. **Project** onto the other two axes at **1 LDU = 0.4 mm** (LDraw standard: 1 stud = 20 LDU = 8 mm). Then rotate or flip as the manifest says. Capes and skirts use 180° so the neck or waist is at the top.
 4. **Rasterise** all faces at 40 px/mm. Parts over 200 mm drop to 32–36 px/mm so the raster stays ≤ 8000 px. The pixel boundary loops are traced ("crack following"), steps are removed (edge midpoints + 3-tap smoothing), and RDP simplification is applied at 0.03 mm. The resulting error is below 0.05 mm, which is far under fabric/cutter tolerance.
 5. **Classify loops.** The largest loop is the outline. An inner loop is a hole `<circle>` if its radius deviates from the fitted circle by ≤ 15 % (centre = bbox centre, radius = area-equivalent). Otherwise it is a `<path class="cutout">`.
+
+6. **Smooth** (`smooth.mjs`). LDraw cloth is faceted triangles, so the raw outline is a choppy polyline. Each outline and cutout is split at real corners: a vertex turning > 40° (`cornerDeg`) whose turn stays concentrated when the measuring window shrinks, so tight smooth arcs like keyholes are not mistaken for corners. Runs between corners are resampled and Taubin-smoothed with their ends pinned. Straight runs become `L` segments and the rest are fitted with cubic Béziers (Schneider), using tolerance ≈ 0.2 % of the part size, clamped to 0.04–0.3 mm and tightened for small features. The origin is then re-normalised to the curve's bbox. To opt out per entry, set `"smooth": false` (used for the deliberately pixelated u9490) or tune `"cornerDeg"`.
 
 Thin slits that LDraw models as narrow gaps survive at 40 px/mm. For example, the centre slit from the neck to the keyhole of 50231 becomes part of the outline, as a ~0.03 mm wide notch (the cutter just cuts it twice).
 
