@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Cape with Pointed Ends and Collar (LEGO 42450 / BL 43906, Dracula)
+  ID: cape-ldraw-42450-pointed-collar
+  Category: cape
+  Size: 40.6 x 64.069 mm
+  Source: https://library.ldraw.org/library/official/parts/42450.dat
+  Author: Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Notes: Double-ended: the upper half folds over as a pointed collar.
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="40.6mm" height="64.069mm" viewBox="0 0 40.6 64.069" data-catalog-id="cape-ldraw-42450-pointed-collar">
+  <title>Cape with Pointed Ends and Collar (LEGO 42450 / BL 43906, Dracula)</title>
+  <path id="outline" class="outline" d="M 2.716,0 L 2.784,0 L 3.525,0.459 L 3.762,0.672 L 4.962,1.997 L 7.387,4.972 L 8.188,5.547 L 32.459,5.544 L 33.263,4.922 L 35.688,1.947 L 37,0.509 L 37.841,0 L 37.9,0.009 L 38.172,0.287 L 38.3,1.109 L 38.297,2.581 L 37.572,5.881 L 36.322,9.756 L 33.922,16.031 L 31.547,21.356 L 31.412,21.622 L 29.838,24.022 L 28.737,25.197 L 28.575,26.059 L 28.753,26.956 L 29.412,27.847 L 30.362,28.922 L 31.572,30.963 L 32.247,32.313 L 33.047,33.938 L 35.422,39.938 L 39.847,57.113 L 40.6,61.259 L 40.572,62.581 L 40.209,63.144 L 39.7,62.984 L 37.938,61.297 L 35.813,58.497 L 34.888,57.472 L 34.4,57.484 L 33.563,58.447 L 30.497,63.906 L 30.084,64.069 L 29.966,64.069 L 29.553,63.906 L 26.263,58.622 L 25.388,57.647 L 24.875,57.659 L 24.063,58.572 L 20.763,63.872 L 20.359,64.069 L 20.241,64.069 L 19.862,63.897 L 16.612,58.672 L 15.712,57.647 L 15.2,57.659 L 14.362,58.597 L 11.063,63.897 L 10.634,64.069 L 10.516,64.069 L 10.112,63.897 L 7.037,58.422 L 6.162,57.472 L 5.662,57.497 L 4.737,58.572 L 2.712,61.247 L 0.9,62.984 L 0.391,63.144 L 0.103,62.706 L 0.025,62.484 L 0,61.334 L 0.753,57.162 L 5.178,39.988 L 7.553,33.963 L 8.203,32.637 L 9.053,30.938 L 10.263,28.897 L 11.237,27.797 L 11.872,26.931 L 12.047,26.006 L 11.862,25.172 L 10.737,23.972 L 9.153,21.556 L 6.678,16.006 L 4.278,9.731 L 3.028,5.856 L 2.328,2.656 L 2.325,1.009 L 2.378,0.637 L 2.453,0.262 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="15.112" cy="19.872" r="2.511" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="25.512" cy="19.872" r="2.511" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="15.137" cy="32.122" r="2.511" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="25.463" cy="32.122" r="2.511" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path class="cutout" d="M 20.241,11.65 L 19.741,11.75 L 19.188,12.147 L 18.878,12.613 L 18.775,13.259 L 18.878,13.781 L 19.275,14.334 L 19.741,14.644 L 20.297,14.763 L 20.297,23.431 L 19.366,23.625 L 18.487,24.222 L 17.953,25.037 L 17.775,26.059 L 17.953,26.956 L 18.55,27.834 L 19.366,28.369 L 20.297,28.563 L 20.297,37.231 L 19.741,37.35 L 19.188,37.747 L 18.878,38.213 L 18.775,38.859 L 18.878,39.381 L 19.275,39.934 L 19.741,40.244 L 20.362,40.347 L 20.859,40.244 L 21.388,39.897 L 21.722,39.406 L 21.847,38.787 L 21.722,38.188 L 21.388,37.697 L 20.859,37.35 L 20.328,37.231 L 20.328,28.563 L 21.234,28.369 L 22.097,27.806 L 22.647,26.981 L 22.847,25.988 L 22.647,25.013 L 22.097,24.188 L 21.234,23.625 L 20.328,23.431 L 20.328,14.763 L 20.859,14.644 L 21.388,14.297 L 21.722,13.806 L 21.847,13.188 L 21.722,12.587 L 21.375,12.084 L 20.859,11.75 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Skirt 1.5L Fringed with Stepped Edge (LEGO 18200)
+  ID: skirt-ldraw-18200-fringed-stepped
+  Category: skirt
+  Size: 44.122 x 20.397 mm
+  Source: https://library.ldraw.org/library/official/parts/18200.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="44.122mm" height="20.397mm" viewBox="0 0 44.122 20.397" data-catalog-id="skirt-ldraw-18200-fringed-stepped">
+  <title>Skirt 1.5L Fringed with Stepped Edge (LEGO 18200)</title>
+  <path id="outline" class="outline" d="M 1.937,0.003 L 6.384,0 L 7.131,0.153 L 7.809,0.625 L 8.219,1.241 L 8.372,1.987 L 8.372,7.963 L 8.409,8 L 13.719,7.984 L 13.725,1.916 L 13.875,1.216 L 14.3,0.591 L 15.037,0.128 L 15.684,0 L 20.109,0 L 20.856,0.153 L 21.534,0.625 L 21.944,1.241 L 22.097,2.012 L 22.097,7.963 L 22.134,8 L 35.731,7.997 L 35.747,2.013 L 35.9,1.241 L 36.309,0.625 L 36.988,0.153 L 37.734,0 L 42.159,0 L 42.881,0.153 L 43.531,0.578 L 43.759,0.9 L 43.969,1.216 L 44.122,1.938 L 44.119,14.709 L 43.531,15.272 L 41.572,15.288 L 41.175,15.691 L 41.169,17.109 L 40.681,17.672 L 38.922,17.688 L 38.525,18.091 L 38.519,19.884 L 38.031,20.397 L 11.412,20.397 L 11,19.834 L 10.984,18.15 L 10.581,17.853 L 8.862,17.847 L 8.509,17.45 L 8.472,17.362 L 8.447,15.738 L 7.956,15.403 L 6.172,15.388 L 5.65,14.934 L 5.647,13.313 L 5.597,13.238 L 5.184,12.925 L 3.237,12.922 L 2.875,12.434 L 2.847,10.888 L 2.406,10.528 L 0.437,10.522 L 0,10.084 L 0,1.941 L 0.15,1.241 L 0.587,0.578 L 1.237,0.153 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.172" cy="4" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.897" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="39.947" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

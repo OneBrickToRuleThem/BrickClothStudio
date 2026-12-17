@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Sail 17.5 x 12.5 Trapezoidal (LEGO 96714, Black Pearl)
+  ID: sail-ldraw-96714-17x12-trapezoid
+  Category: sail
+  Size: 148.925 x 100.85 mm
+  Source: https://library.ldraw.org/library/official/parts/96714.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee, Holly-Wood, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="148.925mm" height="100.85mm" viewBox="0 0 148.925 100.85" data-catalog-id="sail-ldraw-96714-17x12-trapezoid">
+  <title>Sail 17.5 x 12.5 Trapezoidal (LEGO 96714, Black Pearl)</title>
+  <path id="outline" class="outline" d="M 7.941,0.003 L 8.912,0 L 12.009,0.428 L 14.509,1.728 L 21.675,7.262 L 30.2,13.463 L 43.916,21.497 L 56.566,25.772 L 65.663,27.275 L 74.463,27.844 L 83.263,27.275 L 92.359,25.772 L 105.009,21.497 L 118.575,13.563 L 127.325,7.212 L 134.375,1.763 L 136.841,0.453 L 140.038,0 L 142.713,0.025 L 143.109,0.103 L 145.9,1.213 L 148.222,3.741 L 148.925,6.262 L 148.697,8.834 L 147.872,13.159 L 146.047,21.034 L 141.697,36.959 L 134.172,63.859 L 128.222,82.859 L 123.922,93.734 L 122.213,96.6 L 119.6,99.213 L 118.259,99.997 L 115.809,100.672 L 112.463,100.85 L 106.963,100.775 L 91.388,100.425 L 74.488,99.95 L 57.538,100.425 L 41.963,100.775 L 36.463,100.85 L 33.116,100.672 L 30.666,99.997 L 29.3,99.188 L 26.738,96.625 L 25.053,93.834 L 20.653,82.684 L 14.603,63.309 L 7.253,37.034 L 2.953,21.309 L 1.128,13.509 L 0.228,8.809 L 0,6.388 L 0.003,6.241 L 0.728,3.716 L 3.041,1.203 L 5.966,0.053 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="6.875" cy="7.525" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="142.075" cy="7.525" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="34.475" cy="94" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="114.475" cy="94" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

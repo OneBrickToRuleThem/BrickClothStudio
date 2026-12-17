@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Skirt 1.5L Fringed (LEGO 14295, Leia)
+  ID: skirt-ldraw-14295-fringed
+  Category: skirt
+  Size: 44.125 x 20.272 mm
+  Source: https://library.ldraw.org/library/official/parts/14295.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="44.125mm" height="20.272mm" viewBox="0 0 44.125 20.272" data-catalog-id="skirt-ldraw-14295-fringed">
+  <title>Skirt 1.5L Fringed (LEGO 14295, Leia)</title>
+  <path id="outline" class="outline" d="M 1.941,0.003 L 6.387,0 L 7.134,0.153 L 7.813,0.625 L 8.222,1.241 L 8.375,1.987 L 8.375,7.963 L 8.412,8 L 13.722,7.984 L 13.728,1.916 L 13.878,1.216 L 14.303,0.591 L 15.041,0.128 L 15.688,0 L 20.112,0 L 20.859,0.153 L 21.537,0.625 L 21.947,1.241 L 22.1,2.012 L 22.1,7.963 L 22.138,8 L 35.734,7.997 L 35.75,2.013 L 35.903,1.241 L 36.313,0.625 L 36.991,0.153 L 37.738,0 L 42.162,0 L 42.884,0.153 L 43.534,0.578 L 43.763,0.9 L 43.972,1.216 L 44.125,1.938 L 44.125,12.913 L 43.272,16.384 L 42.497,19.259 L 41.912,20.25 L 41.825,20.263 L 40.878,19.359 L 40.247,17.216 L 39.725,17.138 L 39.188,16.7 L 38.475,15.763 L 38.063,15.6 L 37.766,15.653 L 37.537,15.875 L 35.912,17.675 L 35.225,18.537 L 35.138,18.575 L 34.441,18.597 L 33.703,17.634 L 32.662,15.406 L 32.278,15.491 L 30.025,18.338 L 27.334,19.922 L 25.841,20.272 L 25.078,19.484 L 23.138,15.425 L 22.475,14.563 L 22.063,14.406 L 21.65,14.563 L 21.013,15.4 L 19.047,19.484 L 18.284,20.272 L 16.791,19.922 L 14.1,18.338 L 11.862,15.5 L 11.462,15.406 L 10.447,17.609 L 9.663,18.6 L 8.9,18.538 L 8.262,17.725 L 6.375,15.663 L 6.063,15.6 L 5.666,15.753 L 4.8,16.838 L 4.334,17.172 L 3.878,17.216 L 3.247,19.359 L 2.425,20.163 L 2.241,20.272 L 1.628,19.259 L 0.878,16.459 L 0,12.888 L 0.003,1.941 L 0.153,1.241 L 0.591,0.578 L 1.241,0.153 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.175" cy="4" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.9" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="39.95" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

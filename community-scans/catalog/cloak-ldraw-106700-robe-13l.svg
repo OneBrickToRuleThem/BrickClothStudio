@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Robe Cloth 13L Tall (LEGO 106700)
+  ID: cloak-ldraw-106700-robe-13l
+  Category: cloak
+  Size: 57.65 x 115.797 mm
+  Source: https://library.ldraw.org/library/unofficial/parts/106700.dat
+  Author: Philippe Hurbain [Philo]; edits by Philo; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Notes: Full-length robe/cloak; long slits separate the front panels.
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="57.65mm" height="115.797mm" viewBox="0 0 57.65 115.797" data-catalog-id="cloak-ldraw-106700-robe-13l">
+  <title>Robe Cloth 13L Tall (LEGO 106700)</title>
+  <path id="outline" class="outline" d="M 28.741,0 L 30.975,0.359 L 32.787,1.572 L 33.972,3.363 L 34.375,5.484 L 34.4,6.659 L 34.347,7.056 L 34.047,7.756 L 33.563,8.172 L 33.331,8.684 L 33.575,9.234 L 34.091,9.444 L 34.559,9.45 L 34.597,9.563 L 36.553,22.256 L 36.613,22.322 L 44.522,22.306 L 46.45,9.684 L 46.6,7.834 L 46.6,6.334 L 46.678,4.888 L 47.003,3.363 L 48.225,1.534 L 50.016,0.35 L 52.013,0.047 L 52.287,0.047 L 54.359,0.35 L 56.238,1.597 L 57.338,3.297 L 57.397,3.463 L 57.65,4.884 L 57.634,115.794 L 41.113,115.797 L 40.678,115.456 L 40.678,115.013 L 41.947,109.131 L 42.775,104.334 L 43.3,99.409 L 43.625,94.309 L 43.675,91.884 L 43.325,82.634 L 41.4,63.434 L 41.075,55.959 L 41.35,48.884 L 41.75,44.084 L 43.8,29.459 L 43.522,28.287 L 42.8,27.209 L 41.784,26.55 L 40.537,26.278 L 39.291,26.55 L 38.25,27.234 L 37.578,28.262 L 37.325,29.484 L 39.35,44.209 L 39.75,49.084 L 40.05,55.859 L 39.7,63.334 L 37.775,82.534 L 37.45,91.984 L 37.475,94.534 L 37.8,99.534 L 38.35,104.284 L 39.153,109.181 L 40.397,114.938 L 40.397,115.481 L 39.988,115.797 L 17.662,115.797 L 17.253,115.481 L 17.253,114.938 L 18.497,109.181 L 19.3,104.284 L 19.85,99.534 L 20.175,94.534 L 20.2,91.984 L 19.875,82.534 L 17.95,63.334 L 17.6,55.859 L 17.9,49.084 L 18.3,44.209 L 20.325,29.484 L 20.072,28.263 L 19.4,27.234 L 18.359,26.55 L 17.112,26.278 L 15.866,26.55 L 14.85,27.209 L 14.128,28.287 L 13.85,29.459 L 15.9,44.084 L 16.3,48.884 L 16.575,55.959 L 16.25,63.434 L 14.325,82.634 L 13.975,91.884 L 14.025,94.309 L 14.35,99.409 L 14.875,104.334 L 15.703,109.131 L 16.972,115.013 L 16.972,115.456 L 16.537,115.797 L 0.003,115.781 L 0,4.884 L 0.253,3.463 L 0.312,3.297 L 1.412,1.597 L 3.291,0.35 L 5.362,0.047 L 5.637,0.047 L 7.634,0.35 L 9.425,1.534 L 10.647,3.363 L 10.972,4.888 L 11.05,6.334 L 11.05,7.834 L 11.2,9.684 L 13.128,22.306 L 21.037,22.322 L 21.097,22.256 L 23.053,9.563 L 23.091,9.45 L 23.559,9.444 L 24.075,9.234 L 24.319,8.684 L 24.088,8.172 L 23.603,7.756 L 23.303,7.056 L 23.25,6.659 L 23.275,5.484 L 23.678,3.363 L 24.862,1.572 L 26.675,0.359 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="5.475" cy="5.472" r="2.452" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="28.825" cy="5.472" r="2.449" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="52.175" cy="5.472" r="2.452" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

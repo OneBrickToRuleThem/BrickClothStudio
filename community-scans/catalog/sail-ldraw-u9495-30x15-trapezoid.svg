@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Sail 30 x 15 Trapezoidal
+  ID: sail-ldraw-u9495-30x15-trapezoid
+  Category: sail
+  Size: 250.063 x 119.406 mm
+  Source: https://library.ldraw.org/library/official/parts/u9495.dat
+  Author: Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 32 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="250.063mm" height="119.406mm" viewBox="0 0 250.063 119.406" data-catalog-id="sail-ldraw-u9495-30x15-trapezoid">
+  <title>Sail 30 x 15 Trapezoidal</title>
+  <path id="outline" class="outline" d="M 7.77,0.004 L 8.262,0.035 L 14.543,1.41 L 40.863,7.809 L 64.207,11.371 L 89.578,14.219 L 112.453,15.188 L 137.609,15.188 L 160.484,14.219 L 185.359,11.438 L 209.199,7.809 L 235.52,1.41 L 241.984,0 L 245.262,0.191 L 247.813,1.766 L 249.652,4.395 L 250.063,7.297 L 249.688,10.672 L 249.621,10.918 L 247.16,16.645 L 242.66,28.582 L 235.473,50.738 L 229.691,71.27 L 224.441,95.457 L 221.527,111.699 L 221.09,113.512 L 219.859,115.813 L 218.547,117.5 L 218.324,117.684 L 216.262,118.809 L 213.672,119.406 L 209.141,119.406 L 185.703,117 L 160.266,116 L 137.328,115 L 112.734,115 L 89.797,116 L 64.891,116.969 L 40.922,119.406 L 36.391,119.406 L 33.801,118.809 L 31.625,117.609 L 30.203,115.813 L 28.973,113.512 L 28.535,111.699 L 25.621,95.457 L 20.559,72.082 L 20.215,70.707 L 14.59,50.738 L 7.465,28.77 L 2.902,16.645 L 0.379,10.699 L 0,7.141 L 0.379,4.488 L 0.516,4.219 L 2.25,1.766 L 4.801,0.191 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.438" cy="7.609" r="2.607" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="242.625" cy="7.609" r="2.607" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="37.031" cy="112" r="2.607" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="213.031" cy="112" r="2.607" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

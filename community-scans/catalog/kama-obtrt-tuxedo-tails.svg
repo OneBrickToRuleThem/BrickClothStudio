@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Tuxedo Tails (OneBrickToRuleThem)
+  ID: kama-obtrt-tuxedo-tails
+  Category: kama
+  Size: 32.106 x 21.588 mm
+  Source: https://github.com/OneBrickToRuleThem/BrickClothStudio/blob/main/community-scans/TuxedoTails.svg
+  Author: OneBrickToRuleThem
+  License: BrickClothStudio Non-Commercial License (repo LICENSE) (../../LICENSE)
+  Retrieved: 2026-12-17
+  Modifications: Normalised to the catalogue format: fill removed, red 0.1 mm cut stroke, origin moved to the outline bounding box; uniformly scaled x0.21009 from the source file (152.822 x 102.76 -> 32.106 x 21.588 mm); circular holes replaced by fitted circles
+  Notes: Source file was not at 1:1 (152.8 x 102.8 mm with 24 mm holes). Rescaled so the mean centre-to-centre pitch of the 4 attachment holes is 8.0 mm (1 LEGO stud), which yields ~5.0 mm holes, consistent with LDraw skirt/cape holes (5.06 mm). SCALE IS AN ASSUMPTION - please confirm.
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="32.106mm" height="21.588mm" viewBox="0 0 32.106 21.588" data-catalog-id="kama-obtrt-tuxedo-tails">
+  <title>Tuxedo Tails (OneBrickToRuleThem)</title>
+  <path id="outline" class="outline" d="M12.1677 21.5009C11.8202 21.2779 10.7074 19.9441 10.4442 19.4351 10.3979 19.3455 10.2996 19.1832 10.2258 19.0745 10.0976 18.8855 9.8804 18.4537 9.2562 17.1464 8.8069 16.2055 8.3782 15.6749 7.582 15.0744 7.3832 14.9246 7.1194 14.7127 6.9958 14.6036 6.8721 14.4946 6.575 14.2428 6.3357 14.044 5.4063 13.2725 3.1442 11.3246 2.85 11.0425 2.3407 10.5541 2.0284 10.2708 1.7455 10.0406 1.5774 9.9037 1.4273 9.7778 1.412 9.7607 1.3967 9.7436 1.1564 9.5422 0.878 9.3131-0.031 8.5652 0.0065 8.644 0.0001 7.4681-0.0049 6.5589 0.0616 3.7056 0.1059 2.927 0.1155 2.7589 0.1396 2.3337 0.1595 1.9821 0.2841-0.2161 0.039-0.0396 2.8572 0.0382 3.8202 0.0648 5.1459 0.1006 5.8032 0.1179 7.313 0.1575 7.6554 0.1852 7.9923 0.2953 8.184 0.3579 8.3637 0.374 8.6038 0.35 8.7908 0.3314 9.6317 0.3007 10.4724 0.2819 11.3131 0.2631 12.4012 0.2287 12.8903 0.2056 13.6818 0.1683 21.4771 0.1201 22.8956 0.1438 23.417 0.1525 23.4661 0.1634 23.6872 0.3202 23.9229 0.4874 23.9229 0.4874 24.1514 0.3037 24.3987 0.1049 25.4088 0.0644 30.1263 0.0644 32.1502 0.0644 32.1079 0.0276 32.1053 1.7875 32.094 9.4046 32.2122 8.5538 31.0433 9.4318 30.7859 9.6251 30.0853 10.2105 29.4863 10.7325 28.2576 11.8034 27.5751 12.3849 25.8972 13.7908 23.597 15.7181 23.0953 16.3141 22.484 17.846 22.0406 18.957 21.1609 20.1932 20.1332 21.1498 19.3718 21.8584 19.1619 21.723 18.4664 20.0746 17.6168 18.0607 17.0992 16.337 16.5554 13.7105 16.4193 13.0532 16.2832 12.4429 16.2528 12.3543 16.2225 12.2657 16.1976 12.1249 16.1976 12.0415 16.1976 11.9581 16.1618 11.8601 16.118 11.8237 15.9417 11.6774 15.8142 12.0797 15.3966 14.0996 14.8655 16.6693 13.9807 19.303 13.0824 20.9884 12.7833 21.5495 12.4951 21.711 12.1677 21.5009Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.055" cy="4.164" r="2.531" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="11.916" cy="4.3" r="2.52" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="19.994" cy="4.268" r="2.51" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="28.055" cy="4.203" r="2.533" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

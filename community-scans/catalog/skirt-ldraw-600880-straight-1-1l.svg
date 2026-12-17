@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Skirt 1.1L Straight Bottom (LEGO 600880 / BL 99257)
+  ID: skirt-ldraw-600880-straight-1-1l
+  Category: skirt
+  Size: 44.125 x 16.797 mm
+  Source: https://library.ldraw.org/library/official/parts/600880.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="44.125mm" height="16.797mm" viewBox="0 0 44.125 16.797" data-catalog-id="skirt-ldraw-600880-straight-1-1l">
+  <title>Skirt 1.1L Straight Bottom (LEGO 600880 / BL 99257)</title>
+  <path id="outline" class="outline" d="M 1.941,0.003 L 6.387,0 L 7.134,0.153 L 7.813,0.625 L 8.222,1.241 L 8.375,1.987 L 8.375,7.963 L 8.412,8 L 13.722,7.984 L 13.728,1.916 L 13.878,1.216 L 14.303,0.591 L 15.041,0.128 L 15.688,0 L 20.112,0 L 20.859,0.153 L 21.537,0.625 L 21.947,1.241 L 22.1,2.012 L 22.1,7.963 L 22.138,8 L 35.734,7.997 L 35.75,2.013 L 35.903,1.241 L 36.313,0.625 L 36.991,0.153 L 37.738,0 L 42.162,0 L 42.884,0.153 L 43.534,0.578 L 43.763,0.9 L 43.972,1.216 L 44.125,1.938 L 44.122,16.784 L 0.016,16.797 L 0,1.963 L 0.153,1.241 L 0.578,0.591 L 1.241,0.153 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.175" cy="4" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.9" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="39.95" cy="4" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

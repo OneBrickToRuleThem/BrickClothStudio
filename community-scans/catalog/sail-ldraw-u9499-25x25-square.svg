@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Sail 25 x 25 Square
+  ID: sail-ldraw-u9499-25x25-square
+  Category: sail
+  Size: 218.438 x 205.191 mm
+  Source: https://library.ldraw.org/library/official/parts/u9499.dat
+  Author: Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="218.438mm" height="205.191mm" viewBox="0 0 218.438 205.191" data-catalog-id="sail-ldraw-u9499-25x25-square">
+  <title>Sail 25 x 25 Square</title>
+  <path id="outline" class="outline" d="M 8.181,0 L 8.479,0 L 11.201,0.972 L 17.597,4.271 L 37.569,13.965 L 49.292,18.215 L 60.514,21.215 L 72.458,23.604 L 84.344,25.191 L 96.816,25.608 L 121.649,25.608 L 133.705,25.219 L 145.979,23.604 L 158.063,21.188 L 168.951,18.271 L 180.674,14.049 L 200.396,4.493 L 207.181,1 L 209.986,0 L 213.257,0.194 L 215.802,1.76 L 215.899,1.858 L 217.66,4.403 L 218.438,7.125 L 218.049,10.813 L 216.215,16.507 L 210.444,31.597 L 203.222,60.708 L 193.219,115.594 L 188.497,156.899 L 185.441,181.427 L 184.247,193.344 L 184.049,197.84 L 183.66,199.396 L 182.483,201.552 L 181.052,203.399 L 178.84,204.604 L 176.288,204.997 L 170.622,205.191 L 169.649,205.191 L 145.622,203.969 L 121.899,202.997 L 96.566,202.997 L 72.205,203.997 L 48.788,205.191 L 47.844,205.191 L 42.149,204.997 L 39.597,204.604 L 37.458,203.438 L 37.316,203.302 L 35.983,201.58 L 34.833,199.479 L 34.389,197.785 L 34.191,193.233 L 32.997,181.316 L 29.969,157.038 L 25.219,115.51 L 15.215,60.653 L 7.993,31.569 L 2.222,16.479 L 0.389,10.785 L 0,7.153 L 0.778,4.431 L 2.566,1.83 L 5.208,0.194 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.83" cy="7.594" r="2.61" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="210.622" cy="7.594" r="2.611" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="45.219" cy="197.788" r="2.61" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="173.219" cy="197.788" r="2.61" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

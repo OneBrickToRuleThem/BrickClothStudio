@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Scalloped Cape, 5 Points (LEGO 56630, Batman)
+  ID: cape-ldraw-56630-scalloped-5
+  Category: cape
+  Size: 38.925 x 34.925 mm
+  Source: https://library.ldraw.org/library/official/parts/56630.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="38.925mm" height="34.925mm" viewBox="0 0 38.925 34.925" data-catalog-id="cape-ldraw-56630-scalloped-5">
+  <title>Scalloped Cape, 5 Points (LEGO 56630, Batman)</title>
+  <path id="outline" class="outline" d="M 13.116,0.003 L 16.384,0.003 L 17.225,0.412 L 17.638,0.9 L 17.891,1.097 L 18.591,1.397 L 19.362,1.425 L 19.447,1.466 L 19.447,9.734 L 18.775,9.938 L 18.237,10.475 L 18.028,11.209 L 18.237,11.925 L 18.791,12.472 L 19.463,12.65 L 20.184,12.447 L 20.688,11.95 L 20.897,11.209 L 20.688,10.45 L 20.184,9.953 L 19.478,9.734 L 19.478,1.466 L 19.563,1.425 L 20.334,1.397 L 20.984,1.122 L 21.15,1.037 L 21.7,0.412 L 22.541,0.003 L 25.813,0 L 26.859,0.203 L 27.85,0.787 L 28.862,1.9 L 29.697,3.166 L 30.447,4.541 L 31.147,5.991 L 33.022,10.791 L 34.822,15.741 L 35.647,18.566 L 37.297,24.841 L 38.022,28.091 L 38.697,31.441 L 38.925,32.863 L 38.822,33.684 L 38.45,34.037 L 37.8,33.838 L 36.963,32.975 L 36.113,31.725 L 34.825,30.613 L 33.338,30.25 L 32.063,30.75 L 31.228,31.916 L 29.862,34.425 L 29.434,34.847 L 29.013,34.925 L 28.9,34.888 L 28.213,34.4 L 27.688,33.55 L 26.737,32.175 L 25.925,31.338 L 24.909,30.753 L 23.912,30.65 L 23.716,30.653 L 22.741,31.028 L 22,31.663 L 21.813,31.85 L 20.662,33.825 L 20.172,34.559 L 19.859,34.797 L 19.537,34.875 L 19.141,34.822 L 18.713,34.5 L 18.313,33.9 L 17.075,31.788 L 16.2,31.038 L 15.188,30.65 L 14.016,30.753 L 13,31.338 L 12.212,32.15 L 11.337,33.4 L 10.697,34.434 L 9.959,34.922 L 9.491,34.847 L 9.087,34.45 L 7.747,31.991 L 6.887,30.775 L 6.809,30.703 L 5.612,30.25 L 4.075,30.638 L 2.812,31.725 L 1.962,32.975 L 1.125,33.838 L 0.491,34.047 L 0.137,33.725 L 0,32.813 L 0.028,32.566 L 0.928,27.991 L 1.803,24.166 L 3.378,18.216 L 4.103,15.766 L 5.028,13.141 L 6.553,9.116 L 7.803,5.941 L 8.378,4.741 L 9.278,3.091 L 10.087,1.875 L 11.075,0.787 L 12.066,0.203 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="14.462" cy="5.313" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="24.463" cy="5.313" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

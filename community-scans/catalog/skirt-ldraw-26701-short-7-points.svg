@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Short Skirt with 7 Points (LEGO 26701)
+  ID: skirt-ldraw-26701-short-7-points
+  Category: skirt
+  Size: 48.05 x 17.6 mm
+  Source: https://library.ldraw.org/library/unofficial/parts/26701.dat
+  Author: Evert-Jan Boer [ejboer]; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="48.05mm" height="17.6mm" viewBox="0 0 48.05 17.6" data-catalog-id="skirt-ldraw-26701-short-7-points">
+  <title>Short Skirt with 7 Points (LEGO 26701)</title>
+  <path id="outline" class="outline" d="M 0.341,0.003 L 7.688,0 L 7.809,0.028 L 7.962,0.15 L 8.05,0.362 L 8.05,7.963 L 8.087,8 L 15.984,7.997 L 16,0.363 L 16.087,0.15 L 16.241,0.028 L 16.362,0 L 31.809,0.028 L 31.963,0.15 L 32.05,0.362 L 32.066,7.997 L 39.984,7.997 L 40,0.363 L 40.088,0.15 L 40.241,0.028 L 40.363,0 L 47.809,0.028 L 47.963,0.15 L 48.05,0.362 L 48.047,12.009 L 47.522,13.434 L 46.797,15.034 L 45.938,16.475 L 45.175,17.363 L 44.809,17.572 L 44.638,17.6 L 44.391,17.572 L 44.075,17.388 L 43.287,16.5 L 42.378,14.959 L 41.678,13.409 L 41.159,12.103 L 40.672,13.359 L 39.997,14.859 L 39.088,16.425 L 38.25,17.388 L 37.934,17.572 L 37.516,17.572 L 37.175,17.363 L 36.412,16.475 L 35.578,15.084 L 34.828,13.434 L 34.287,12.081 L 33.822,13.334 L 33.047,15.059 L 32.138,16.55 L 31.425,17.363 L 31.084,17.572 L 30.666,17.572 L 30.325,17.363 L 29.537,16.45 L 28.703,15.059 L 27.416,12.103 L 26.922,13.434 L 26.172,15.084 L 25.338,16.475 L 24.575,17.363 L 24.234,17.572 L 23.816,17.572 L 23.475,17.363 L 22.713,16.475 L 21.853,15.034 L 21.128,13.434 L 20.616,12.103 L 20.047,13.509 L 19.347,15.059 L 18.513,16.45 L 17.725,17.363 L 17.384,17.572 L 16.966,17.572 L 16.625,17.363 L 15.912,16.55 L 15.003,15.059 L 14.228,13.334 L 13.763,12.081 L 13.222,13.434 L 12.472,15.084 L 11.638,16.475 L 10.875,17.363 L 10.534,17.572 L 10.116,17.572 L 9.8,17.388 L 8.962,16.425 L 8.053,14.859 L 7.378,13.359 L 6.891,12.103 L 6.372,13.409 L 5.672,14.959 L 4.762,16.5 L 3.975,17.388 L 3.659,17.572 L 3.241,17.572 L 2.875,17.363 L 2.113,16.475 L 1.278,15.084 L 0.528,13.434 L 0.003,12.009 L 0,0.363 L 0.087,0.15 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="20.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="28.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="44.025" cy="4" r="2.809" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Sail 17 x 21 Triangular (LEGO 85651, Black Pearl)
+  ID: sail-ldraw-85651-17x21-triangle
+  Category: sail
+  Size: 139.294 x 166.472 mm
+  Source: https://library.ldraw.org/library/official/parts/85651.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee, Holly-Wood, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="139.294mm" height="166.472mm" viewBox="0 0 139.294 166.472" data-catalog-id="sail-ldraw-85651-17x21-triangle">
+  <title>Sail 17 x 21 Triangular (LEGO 85651, Black Pearl)</title>
+  <path id="outline" class="outline" d="M 131.966,0 L 134.759,0.475 L 137.163,2.322 L 138.713,4.647 L 138.772,4.838 L 139.294,7.209 L 138.947,9.581 L 138.872,9.756 L 137.713,11.872 L 132.638,19.447 L 127.363,26.922 L 115.713,43.122 L 95.838,69.022 L 73.188,97.297 L 49.113,125.972 L 28.313,148.647 L 18.163,159.197 L 17.425,159.934 L 12.75,164.234 L 10.459,165.894 L 8.388,166.472 L 5.788,166.297 L 5.616,166.269 L 3.175,165.059 L 1.237,162.922 L 0.253,160.731 L 0.175,160.384 L 0,157.884 L 1.003,154.863 L 2.422,151.656 L 4.547,146.606 L 6.197,140.556 L 8.697,130.081 L 11.2,111.809 L 12.475,90.609 L 12.475,89.784 L 11.8,66.909 L 10.2,51.234 L 8.072,39.213 L 6.122,30.662 L 4.722,25.838 L 2.997,20.588 L 1.278,16.856 L 0.353,14.506 L 0.203,11.713 L 1.713,8.697 L 4.091,6.775 L 6.913,5.872 L 9.334,6.2 L 18.516,8.369 L 28.038,9.797 L 39.313,10.847 L 52.813,11.272 L 68.163,11.072 L 90.438,8.997 L 112.284,5.344 L 121.084,3.269 L 125.934,1.719 L 129.491,0.325 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="131.5" cy="7.597" r="2.654" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.5" cy="13.197" r="2.654" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.5" cy="158.797" r="2.654" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

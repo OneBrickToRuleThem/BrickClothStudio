@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Tattered Pixelated Cape (BL 35904, Minecraft)
+  ID: cape-ldraw-u9490-tattered-pixelated
+  Category: cape
+  Size: 15 x 37.597 mm
+  Source: https://library.ldraw.org/library/official/parts/u9490.dat
+  Author: Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="15mm" height="37.597mm" viewBox="0 0 15 37.597" data-catalog-id="cape-ldraw-u9490-tattered-pixelated">
+  <title>Tattered Pixelated Cape (BL 35904, Minecraft)</title>
+  <path id="outline" class="outline" d="M 5.216,0 L 7.197,0.012 L 7.216,2.944 L 8.672,2.931 L 8.675,1.234 L 8.713,1.197 L 10.722,1.212 L 10.741,3.844 L 12.309,3.844 L 12.341,2.675 L 13.888,2.672 L 13.925,2.709 L 13.922,7.531 L 12.738,7.547 L 12.7,7.584 L 12.65,13.959 L 12.688,13.997 L 13.997,14.013 L 14.003,16.981 L 14.997,17.013 L 15,21.359 L 14.962,21.397 L 13.728,21.412 L 13.722,24.856 L 12.413,24.872 L 12.375,24.909 L 12.378,29.531 L 13.363,29.547 L 13.4,29.584 L 13.4,36.284 L 13.363,36.322 L 11.416,36.319 L 11.397,33.888 L 9.816,33.875 L 9.8,37.559 L 9.763,37.597 L 7.803,37.581 L 7.784,34.65 L 6.328,34.662 L 6.325,36.359 L 6.288,36.397 L 4.278,36.381 L 4.259,33.75 L 2.716,33.75 L 2.684,34.919 L 1.113,34.922 L 1.075,34.884 L 1.078,30.063 L 2.288,30.047 L 2.325,30.009 L 2.35,23.634 L 2.313,23.597 L 1.003,23.581 L 0.997,20.613 L 0.003,20.581 L 0,16.234 L 0.038,16.197 L 1.272,16.181 L 1.278,12.737 L 2.613,12.722 L 2.65,12.684 L 2.647,8.063 L 1.638,8.047 L 1.6,8.009 L 1.6,1.309 L 1.638,1.272 L 3.584,1.275 L 3.603,3.706 L 5.184,3.719 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.5" cy="18.797" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path class="cutout" d="M 6.816,6.45 L 6.797,7.831 L 5.503,7.862 L 5.516,9.444 L 7.459,9.444 L 7.475,8.159 L 7.513,8.122 L 8.647,8.137 L 8.666,9.444 L 10.147,9.431 L 10.147,7.962 L 9.328,7.931 L 9.309,6.45 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path class="cutout" d="M 6.866,26.75 L 6.847,28.331 L 5.303,28.363 L 5.316,29.919 L 7.784,29.919 L 7.803,28.363 L 9.122,28.331 L 9.109,26.75 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

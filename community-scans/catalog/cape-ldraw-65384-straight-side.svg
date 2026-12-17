@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Cape with Straight Side (LEGO 65384, Mandalorian)
+  ID: cape-ldraw-65384-straight-side
+  Category: cape
+  Size: 25.175 x 38.95 mm
+  Source: https://library.ldraw.org/library/official/parts/65384.dat
+  Author: Philippe Hurbain [Philo]; edits by Philo, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="25.175mm" height="38.95mm" viewBox="0 0 25.175 38.95" data-catalog-id="cape-ldraw-65384-straight-side">
+  <title>Cape with Straight Side (LEGO 65384, Mandalorian)</title>
+  <path id="outline" class="outline" d="M 9.641,0.003 L 9.909,0.003 L 10.3,0.688 L 11.216,1.197 L 11.441,1.297 L 12.547,1.541 L 12.55,10.913 L 11.85,11.163 L 11.313,11.675 L 11.1,12.413 L 11.278,13.209 L 11.916,13.822 L 12.613,14 L 13.325,13.788 L 13.897,13.234 L 14.097,12.484 L 13.888,11.7 L 13.35,11.163 L 12.625,10.913 L 12.641,1.528 L 13.809,1.272 L 14.784,0.747 L 14.913,0.65 L 15.288,0 L 18.163,0.15 L 20.984,0.553 L 23.038,2.95 L 24.597,5.691 L 25.122,7.216 L 25.175,8.988 L 24.625,16.288 L 24.2,24.038 L 23.975,32.088 L 23.95,37.363 L 23.909,37.772 L 20.413,38.275 L 16.087,38.775 L 12.388,38.95 L 9.088,38.775 L 4.763,38.275 L 1.253,37.759 L 1.2,31.788 L 0.975,23.987 L 0.55,16.238 L 0,8.938 L 0.078,7.091 L 0.578,5.691 L 2.138,2.95 L 4.175,0.562 L 7.013,0.15 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.1" cy="5.975" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="18.075" cy="5.975" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

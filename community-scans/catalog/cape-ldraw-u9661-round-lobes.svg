@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Cape with Round Lobes (Castle / Dragon Masters)
+  ID: cape-ldraw-u9661-round-lobes
+  Category: cape
+  Size: 34.05 x 35.997 mm
+  Source: https://library.ldraw.org/library/unofficial/parts/u9661.dat
+  Author: Chris Böhnke [KnightOfTarenta]; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="34.05mm" height="35.997mm" viewBox="0 0 34.05 35.997" data-catalog-id="cape-ldraw-u9661-round-lobes">
+  <title>Cape with Round Lobes (Castle / Dragon Masters)</title>
+  <path id="outline" class="outline" d="M 16.941,0 L 17.109,0 L 19.059,0.4 L 20.775,1.384 L 22.362,2.822 L 24.088,4.947 L 25.722,7.513 L 26.997,9.888 L 29.897,16.488 L 32.322,23.312 L 33.872,28.287 L 34.05,29.459 L 33.722,31.231 L 33.162,32.097 L 32.725,32.734 L 31.234,33.719 L 29.609,34.044 L 29.341,34.019 L 27.466,33.569 L 25.034,32.35 L 23.516,32 L 21.925,32.409 L 20.688,33.472 L 19.912,34.522 L 19.725,34.709 L 18.675,35.584 L 18.259,35.719 L 16.987,35.997 L 15.375,35.584 L 14.138,34.522 L 13.362,33.472 L 13.175,33.284 L 12.009,32.35 L 10.534,32 L 10.291,32.05 L 9.016,32.35 L 6.584,33.569 L 4.462,34.047 L 2.816,33.719 L 1.325,32.734 L 0.328,31.231 L 0,29.534 L 0.178,28.287 L 1.728,23.313 L 4.153,16.488 L 7.078,9.837 L 8.353,7.463 L 9.962,4.947 L 11.688,2.822 L 11.925,2.584 L 13.275,1.384 L 14.991,0.4 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.025" cy="4.997" r="2.353" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

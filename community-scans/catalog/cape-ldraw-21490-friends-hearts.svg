@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Friends Short Cape with Heart Holes (LEGO 21490)
+  ID: cape-ldraw-21490-friends-hearts
+  Category: cape
+  Size: 30.681 x 28.547 mm
+  Source: https://library.ldraw.org/library/official/parts/21490.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  Notes: Sized for mini-doll (Friends) figures. Heart-shaped decorative holes are emitted as cutout paths.
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="30.681mm" height="28.547mm" viewBox="0 0 30.681 28.547" data-catalog-id="cape-ldraw-21490-friends-hearts">
+  <title>Friends Short Cape with Heart Holes (LEGO 21490)</title>
+  <path id="outline" class="outline" d="M 9.003,0 L 9.172,0 L 10.087,0.559 L 12.825,2.822 L 13.359,3.887 L 13.438,5.084 L 13.125,6.097 L 11.663,7.459 L 9.087,9.634 L 8.578,9.525 L 8.025,9.772 L 7.766,10.263 L 7.766,10.906 L 8.063,11.409 L 8.553,11.619 L 9.237,11.509 L 9.584,11.081 L 9.616,10.612 L 9.737,10.459 L 11.663,8.834 L 12.9,7.872 L 17.797,7.875 L 20.988,10.509 L 21.034,10.563 L 21.066,11.031 L 21.438,11.509 L 22.1,11.622 L 22.622,11.394 L 22.912,10.859 L 22.909,10.288 L 22.634,9.763 L 22.075,9.522 L 21.588,9.634 L 19.063,7.509 L 17.55,6.122 L 17.238,5.109 L 17.316,3.862 L 17.825,2.847 L 20.513,0.609 L 21.503,0 L 22.947,0.15 L 24.263,0.984 L 25.2,2.172 L 27.475,4.722 L 28.284,5.887 L 29.084,8.763 L 29.388,11.709 L 29.963,16.484 L 30.681,25.059 L 29.537,26.184 L 27.622,27.244 L 27.022,27.469 L 25.022,28.094 L 22.725,28.447 L 20.525,28.547 L 18.903,28.394 L 17.488,27.759 L 16.272,26.8 L 15.3,26.422 L 14.337,26.834 L 13.122,27.794 L 11.772,28.394 L 10.15,28.547 L 9.525,28.547 L 7.925,28.447 L 5.653,28.094 L 3.178,27.319 L 1.162,26.209 L 0,25.097 L 0.688,16.634 L 1.262,11.834 L 1.563,8.909 L 1.941,7.387 L 2.391,5.862 L 3.225,4.672 L 5.375,2.272 L 6.438,0.959 L 7.728,0.15 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="8.612" cy="4.834" r="1.761" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="22.063" cy="4.834" r="1.76" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="15.338" cy="12.522" r="1.761" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path class="cutout" d="M 9.978,23.925 L 9.766,24.138 L 9.659,24.506 L 9.325,25.022 L 8.716,25.513 L 8.644,25.659 L 8.666,25.756 L 8.862,26.009 L 9.172,25.994 L 9.597,25.794 L 9.888,25.509 L 10.078,25.4 L 10.422,25.45 L 10.628,25.619 L 11.15,25.772 L 11.547,25.769 L 11.859,25.581 L 11.909,25.287 L 11.712,25.034 L 11.063,24.809 L 10.688,24.559 L 10.212,24.009 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path class="cutout" d="M 20.653,23.925 L 20.453,24 L 20.013,24.534 L 19.563,24.834 L 18.963,25.034 L 18.766,25.263 L 18.8,25.572 L 19.103,25.769 L 19.525,25.772 L 20.022,25.619 L 20.253,25.45 L 20.597,25.4 L 20.813,25.534 L 21.103,25.819 L 21.478,25.994 L 21.813,26.009 L 21.984,25.806 L 22.009,25.612 L 21.888,25.434 L 21.375,25.072 L 21.016,24.556 L 20.875,24.097 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path class="cutout" d="M 4.478,23.225 L 4.313,23.284 L 3.962,23.659 L 3.472,23.944 L 2.803,24.075 L 2.712,24.134 L 2.612,24.309 L 2.666,24.606 L 2.953,24.744 L 3.45,24.747 L 3.778,24.625 L 4.072,24.6 L 4.288,24.734 L 4.425,24.972 L 4.837,25.359 L 5.253,25.544 L 5.572,25.519 L 5.734,25.306 L 5.684,25.013 L 5.2,24.522 L 4.916,24.056 L 4.75,23.397 L 4.587,23.234 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <path class="cutout" d="M 26.103,23.225 L 25.916,23.412 L 25.759,24.031 L 25.45,24.547 L 24.991,24.963 L 24.916,25.281 L 25.078,25.519 L 25.422,25.544 L 25.863,25.334 L 26.225,24.997 L 26.341,24.763 L 26.578,24.6 L 26.872,24.625 L 27.225,24.747 L 27.7,24.747 L 27.972,24.644 L 28.009,24.581 L 28.063,24.409 L 28.034,24.213 L 27.888,24.084 L 27.253,23.969 L 26.662,23.634 L 26.363,23.284 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Sail 12 x 10 Trapezoidal
+  ID: sail-ldraw-u767-12x10-trapezoid
+  Category: sail
+  Size: 99.422 x 81.422 mm
+  Source: https://library.ldraw.org/library/official/parts/u767.dat
+  Author: Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="99.422mm" height="81.422mm" viewBox="0 0 99.422 81.422" data-catalog-id="sail-ldraw-u767-12x10-trapezoid">
+  <title>Sail 12 x 10 Trapezoidal</title>
+  <path id="outline" class="outline" d="M 5.637,0 L 8.056,0.475 L 11.681,1.825 L 20.662,5.344 L 31.812,7.669 L 42.009,8.922 L 49.584,9.097 L 57.409,8.922 L 67.209,7.747 L 67.856,7.619 L 78.756,5.344 L 87.813,1.8 L 91.438,0.45 L 93.637,0 L 95.906,0.425 L 97.722,1.634 L 99.019,3.587 L 99.422,5.734 L 99.019,7.781 L 96.925,12.988 L 93.5,22.513 L 90.45,33.338 L 87.15,48.238 L 85.847,58.084 L 85.344,63.656 L 84.944,65.656 L 83.759,67.447 L 81.906,68.694 L 79.884,69.097 L 62.859,69.522 L 62.537,69.55 L 60.662,69.925 L 59.012,71.025 L 57.9,72.688 L 57.269,75.831 L 56.619,77.856 L 55.034,79.697 L 52.531,80.994 L 49.759,81.422 L 46.887,80.994 L 44.488,79.769 L 44.284,79.572 L 42.8,77.831 L 42.175,75.881 L 41.494,72.638 L 40.422,71.034 L 38.756,69.925 L 36.906,69.55 L 36.584,69.522 L 19.559,69.097 L 17.512,68.694 L 15.697,67.484 L 14.5,65.681 L 14.075,63.606 L 13.572,58.009 L 12.294,48.338 L 8.944,33.213 L 5.994,22.713 L 2.494,12.963 L 0.45,7.931 L 0,5.731 L 0.425,3.513 L 1.634,1.697 L 3.512,0.425 Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="5.722" cy="5.684" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="93.722" cy="5.684" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="21.722" cy="63.372" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="37.597" cy="63.572" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="61.834" cy="63.572" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="77.722" cy="63.372" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="49.722" cy="75.684" r="2.748" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

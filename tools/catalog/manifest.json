@@ -1,0 +1,71 @@
+{
+  "$comment": "Input manifest for tools/catalog/build-catalog.mjs. kind=ldraw entries are derived from the LDraw parts library (CC BY 4.0). kind=svg entries are normalised from an existing SVG. rotate is applied to the LDraw top-view projection (X right, Z down) so that the attachment edge ends up at the top.",
+  "retrieved": "2026-12-17",
+  "entries": [
+    { "kind": "ldraw", "part": "50231", "id": "cape-ldraw-50231-standard", "category": "cape", "name": "Standard Cape (LEGO 50231 / BL 522)", "rotate": 180 },
+    { "kind": "ldraw", "part": "99464", "id": "cape-ldraw-99464-short", "category": "cape", "name": "Short Cape (LEGO 99464)", "rotate": 180 },
+    { "kind": "ldraw", "part": "56630", "id": "cape-ldraw-56630-scalloped-5", "category": "cape", "name": "Scalloped Cape, 5 Points (LEGO 56630, Batman)", "rotate": 180 },
+    { "kind": "ldraw", "part": "38301", "id": "cape-ldraw-38301-scalloped-6", "category": "cape", "name": "Scalloped Cape, 6 Points (LEGO 38301)", "rotate": 180 },
+    { "kind": "ldraw", "part": "86038", "id": "cape-ldraw-86038-tattered-holes", "category": "cape", "name": "Tattered Cape with Holes (LEGO 86038)", "rotate": 180 },
+    { "kind": "ldraw", "part": "65384", "id": "cape-ldraw-65384-straight-side", "category": "cape", "name": "Cape with Straight Side (LEGO 65384, Mandalorian)", "rotate": 180 },
+    { "kind": "ldraw", "part": "42450", "id": "cape-ldraw-42450-pointed-collar", "category": "cape", "name": "Cape with Pointed Ends and Collar (LEGO 42450 / BL 43906, Dracula)", "rotate": 180, "notes": "Double-ended: the upper half folds over as a pointed collar." },
+    { "kind": "ldraw", "part": "20551", "id": "cape-ldraw-20551-high-collar", "category": "cape", "name": "High Rounded Collar (LEGO 20551)", "rotate": 180 },
+    { "kind": "ldraw", "part": "21490", "id": "cape-ldraw-21490-friends-hearts", "category": "cape", "name": "Friends Short Cape with Heart Holes (LEGO 21490)", "rotate": 180, "notes": "Sized for mini-doll (Friends) figures. Heart-shaped decorative holes are emitted as cutout paths." },
+    { "kind": "ldraw", "part": "u9490", "id": "cape-ldraw-u9490-tattered-pixelated", "category": "cape", "name": "Tattered Pixelated Cape (BL 35904, Minecraft)", "rotate": 180 },
+    { "kind": "ldraw", "part": "103435", "id": "cape-ldraw-103435-asymmetric-4-points", "category": "cape", "name": "Asymmetrical Cape, 4 Points (LEGO 103435, DREAMZzz/Dune)", "rotate": 180, "unofficial": true },
+    { "kind": "ldraw", "part": "71941", "id": "cape-ldraw-71941-5-points-triangular", "category": "cape", "name": "Cape with 5 Points, Triangular (LEGO 71941, Adventurers)", "rotate": 180, "unofficial": true },
+    { "kind": "ldraw", "part": "u9661", "id": "cape-ldraw-u9661-round-lobes", "category": "cape", "name": "Cape with Round Lobes (Castle / Dragon Masters)", "rotate": 180, "unofficial": true },
+    { "kind": "ldraw", "part": "101658", "id": "cape-ldraw-101658-stepped-shoulders", "category": "cape", "name": "Cape with Stepped Shoulders, Single Hole (LEGO 101658, Gandalf 10316)", "rotate": 180, "unofficial": true },
+    { "kind": "ldraw", "part": "106700", "id": "cloak-ldraw-106700-robe-13l", "category": "cloak", "name": "Robe Cloth 13L Tall (LEGO 106700)", "rotate": 180, "unofficial": true, "notes": "Full-length robe/cloak; long slits separate the front panels." },
+
+    { "kind": "ldraw", "part": "14295", "id": "skirt-ldraw-14295-fringed", "category": "skirt", "name": "Skirt 1.5L Fringed (LEGO 14295, Leia)", "rotate": 180 },
+    { "kind": "ldraw", "part": "16820", "id": "skirt-ldraw-16820-diamond-points", "category": "skirt", "name": "Skirt 0.7L with 11 Diamond Points (LEGO 16820)", "rotate": 180 },
+    { "kind": "ldraw", "part": "18200", "id": "skirt-ldraw-18200-fringed-stepped", "category": "skirt", "name": "Skirt 1.5L Fringed with Stepped Edge (LEGO 18200)", "rotate": 180 },
+    { "kind": "ldraw", "part": "600880", "id": "skirt-ldraw-600880-straight-1-1l", "category": "skirt", "name": "Skirt 1.1L Straight Bottom (LEGO 600880 / BL 99257)", "rotate": 180 },
+    { "kind": "ldraw", "part": "u9209", "id": "skirt-ldraw-u9209-straight-1-4l", "category": "skirt", "name": "Skirt 1.4L Straight Bottom (BL 16816)", "rotate": 180 },
+    { "kind": "ldraw", "part": "75674", "id": "skirt-ldraw-75674-round-roman", "category": "skirt", "name": "Round Roman Skirt (LEGO 75674)", "rotate": 180 },
+    { "kind": "ldraw", "part": "26701", "id": "skirt-ldraw-26701-short-7-points", "category": "skirt", "name": "Short Skirt with 7 Points (LEGO 26701)", "rotate": 180, "unofficial": true },
+
+    { "kind": "ldraw", "part": "56206", "id": "wings-ldraw-56206-dragon-wing", "category": "wings", "name": "Dragon Wing Sheet 15 x 22 Triangular, 3 Holes (LEGO 56206)", "rotate": 0, "notes": "Fabric dragon wing (sets 4894, 6751). One wing; mirror for the pair." },
+
+    { "kind": "ldraw", "part": "64991", "id": "sail-ldraw-64991-28x17-trapezoid", "category": "sail", "name": "Sail 28 x 17 Trapezoidal (LEGO 64991, Black Pearl)", "rotate": 0 },
+    { "kind": "ldraw", "part": "u9494", "id": "sail-ldraw-u9494-27x17-trapezoid", "category": "sail", "name": "Sail 27 x 17 Trapezoidal (Black Pearl)", "rotate": 0 },
+    { "kind": "ldraw", "part": "u9495", "id": "sail-ldraw-u9495-30x15-trapezoid", "category": "sail", "name": "Sail 30 x 15 Trapezoidal", "rotate": 0 },
+    { "kind": "ldraw", "part": "u9499", "id": "sail-ldraw-u9499-25x25-square", "category": "sail", "name": "Sail 25 x 25 Square", "rotate": 0 },
+    { "kind": "ldraw", "part": "85651", "id": "sail-ldraw-85651-17x21-triangle", "category": "sail", "name": "Sail 17 x 21 Triangular (LEGO 85651, Black Pearl)", "rotate": 0 },
+    { "kind": "ldraw", "part": "96714", "id": "sail-ldraw-96714-17x12-trapezoid", "category": "sail", "name": "Sail 17.5 x 12.5 Trapezoidal (LEGO 96714, Black Pearl)", "rotate": 0 },
+    { "kind": "ldraw", "part": "u767", "id": "sail-ldraw-u767-12x10-trapezoid", "category": "sail", "name": "Sail 12 x 10 Trapezoidal", "rotate": 0 },
+    { "kind": "ldraw", "part": "u768", "id": "sail-ldraw-u768-11x9-trapezoid", "category": "sail", "name": "Sail 11 x 9 Trapezoidal", "rotate": 0 },
+    { "kind": "ldraw", "part": "u9496", "id": "sail-ldraw-u9496-15x22-triangle-8-holes", "category": "sail", "name": "Sail 15 x 22 Triangular with 8 Holes (BL sailbb08)", "rotate": 0 },
+    { "kind": "ldraw", "part": "28981", "id": "sail-ldraw-28981-oval-10x5", "category": "sail", "name": "Fabric Oval 10 x 5 (LEGO 28981, hammock / small sail)", "rotate": 0 },
+
+    {
+      "kind": "svg", "id": "cape-obtrt-standard", "category": "cape", "name": "Standard Cape (OneBrickToRuleThem scan)",
+      "src": "tools/catalog/sources/brick-capes-svg-standard-cape.svg",
+      "sourceUrl": "https://github.com/OneBrickToRuleThem/brick-capes-svg/blob/main/Capes/standard-cape.svg",
+      "author": "OneBrickToRuleThem",
+      "license": "BrickClothStudio Non-Commercial License (repo LICENSE)", "licenseUrl": "../../LICENSE",
+      "scale": 1,
+      "notes": "Author's own 1:1 trace of an official cape; same author as this repository. Cross-check: LDraw 50231 is 39.05 x 37.55 mm with 10.0 mm hole pitch; this scan is 39.99 x 39.00 mm with 10.1 mm hole pitch."
+    },
+    {
+      "kind": "svg", "id": "kama-obtrt-tuxedo-tails", "category": "kama", "name": "Tuxedo Tails (OneBrickToRuleThem)",
+      "src": "community-scans/TuxedoTails.svg",
+      "sourceUrl": "https://github.com/OneBrickToRuleThem/BrickClothStudio/blob/main/community-scans/TuxedoTails.svg",
+      "author": "OneBrickToRuleThem",
+      "license": "BrickClothStudio Non-Commercial License (repo LICENSE)", "licenseUrl": "../../LICENSE",
+      "scale": "holePitch8",
+      "notes": "Source file was not at 1:1 (152.8 x 102.8 mm with 24 mm holes). Rescaled so the mean centre-to-centre pitch of the 4 attachment holes is 8.0 mm (1 LEGO stud), which yields ~5.0 mm holes, consistent with LDraw skirt/cape holes (5.06 mm). SCALE IS AN ASSUMPTION - please confirm."
+    },
+    {
+      "kind": "svg", "id": "kama-obtrt-tuxedo-jagged", "category": "kama", "name": "Tuxedo Tails, Jagged (OneBrickToRuleThem)",
+      "src": "community-scans/TuxedoJagged.svg",
+      "sourceUrl": "https://github.com/OneBrickToRuleThem/BrickClothStudio/blob/main/community-scans/TuxedoJagged.svg",
+      "author": "OneBrickToRuleThem",
+      "license": "BrickClothStudio Non-Commercial License (repo LICENSE)", "licenseUrl": "../../LICENSE",
+      "scale": "holePitch8",
+      "minHoleMm2": 0.5,
+      "notes": "Source file was not at 1:1 (141.9 x 102.8 mm with 20 mm holes). Rescaled so the mean pitch of the 4 attachment holes is 8.0 mm (1 LEGO stud), giving ~4.6 mm holes. Two scan specks (< 0.6 mm) were removed; the two small (~1.8 mm) holes were kept. SCALE IS AN ASSUMPTION - please confirm."
+    }
+  ]
+}
