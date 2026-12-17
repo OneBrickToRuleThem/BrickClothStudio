@@ -1,0 +1,1420 @@
+[
+  {
+    "id": "cape-ldraw-50231-standard",
+    "name": "Standard Cape (LEGO 50231 / BL 522)",
+    "category": "cape",
+    "file": "cape-ldraw-50231-standard.svg",
+    "widthMm": 38.963,
+    "heightMm": 37.658,
+    "holes": [
+      {
+        "cx": 14.5,
+        "cy": 5.37,
+        "r": 2.543
+      },
+      {
+        "cx": 24.5,
+        "cy": 5.37,
+        "r": 2.543
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/50231.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "50231.dat",
+      "ldrawTitle": "Minifig Cape Cloth",
+      "ldrawStatus": "Part UPDATE 2026-11",
+      "ldrawKeywords": "BrickLink 522, Brickowl 411487, Cloak, Drape, Neckwear, Poncho, Shawl",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-99464-short",
+    "name": "Short Cape (LEGO 99464)",
+    "category": "cape",
+    "file": "cape-ldraw-99464-short.svg",
+    "widthMm": 35.731,
+    "heightMm": 28.323,
+    "holes": [
+      {
+        "cx": 12.884,
+        "cy": 5.37,
+        "r": 2.543
+      },
+      {
+        "cx": 22.884,
+        "cy": 5.37,
+        "r": 2.543
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/99464.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "99464.dat",
+      "ldrawTitle": "Minifig Cape Cloth Short",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "Cloak, Drape, Neckwear, Poncho, Shawl",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.071 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-56630-scalloped-5",
+    "name": "Scalloped Cape, 5 Points (LEGO 56630, Batman)",
+    "category": "cape",
+    "file": "cape-ldraw-56630-scalloped-5.svg",
+    "widthMm": 38.923,
+    "heightMm": 34.982,
+    "holes": [
+      {
+        "cx": 14.434,
+        "cy": 5.37,
+        "r": 2.543
+      },
+      {
+        "cx": 24.434,
+        "cy": 5.37,
+        "r": 2.543
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/56630.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "56630.dat",
+      "ldrawTitle": "Minifig Cape Cloth Scalloped  5 Points",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "Batgirl, Batman, Cloak, Drape, Neckwear, Poncho, Robin, Shawl",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-38301-scalloped-6",
+    "name": "Scalloped Cape, 6 Points (LEGO 38301)",
+    "category": "cape",
+    "file": "cape-ldraw-38301-scalloped-6.svg",
+    "widthMm": 40.456,
+    "heightMm": 34.261,
+    "holes": [
+      {
+        "cx": 20.222,
+        "cy": 7.626,
+        "r": 2.353
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/38301.dat",
+      "author": "Magnus Forsberg [MagFors]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "38301.dat",
+      "ldrawTitle": "Minifig Cape Cloth Scalloped  6 Points",
+      "ldrawStatus": "Part UPDATE 2023-03",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.081 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-86038-tattered-holes",
+    "name": "Tattered Cape with Holes (LEGO 86038)",
+    "category": "cape",
+    "file": "cape-ldraw-86038-tattered-holes.svg",
+    "widthMm": 46.036,
+    "heightMm": 39.677,
+    "holes": [
+      {
+        "cx": 18.112,
+        "cy": 5.343,
+        "r": 2.543
+      },
+      {
+        "cx": 28.112,
+        "cy": 5.343,
+        "r": 2.543
+      }
+    ],
+    "cutouts": 2,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/86038.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "86038.dat",
+      "ldrawTitle": "Minifig Cape Cloth with Holes and Tattered Edges",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "Cloak, Drape, Neckwear, Poncho, Shawl",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.092 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-65384-straight-side",
+    "name": "Cape with Straight Side (LEGO 65384, Mandalorian)",
+    "category": "cape",
+    "file": "cape-ldraw-65384-straight-side.svg",
+    "widthMm": 25.258,
+    "heightMm": 38.948,
+    "holes": [
+      {
+        "cx": 7.142,
+        "cy": 5.975,
+        "r": 2.552
+      },
+      {
+        "cx": 18.117,
+        "cy": 5.975,
+        "r": 2.552
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/65384.dat",
+      "author": "Philippe Hurbain [Philo]; edits by Philo, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "65384.dat",
+      "ldrawTitle": "Minifig Cape Cloth with Straight Side",
+      "ldrawStatus": "Part UPDATE 2023-04",
+      "ldrawKeywords": "Cloak, Drape, Mandalorian, Neckwear, Poncho, Shawl, Star Wars, SW",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-42450-pointed-collar",
+    "name": "Cape with Pointed Ends and Collar (LEGO 42450 / BL 43906, Dracula)",
+    "category": "cape",
+    "file": "cape-ldraw-42450-pointed-collar.svg",
+    "widthMm": 40.477,
+    "heightMm": 64.061,
+    "holes": [
+      {
+        "cx": 15.048,
+        "cy": 19.872,
+        "r": 2.511
+      },
+      {
+        "cx": 25.448,
+        "cy": 19.872,
+        "r": 2.511
+      },
+      {
+        "cx": 15.073,
+        "cy": 32.122,
+        "r": 2.511
+      },
+      {
+        "cx": 25.398,
+        "cy": 32.122,
+        "r": 2.511
+      }
+    ],
+    "cutouts": 1,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/42450.dat",
+      "author": "Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "42450.dat",
+      "ldrawTitle": "Minifig Cape Cloth with Pointed Ends and Collar",
+      "ldrawStatus": "Part UPDATE 2026-11",
+      "ldrawKeywords": "Bricklink 43906, Brickowl 480836, Cloak, Dracula, vampire",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.128 mm); near-circular holes replaced by fitted circles",
+    "notes": "Double-ended: the upper half folds over as a pointed collar."
+  },
+  {
+    "id": "cape-ldraw-20551-high-collar",
+    "name": "High Rounded Collar (LEGO 20551)",
+    "category": "cape",
+    "file": "cape-ldraw-20551-high-collar.svg",
+    "widthMm": 30.585,
+    "heightMm": 16.997,
+    "holes": [
+      {
+        "cx": 10.22,
+        "cy": 4.351,
+        "r": 2.543
+      },
+      {
+        "cx": 20.382,
+        "cy": 4.351,
+        "r": 2.543
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/20551.dat",
+      "author": "Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "20551.dat",
+      "ldrawTitle": "Minifig Cape Cloth High Rounded Collar",
+      "ldrawStatus": "Part UPDATE 2026-11",
+      "ldrawKeywords": "Brickowl 805190, Cloak, Neckwear",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.061 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-21490-friends-hearts",
+    "name": "Friends Short Cape with Heart Holes (LEGO 21490)",
+    "category": "cape",
+    "file": "cape-ldraw-21490-friends-hearts.svg",
+    "widthMm": 30.681,
+    "heightMm": 28.6,
+    "holes": [
+      {
+        "cx": 8.612,
+        "cy": 4.85,
+        "r": 1.761
+      },
+      {
+        "cx": 22.063,
+        "cy": 4.85,
+        "r": 1.76
+      },
+      {
+        "cx": 15.338,
+        "cy": 12.538,
+        "r": 1.761
+      }
+    ],
+    "cutouts": 4,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/21490.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "21490.dat",
+      "ldrawTitle": "Figure Friends Cape Cloth Short with 2 Bottom Curves and 4 Heart Shaped Holes",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "Cloak, Drape, Neckwear, Poncho, Shawl",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.061 mm); near-circular holes replaced by fitted circles",
+    "notes": "Sized for mini-doll (Friends) figures. Heart-shaped decorative holes are emitted as cutout paths."
+  },
+  {
+    "id": "cape-ldraw-u9490-tattered-pixelated",
+    "name": "Tattered Pixelated Cape (BL 35904, Minecraft)",
+    "category": "cape",
+    "file": "cape-ldraw-u9490-tattered-pixelated.svg",
+    "widthMm": 15,
+    "heightMm": 37.597,
+    "holes": [
+      {
+        "cx": 7.5,
+        "cy": 18.797,
+        "r": 2.55
+      }
+    ],
+    "cutouts": 2,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u9490.dat",
+      "author": "Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u9490.dat",
+      "ldrawTitle": "Minifig Cape Cloth Tattered and Pixelated",
+      "ldrawStatus": "Part UPDATE 2026-11",
+      "ldrawKeywords": "Bricklink 35904, Brickowl 775852, Brickset 35904, Minecraft, Rebrickable 35904, Stray",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); kept as straight segments (deliberately angular shape); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-ldraw-103435-asymmetric-4-points",
+    "name": "Asymmetrical Cape, 4 Points (LEGO 103435, DREAMZzz/Dune)",
+    "category": "cape",
+    "file": "cape-ldraw-103435-asymmetric-4-points.svg",
+    "widthMm": 40.063,
+    "heightMm": 36.577,
+    "holes": [
+      {
+        "cx": 8.675,
+        "cy": 5.999,
+        "r": 2.551
+      },
+      {
+        "cx": 19.675,
+        "cy": 5.999,
+        "r": 2.551
+      },
+      {
+        "cx": 14.15,
+        "cy": 11.999,
+        "r": 0.958
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/unofficial/parts/103435.dat",
+      "author": "Philippe Hurbain [Philo]; edits by Philo; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "103435.dat",
+      "ldrawTitle": "Minifig Cape Cloth Asymmetrical with  4 Points",
+      "ldrawStatus": "unofficial (Parts Tracker, not yet certified)",
+      "ldrawKeywords": "Dreamzzz, Dune",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.08 mm); near-circular holes replaced by fitted circles",
+    "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
+  },
+  {
+    "id": "cape-ldraw-71941-5-points-triangular",
+    "name": "Cape with 5 Points, Triangular (LEGO 71941, Adventurers)",
+    "category": "cape",
+    "file": "cape-ldraw-71941-5-points-triangular.svg",
+    "widthMm": 38.947,
+    "heightMm": 36.38,
+    "holes": [
+      {
+        "cx": 14.485,
+        "cy": 5.375,
+        "r": 2.543
+      },
+      {
+        "cx": 24.485,
+        "cy": 5.375,
+        "r": 2.543
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/unofficial/parts/71941.dat",
+      "author": "Chris Böhnke [KnightOfTarenta]; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "71941.dat",
+      "ldrawTitle": "Minifig Cape Cloth with 5 Points (Triangular)",
+      "ldrawStatus": "unofficial (Parts Tracker, not yet certified)",
+      "ldrawKeywords": "Achu, Adventurers, cape, Jungle God Cloak, Set 5906, set 5976, set 5986",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles",
+    "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
+  },
+  {
+    "id": "cape-ldraw-u9661-round-lobes",
+    "name": "Cape with Round Lobes (Castle / Dragon Masters)",
+    "category": "cape",
+    "file": "cape-ldraw-u9661-round-lobes.svg",
+    "widthMm": 34.028,
+    "heightMm": 35.978,
+    "holes": [
+      {
+        "cx": 17.014,
+        "cy": 4.996,
+        "r": 2.353
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/unofficial/parts/u9661.dat",
+      "author": "Chris Böhnke [KnightOfTarenta]; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u9661.dat",
+      "ldrawTitle": "Minifig Cape Cloth, Round Lobes",
+      "ldrawStatus": "unofficial (Parts Tracker, not yet certified)",
+      "ldrawKeywords": "Castle, Cloak, Dragon Masters, Royal Knights",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.072 mm); near-circular holes replaced by fitted circles",
+    "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
+  },
+  {
+    "id": "cape-ldraw-101658-stepped-shoulders",
+    "name": "Cape with Stepped Shoulders, Single Hole (LEGO 101658, Gandalf 10316)",
+    "category": "cape",
+    "file": "cape-ldraw-101658-stepped-shoulders.svg",
+    "widthMm": 41.009,
+    "heightMm": 35.638,
+    "holes": [
+      {
+        "cx": 20.513,
+        "cy": 5.56,
+        "r": 2.552
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/unofficial/parts/101658.dat",
+      "author": "Philippe Hurbain [Philo]; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "101658.dat",
+      "ldrawTitle": "Minifig Cape with Stepped Shoulders and Single Top Hole",
+      "ldrawStatus": "unofficial (Parts Tracker, not yet certified)",
+      "ldrawKeywords": "Gandalf",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.082 mm); near-circular holes replaced by fitted circles",
+    "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
+  },
+  {
+    "id": "cloak-ldraw-106700-robe-13l",
+    "name": "Robe Cloth 13L Tall (LEGO 106700)",
+    "category": "cloak",
+    "file": "cloak-ldraw-106700-robe-13l.svg",
+    "widthMm": 57.853,
+    "heightMm": 115.949,
+    "holes": [
+      {
+        "cx": 5.576,
+        "cy": 5.424,
+        "r": 2.452
+      },
+      {
+        "cx": 28.926,
+        "cy": 5.424,
+        "r": 2.449
+      },
+      {
+        "cx": 52.276,
+        "cy": 5.424,
+        "r": 2.452
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/unofficial/parts/106700.dat",
+      "author": "Philippe Hurbain [Philo]; edits by Philo; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "106700.dat",
+      "ldrawTitle": "Minifig Robe Cloth 13L Tall",
+      "ldrawStatus": "unofficial (Parts Tracker, not yet certified)",
+      "ldrawKeywords": "Neckwear",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.232 mm); near-circular holes replaced by fitted circles",
+    "notes": "Full-length robe/cloak; long slits separate the front panels. Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
+  },
+  {
+    "id": "skirt-ldraw-14295-fringed",
+    "name": "Skirt 1.5L Fringed (LEGO 14295, Leia)",
+    "category": "skirt",
+    "file": "skirt-ldraw-14295-fringed.svg",
+    "widthMm": 44.289,
+    "heightMm": 20.355,
+    "holes": [
+      {
+        "cx": 4.261,
+        "cy": 4.083,
+        "r": 2.552
+      },
+      {
+        "cx": 17.986,
+        "cy": 4.083,
+        "r": 2.55
+      },
+      {
+        "cx": 40.036,
+        "cy": 4.083,
+        "r": 2.55
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/14295.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "14295.dat",
+      "ldrawTitle": "Minifig Skirt  1.5L Fringed",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "Leia",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "skirt-ldraw-16820-diamond-points",
+    "name": "Skirt 0.7L with 11 Diamond Points (LEGO 16820)",
+    "category": "skirt",
+    "file": "skirt-ldraw-16820-diamond-points.svg",
+    "widthMm": 44.229,
+    "heightMm": 13.961,
+    "holes": [
+      {
+        "cx": 4.231,
+        "cy": 4.082,
+        "r": 2.552
+      },
+      {
+        "cx": 17.956,
+        "cy": 4.082,
+        "r": 2.55
+      },
+      {
+        "cx": 40.006,
+        "cy": 4.082,
+        "r": 2.55
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/16820.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "16820.dat",
+      "ldrawTitle": "Minifig Skirt  0.7L with 11 Diamond Points",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "Lisa, Simpson, Simpsons",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "skirt-ldraw-18200-fringed-stepped",
+    "name": "Skirt 1.5L Fringed with Stepped Edge (LEGO 18200)",
+    "category": "skirt",
+    "file": "skirt-ldraw-18200-fringed-stepped.svg",
+    "widthMm": 44.22,
+    "heightMm": 20.479,
+    "holes": [
+      {
+        "cx": 4.2,
+        "cy": 4.082,
+        "r": 2.552
+      },
+      {
+        "cx": 17.925,
+        "cy": 4.082,
+        "r": 2.55
+      },
+      {
+        "cx": 39.975,
+        "cy": 4.082,
+        "r": 2.55
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/18200.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "18200.dat",
+      "ldrawTitle": "Minifig Skirt  1.5L Fringed with Stepped Edge",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "Battle Goddess, Collectible, Series 12, Set 71007",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "skirt-ldraw-600880-straight-1-1l",
+    "name": "Skirt 1.1L Straight Bottom (LEGO 600880 / BL 99257)",
+    "category": "skirt",
+    "file": "skirt-ldraw-600880-straight-1-1l.svg",
+    "widthMm": 44.265,
+    "heightMm": 16.879,
+    "holes": [
+      {
+        "cx": 4.244,
+        "cy": 4.082,
+        "r": 2.552
+      },
+      {
+        "cx": 17.969,
+        "cy": 4.082,
+        "r": 2.55
+      },
+      {
+        "cx": 40.019,
+        "cy": 4.082,
+        "r": 2.55
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/600880.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "600880.dat",
+      "ldrawTitle": "Minifig Skirt  1.1L with Straight Bottom",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "BrickLink 99257, Rebrickable 99257",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "skirt-ldraw-u9209-straight-1-4l",
+    "name": "Skirt 1.4L Straight Bottom (BL 16816)",
+    "category": "skirt",
+    "file": "skirt-ldraw-u9209-straight-1-4l.svg",
+    "widthMm": 44.284,
+    "heightMm": 19.279,
+    "holes": [
+      {
+        "cx": 4.254,
+        "cy": 4.082,
+        "r": 2.552
+      },
+      {
+        "cx": 17.979,
+        "cy": 4.082,
+        "r": 2.55
+      },
+      {
+        "cx": 40.029,
+        "cy": 4.082,
+        "r": 2.55
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u9209.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u9209.dat",
+      "ldrawTitle": "Minifig Skirt  1.4L with Straight Bottom",
+      "ldrawStatus": "Part UPDATE 2019-01",
+      "ldrawKeywords": "BrickLink 16816, Marge, Rebrickable 16816, Simpson, Simpsons",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "skirt-ldraw-75674-round-roman",
+    "name": "Round Roman Skirt (LEGO 75674)",
+    "category": "skirt",
+    "file": "skirt-ldraw-75674-round-roman.svg",
+    "widthMm": 23.884,
+    "heightMm": 23.487,
+    "holes": [
+      {
+        "cx": 7.947,
+        "cy": 11.727,
+        "r": 2.787
+      },
+      {
+        "cx": 15.947,
+        "cy": 11.727,
+        "r": 2.787
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/75674.dat",
+      "author": "Magnus Forsberg [MagFors]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "75674.dat",
+      "ldrawTitle": "Minifig Skirt Round Roman",
+      "ldrawStatus": "Part UPDATE 2026-02",
+      "ldrawKeywords": "Brickowl 79053",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.048 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "skirt-ldraw-26701-short-7-points",
+    "name": "Short Skirt with 7 Points (LEGO 26701)",
+    "category": "skirt",
+    "file": "skirt-ldraw-26701-short-7-points.svg",
+    "widthMm": 48.233,
+    "heightMm": 17.681,
+    "holes": [
+      {
+        "cx": 4.116,
+        "cy": 4.085,
+        "r": 2.809
+      },
+      {
+        "cx": 20.116,
+        "cy": 4.085,
+        "r": 2.809
+      },
+      {
+        "cx": 28.116,
+        "cy": 4.085,
+        "r": 2.809
+      },
+      {
+        "cx": 44.116,
+        "cy": 4.085,
+        "r": 2.809
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/unofficial/parts/26701.dat",
+      "author": "Evert-Jan Boer [ejboer]; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "26701.dat",
+      "ldrawTitle": "Minifig Skirt Short with  7 Points",
+      "ldrawStatus": "unofficial (Parts Tracker, not yet certified)",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.096 mm); near-circular holes replaced by fitted circles",
+    "notes": "Derived from an UNOFFICIAL LDraw part (Parts Tracker); geometry may still change before certification."
+  },
+  {
+    "id": "wings-ldraw-56206-dragon-wing",
+    "name": "Dragon Wing Sheet 15 x 22 Triangular, 3 Holes (LEGO 56206)",
+    "category": "wings",
+    "file": "wings-ldraw-56206-dragon-wing.svg",
+    "widthMm": 122.009,
+    "heightMm": 182.387,
+    "holes": [
+      {
+        "cx": 95.072,
+        "cy": 11.189,
+        "r": 2.749
+      },
+      {
+        "cx": 11.072,
+        "cy": 171.189,
+        "r": 2.749
+      },
+      {
+        "cx": 111.072,
+        "cy": 171.189,
+        "r": 2.749
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/56206.dat",
+      "author": "Takeshi Takahashi [RainbowDolphin]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "56206.dat",
+      "ldrawTitle": "Sheet Fabric 15 x 22 Triangular with Three Holes",
+      "ldrawStatus": "Part UPDATE 2025-05",
+      "ldrawKeywords": "Creator, creature, dragon, Set 4894, Set 6751",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles",
+    "notes": "Fabric dragon wing (sets 4894, 6751). One wing; mirror for the pair."
+  },
+  {
+    "id": "sail-ldraw-64991-28x17-trapezoid",
+    "name": "Sail 28 x 17 Trapezoidal (LEGO 64991, Black Pearl)",
+    "category": "sail",
+    "file": "sail-ldraw-64991-28x17-trapezoid.svg",
+    "widthMm": 222.861,
+    "heightMm": 136.804,
+    "holes": [
+      {
+        "cx": 8.06,
+        "cy": 7.826,
+        "r": 2.752
+      },
+      {
+        "cx": 214.86,
+        "cy": 7.826,
+        "r": 2.752
+      },
+      {
+        "cx": 47.46,
+        "cy": 128.983,
+        "r": 2.753
+      },
+      {
+        "cx": 175.46,
+        "cy": 128.983,
+        "r": 2.753
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/64991.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee, Holly-Wood, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "64991.dat",
+      "ldrawTitle": "Sail 28 x 17 Trapezoidal",
+      "ldrawStatus": "Part UPDATE 2025-04",
+      "ldrawKeywords": "Black Pearl, set 4184",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 35 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-u9494-27x17-trapezoid",
+    "name": "Sail 27 x 17 Trapezoidal (Black Pearl)",
+    "category": "sail",
+    "file": "sail-ldraw-u9494-27x17-trapezoid.svg",
+    "widthMm": 218.018,
+    "heightMm": 141.137,
+    "holes": [
+      {
+        "cx": 7.68,
+        "cy": 7.591,
+        "r": 2.61
+      },
+      {
+        "cx": 210.472,
+        "cy": 7.591,
+        "r": 2.611
+      },
+      {
+        "cx": 45.069,
+        "cy": 133.591,
+        "r": 2.61
+      },
+      {
+        "cx": 173.069,
+        "cy": 133.591,
+        "r": 2.61
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u9494.dat",
+      "author": "Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u9494.dat",
+      "ldrawTitle": "Sail 27 x 17 Trapezoidal",
+      "ldrawStatus": "Part UPDATE 2025-04",
+      "ldrawKeywords": "BrickLink 64991, Rebrickable 64991, set 4184, The Black Pearl",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-u9495-30x15-trapezoid",
+    "name": "Sail 30 x 15 Trapezoidal",
+    "category": "sail",
+    "file": "sail-ldraw-u9495-30x15-trapezoid.svg",
+    "widthMm": 249.911,
+    "heightMm": 119.532,
+    "holes": [
+      {
+        "cx": 7.346,
+        "cy": 7.6,
+        "r": 2.607
+      },
+      {
+        "cx": 242.534,
+        "cy": 7.6,
+        "r": 2.607
+      },
+      {
+        "cx": 36.94,
+        "cy": 111.991,
+        "r": 2.607
+      },
+      {
+        "cx": 212.94,
+        "cy": 111.991,
+        "r": 2.607
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u9495.dat",
+      "author": "Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u9495.dat",
+      "ldrawTitle": "Sail 30 x 15 Trapezoidal",
+      "ldrawStatus": "Part UPDATE 2025-05",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 32 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-u9499-25x25-square",
+    "name": "Sail 25 x 25 Square",
+    "category": "sail",
+    "file": "sail-ldraw-u9499-25x25-square.svg",
+    "widthMm": 218.03,
+    "heightMm": 205.191,
+    "holes": [
+      {
+        "cx": 7.596,
+        "cy": 7.593,
+        "r": 2.61
+      },
+      {
+        "cx": 210.387,
+        "cy": 7.593,
+        "r": 2.611
+      },
+      {
+        "cx": 44.984,
+        "cy": 197.788,
+        "r": 2.61
+      },
+      {
+        "cx": 172.984,
+        "cy": 197.788,
+        "r": 2.61
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u9499.dat",
+      "author": "Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u9499.dat",
+      "ldrawTitle": "Sail 25 x 25 Square",
+      "ldrawStatus": "Part UPDATE 2025-05",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-85651-17x21-triangle",
+    "name": "Sail 17 x 21 Triangular (LEGO 85651, Black Pearl)",
+    "category": "sail",
+    "file": "sail-ldraw-85651-17x21-triangle.svg",
+    "widthMm": 139.082,
+    "heightMm": 166.428,
+    "holes": [
+      {
+        "cx": 131.34,
+        "cy": 7.55,
+        "r": 2.654
+      },
+      {
+        "cx": 7.34,
+        "cy": 13.15,
+        "r": 2.654
+      },
+      {
+        "cx": 7.34,
+        "cy": 158.75,
+        "r": 2.654
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/85651.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee, Holly-Wood, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "85651.dat",
+      "ldrawTitle": "Sail 17 x 21 Triangular",
+      "ldrawStatus": "Part UPDATE 2025-04",
+      "ldrawKeywords": "Black Pearl, set 4184",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-96714-17x12-trapezoid",
+    "name": "Sail 17.5 x 12.5 Trapezoidal (LEGO 96714, Black Pearl)",
+    "category": "sail",
+    "file": "sail-ldraw-96714-17x12-trapezoid.svg",
+    "widthMm": 148.673,
+    "heightMm": 100.982,
+    "holes": [
+      {
+        "cx": 6.632,
+        "cy": 7.613,
+        "r": 2.748
+      },
+      {
+        "cx": 141.832,
+        "cy": 7.613,
+        "r": 2.748
+      },
+      {
+        "cx": 34.232,
+        "cy": 94.088,
+        "r": 2.748
+      },
+      {
+        "cx": 114.232,
+        "cy": 94.088,
+        "r": 2.748
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/96714.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee, Holly-Wood, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "96714.dat",
+      "ldrawTitle": "Sail 17.5 x 12.5 Trapezoidal",
+      "ldrawStatus": "Part UPDATE 2025-04",
+      "ldrawKeywords": "Black Pearl, set 4184",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.298 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-u767-12x10-trapezoid",
+    "name": "Sail 12 x 10 Trapezoidal",
+    "category": "sail",
+    "file": "sail-ldraw-u767-12x10-trapezoid.svg",
+    "widthMm": 99.24,
+    "heightMm": 81.359,
+    "holes": [
+      {
+        "cx": 5.696,
+        "cy": 5.649,
+        "r": 2.748
+      },
+      {
+        "cx": 93.696,
+        "cy": 5.649,
+        "r": 2.748
+      },
+      {
+        "cx": 21.696,
+        "cy": 63.337,
+        "r": 2.748
+      },
+      {
+        "cx": 37.571,
+        "cy": 63.537,
+        "r": 2.748
+      },
+      {
+        "cx": 61.808,
+        "cy": 63.537,
+        "r": 2.748
+      },
+      {
+        "cx": 77.696,
+        "cy": 63.337,
+        "r": 2.748
+      },
+      {
+        "cx": 49.696,
+        "cy": 75.649,
+        "r": 2.748
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u767.dat",
+      "author": "Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u767.dat",
+      "ldrawTitle": "Sail 12 x 10 Trapezoidal",
+      "ldrawStatus": "Part UPDATE 2025-04",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.199 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-u768-11x9-trapezoid",
+    "name": "Sail 11 x 9 Trapezoidal",
+    "category": "sail",
+    "file": "sail-ldraw-u768-11x9-trapezoid.svg",
+    "widthMm": 69.751,
+    "heightMm": 85.294,
+    "holes": [
+      {
+        "cx": 6.843,
+        "cy": 6.682,
+        "r": 2.665
+      },
+      {
+        "cx": 62.843,
+        "cy": 14.282,
+        "r": 2.665
+      },
+      {
+        "cx": 62.843,
+        "cy": 58.282,
+        "r": 2.665
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u768.dat",
+      "author": "Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u768.dat",
+      "ldrawTitle": "Sail 11 x  9 Trapezoidal",
+      "ldrawStatus": "Part UPDATE 2024-01",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.171 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-u9496-15x22-triangle-8-holes",
+    "name": "Sail 15 x 22 Triangular with 8 Holes (BL sailbb08)",
+    "category": "sail",
+    "file": "sail-ldraw-u9496-15x22-triangle-8-holes.svg",
+    "widthMm": 115.69,
+    "heightMm": 176.766,
+    "holes": [
+      {
+        "cx": 6.796,
+        "cy": 7.59,
+        "r": 2.609
+      },
+      {
+        "cx": 108.796,
+        "cy": 13.39,
+        "r": 2.609
+      },
+      {
+        "cx": 92.996,
+        "cy": 39.19,
+        "r": 2.609
+      },
+      {
+        "cx": 76.796,
+        "cy": 64.99,
+        "r": 2.609
+      },
+      {
+        "cx": 59.796,
+        "cy": 90.79,
+        "r": 2.609
+      },
+      {
+        "cx": 43.596,
+        "cy": 118.19,
+        "r": 2.609
+      },
+      {
+        "cx": 26.596,
+        "cy": 143.59,
+        "r": 2.609
+      },
+      {
+        "cx": 9.996,
+        "cy": 169.19,
+        "r": 2.609
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/u9496.dat",
+      "author": "Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "u9496.dat",
+      "ldrawTitle": "Sail 15 x 22 Triangular with  8 Holes",
+      "ldrawStatus": "Part UPDATE 2025-05",
+      "ldrawKeywords": "BrickLink sailbb08, Rebrickable 71308, set 6271",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "sail-ldraw-28981-oval-10x5",
+    "name": "Fabric Oval 10 x 5 (LEGO 28981, hammock / small sail)",
+    "category": "sail",
+    "file": "sail-ldraw-28981-oval-10x5.svg",
+    "widthMm": 79.61,
+    "heightMm": 37.078,
+    "holes": [
+      {
+        "cx": 6.48,
+        "cy": 13.02,
+        "r": 2.536
+      },
+      {
+        "cx": 73.117,
+        "cy": 13.02,
+        "r": 2.536
+      },
+      {
+        "cx": 6.48,
+        "cy": 24.058,
+        "r": 2.536
+      },
+      {
+        "cx": 73.117,
+        "cy": 24.058,
+        "r": 2.536
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://library.ldraw.org/library/official/parts/28981.dat",
+      "author": "Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-17",
+      "ldrawPart": "28981.dat",
+      "ldrawTitle": "Sheet Fabric Oval 10 x  5",
+      "ldrawStatus": "Part UPDATE 2020-02",
+      "ldrawKeywords": "Hammock, Set 31063, Set 60153",
+      "contributorAgreement": "https://www.ldraw.org/article/349.html"
+    },
+    "modified": "Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.159 mm); near-circular holes replaced by fitted circles"
+  },
+  {
+    "id": "cape-obtrt-standard",
+    "name": "Standard Cape (OneBrickToRuleThem scan)",
+    "category": "cape",
+    "file": "cape-obtrt-standard.svg",
+    "widthMm": 39.99,
+    "heightMm": 39,
+    "holes": [
+      {
+        "cx": 15.017,
+        "cy": 6.127,
+        "r": 2.395
+      },
+      {
+        "cx": 25.117,
+        "cy": 6.076,
+        "r": 2.415
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://github.com/OneBrickToRuleThem/brick-capes-svg/blob/main/Capes/standard-cape.svg",
+      "author": "OneBrickToRuleThem",
+      "license": "BrickClothStudio Non-Commercial License (repo LICENSE)",
+      "licenseUrl": "../../LICENSE",
+      "retrieved": "2026-12-17",
+      "originalFile": "tools/catalog/sources/brick-capes-svg-standard-cape.svg"
+    },
+    "modified": "Normalised to the catalogue format: fill removed, red 0.1 mm cut stroke, origin moved to the outline bounding box; kept at source scale (1:1); circular holes replaced by fitted circles",
+    "notes": "Author's own 1:1 trace of an official cape; same author as this repository. Cross-check: LDraw 50231 is 39.05 x 37.55 mm with 10.0 mm hole pitch; this scan is 39.99 x 39.00 mm with 10.1 mm hole pitch."
+  },
+  {
+    "id": "kama-obtrt-tuxedo-tails",
+    "name": "Tuxedo Tails (OneBrickToRuleThem)",
+    "category": "kama",
+    "file": "kama-obtrt-tuxedo-tails.svg",
+    "widthMm": 32.106,
+    "heightMm": 21.588,
+    "holes": [
+      {
+        "cx": 4.055,
+        "cy": 4.164,
+        "r": 2.531
+      },
+      {
+        "cx": 11.916,
+        "cy": 4.3,
+        "r": 2.52
+      },
+      {
+        "cx": 19.994,
+        "cy": 4.268,
+        "r": 2.51
+      },
+      {
+        "cx": 28.055,
+        "cy": 4.203,
+        "r": 2.533
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://github.com/OneBrickToRuleThem/BrickClothStudio/blob/main/community-scans/TuxedoTails.svg",
+      "author": "OneBrickToRuleThem",
+      "license": "BrickClothStudio Non-Commercial License (repo LICENSE)",
+      "licenseUrl": "../../LICENSE",
+      "retrieved": "2026-12-17",
+      "originalFile": "community-scans/TuxedoTails.svg"
+    },
+    "modified": "Normalised to the catalogue format: fill removed, red 0.1 mm cut stroke, origin moved to the outline bounding box; uniformly scaled x0.21009 from the source file (152.822 x 102.76 -> 32.106 x 21.588 mm); circular holes replaced by fitted circles",
+    "notes": "Source file was not at 1:1 (152.8 x 102.8 mm with 24 mm holes). Rescaled so the mean centre-to-centre pitch of the 4 attachment holes is 8.0 mm (1 LEGO stud), which yields ~5.0 mm holes, consistent with LDraw skirt/cape holes (5.06 mm). SCALE IS AN ASSUMPTION - please confirm."
+  },
+  {
+    "id": "kama-obtrt-tuxedo-jagged",
+    "name": "Tuxedo Tails, Jagged (OneBrickToRuleThem)",
+    "category": "kama",
+    "file": "kama-obtrt-tuxedo-jagged.svg",
+    "widthMm": 32.361,
+    "heightMm": 23.427,
+    "holes": [
+      {
+        "cx": 4.184,
+        "cy": 4.376,
+        "r": 2.304
+      },
+      {
+        "cx": 12.461,
+        "cy": 4.36,
+        "r": 2.296
+      },
+      {
+        "cx": 19.857,
+        "cy": 4.4,
+        "r": 2.298
+      },
+      {
+        "cx": 28.184,
+        "cy": 4.342,
+        "r": 2.289
+      },
+      {
+        "cx": 8.323,
+        "cy": 7.976,
+        "r": 0.902
+      },
+      {
+        "cx": 24.022,
+        "cy": 7.979,
+        "r": 0.889
+      }
+    ],
+    "cutouts": 0,
+    "source": {
+      "url": "https://github.com/OneBrickToRuleThem/BrickClothStudio/blob/main/community-scans/TuxedoJagged.svg",
+      "author": "OneBrickToRuleThem",
+      "license": "BrickClothStudio Non-Commercial License (repo LICENSE)",
+      "licenseUrl": "../../LICENSE",
+      "retrieved": "2026-12-17",
+      "originalFile": "community-scans/TuxedoJagged.svg"
+    },
+    "modified": "Normalised to the catalogue format: fill removed, red 0.1 mm cut stroke, origin moved to the outline bounding box; uniformly scaled x0.22800 from the source file (141.936 x 102.753 -> 32.361 x 23.427 mm); circular holes replaced by fitted circles; 2 scan speck(s) removed",
+    "notes": "Source file was not at 1:1 (141.9 x 102.8 mm with 20 mm holes). Rescaled so the mean pitch of the 4 attachment holes is 8.0 mm (1 LEGO stud), giving ~4.6 mm holes. Two scan specks (< 0.6 mm) were removed; the two small (~1.8 mm) holes were kept. SCALE IS AN ASSUMPTION - please confirm."
+  }
+]

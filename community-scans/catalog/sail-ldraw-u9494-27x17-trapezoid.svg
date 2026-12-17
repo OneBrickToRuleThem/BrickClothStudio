@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Sail 27 x 17 Trapezoidal (Black Pearl)
+  ID: sail-ldraw-u9494-27x17-trapezoid
+  Category: sail
+  Size: 218.018 x 141.137 mm
+  Source: https://library.ldraw.org/library/official/parts/u9494.dat
+  Author: Philippe Hurbain [Philo]; edits by Holly-Wood, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 36 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="218.018mm" height="141.137mm" viewBox="0 0 218.018 141.137" data-catalog-id="sail-ldraw-u9494-27x17-trapezoid">
+  <title>Sail 27 x 17 Trapezoidal (Black Pearl)</title>
+  <path id="outline" class="outline" d="M8.024 0.043C12.09 0.47 20.43 8.354 24.086 11.049 29.959 15.38 40.947 19.299 47.932 21.783 68.563 29.121 89.68 29.605 111.213 29.605 118.717 29.605 126.297 29.753 133.785 29.179 153.103 27.699 176.029 21.754 192.78 11.911 198.157 8.751 207.869-2.844 214.23 0.816 224.124 6.509 211.819 24.459 209.117 31.768 201.835 51.464 190.604 81.009 186.785 101.012 185.146 109.602 183.578 118.192 182.088 126.809 181.367 130.98 182.05 135.084 179.062 138.525 175.72 142.374 168.178 140.898 163.702 140.674 150.123 139.996 136.542 139.34 122.954 138.841 102.353 138.083 81.646 139.315 61.077 140.342 55.834 140.604 42.835 142.725 39.136 138.593 38.2 137.547 37.392 136.163 36.959 134.828 36.703 134.036 35.254 122.014 34.871 119.708 33.413 110.903 31.947 101.909 29.882 93.226 28.766 88.536 26.996 83.918 25.539 79.323 20.202 62.492 14.696 45.482 8.042 29.12 6.305 24.85 3.91 20.858 2.158 16.596 0.232 11.911-1.76 5.662 2.668 1.721 4.168 0.385 6.034-0.166 8.024 0.043Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.68" cy="7.591" r="2.61" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="210.472" cy="7.591" r="2.611" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="45.069" cy="133.591" r="2.61" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="173.069" cy="133.591" r="2.61" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

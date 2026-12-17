@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Cape with 5 Points, Triangular (LEGO 71941, Adventurers)
+  ID: cape-ldraw-71941-5-points-triangular
+  Category: cape
+  Size: 38.947 x 36.38 mm
+  Source: https://library.ldraw.org/library/unofficial/parts/71941.dat
+  Author: Chris Böhnke [KnightOfTarenta]; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="38.947mm" height="36.38mm" viewBox="0 0 38.947 36.38" data-catalog-id="cape-ldraw-71941-5-points-triangular">
+  <title>Cape with 5 Points, Triangular (LEGO 71941, Adventurers)</title>
+  <path id="outline" class="outline" d="M19.469 1.529L19.472 10.751C17.233 11.442 18.02 13.575 19.409 13.642 20.857 13.711 21.805 11.464 19.497 10.751L19.5 1.529C21.64 1.298 20.967 0.688 22.432 0.124 23.067-0.12 26.138 0.034 26.818 0.266 28.778 0.936 30.094 3.869 30.938 5.602 31.562 6.882 32.01 8.261 32.522 9.589 33.315 11.648 34.164 13.699 34.833 15.803 35.568 18.119 36.092 20.489 36.658 22.85 37.402 25.957 38.198 29.094 38.647 32.26 38.741 32.922 39.282 34.992 38.63 35.362 37.905 35.774 37.412 34.822 37.061 34.354 36.234 33.253 34.867 31.044 33.835 30.313 33.658 30.374 33.517 30.347 33.359 30.478 32.775 30.96 30.926 34.032 30.36 34.874 30.066 35.311 29.627 36.357 29.028 36.38 28.41 36.403 27.927 35.396 27.606 34.969 26.828 33.933 25.264 31.454 24.285 30.863 24.113 30.937 23.972 30.922 23.822 31.061 23.047 31.779 21.637 33.947 20.916 34.906 20.598 35.33 20.108 36.344 19.523 36.374 18.883 36.406 18.424 35.424 18.09 34.979 17.312 33.942 15.744 31.45 14.759 30.863 14.594 30.938 14.44 30.942 14.296 31.072 13.605 31.693 11.991 34.116 11.319 35.011 10.987 35.452 10.523 36.441 9.875 36.371 9.382 36.318 9.102 35.631 8.856 35.265 8.058 34.079 7.26 32.893 6.462 31.707 6.199 31.316 5.759 30.289 5.201 30.316 4.744 30.339 4.445 30.955 4.202 31.275 3.418 32.311 2.635 33.348 1.851 34.385 1.496 34.856 1.009 35.815 0.286 35.333-0.314 34.934 0.199 33.001 0.292 32.346 0.734 29.225 1.507 26.13 2.244 23.067 2.821 20.668 3.342 18.25 4.096 15.898 4.783 13.755 5.635 11.663 6.443 9.564 6.954 8.236 7.406 6.861 8.028 5.581 8.859 3.874 10.203 0.884 12.152 0.258 12.844 0.036 15.903-0.12 16.535 0.134 18.01 0.728 17.335 1.301 19.469 1.529Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="14.485" cy="5.375" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="24.485" cy="5.375" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

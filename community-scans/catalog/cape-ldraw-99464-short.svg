@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Short Cape (LEGO 99464)
+  ID: cape-ldraw-99464-short
+  Category: cape
+  Size: 35.731 x 28.323 mm
+  Source: https://library.ldraw.org/library/official/parts/99464.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.071 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="35.731mm" height="28.323mm" viewBox="0 0 35.731 28.323" data-catalog-id="cape-ldraw-99464-short">
+  <title>Short Cape (LEGO 99464)</title>
+  <path id="outline" class="outline" d="M17.869 1.523L17.869 9.791C15.61 10.402 16.459 12.718 17.875 12.688 19.285 12.659 19.786 10.725 18.566 10.011 18.378 9.901 18.104 9.843 17.897 9.769L17.9 1.523C20.015 1.275 19.326 0.752 20.818 0.129 21.418-0.121 24.571 0.029 25.224 0.262 27.365 1.026 29.022 4.673 29.799 6.662 31.852 11.92 33.768 16.972 35.057 22.486 35.293 23.494 35.579 24.507 35.731 25.529 22.988 29.238 12.741 29.275 0 25.516 0.751 22.286 1.462 19.023 2.503 15.869 3.469 12.945 4.624 10.075 5.75 7.21 6.63 4.968 8.106 1.337 10.432 0.297 11.038 0.026 14.37-0.114 14.95 0.135 16.47 0.786 15.676 1.265 17.869 1.523Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="12.884" cy="5.37" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="22.884" cy="5.37" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

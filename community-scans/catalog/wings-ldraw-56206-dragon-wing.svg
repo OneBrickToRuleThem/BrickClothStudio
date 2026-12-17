@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Dragon Wing Sheet 15 x 22 Triangular, 3 Holes (LEGO 56206)
+  ID: wings-ldraw-56206-dragon-wing
+  Category: wings
+  Size: 122.009 x 182.387 mm
+  Source: https://library.ldraw.org/library/official/parts/56206.dat
+  Author: Takeshi Takahashi [RainbowDolphin]; edits by OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles
+  Notes: Fabric dragon wing (sets 4894, 6751). One wing; mirror for the pair.
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="122.009mm" height="182.387mm" viewBox="0 0 122.009 182.387" data-catalog-id="wings-ldraw-56206-dragon-wing">
+  <title>Dragon Wing Sheet 15 x 22 Triangular, 3 Holes (LEGO 56206)</title>
+  <path id="outline" class="outline" d="M94.862 0.001C97.313-0.029 99.721 0.699 101.703 2.152 108.17 6.891 106.077 15.681 105.724 22.559 105.474 27.421 105.389 32.283 105.29 37.151 104.59 71.49 104.899 105.777 112.734 139.375 113.933 144.52 114.961 149.678 116.774 154.646 119.43 161.924 125.689 172.356 119.082 179.034 117.228 180.907 114.713 182.129 112.079 182.345 105.918 182.85 86.554 178.697 78.925 177.993 61.797 176.411 44.381 177.824 27.355 179.963 18.98 181.015 6.318 186.128 1.173 176.454-1.235 171.929 0.554 167.478 2.176 163.033 5.173 154.82 8.715 146.898 12.253 138.906 21.851 117.227 33.525 96.482 44.988 75.74 52.437 62.261 59.676 48.623 67.433 35.32 72.644 26.383 77.831 17.439 83.503 8.788 86.407 4.358 88.914 0.075 94.862 0.001Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="95.072" cy="11.189" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="11.072" cy="171.189" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="111.072" cy="171.189" r="2.749" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>
