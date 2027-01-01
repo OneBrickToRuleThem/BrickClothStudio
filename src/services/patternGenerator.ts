@@ -35,6 +35,8 @@ import {
   MantleShoulderArmor,
 } from '../templates/svgVariants';
 import { CustomTraced } from '../templates/custom';
+import { CatalogTemplate } from '../templates/catalog';
+import { getCatalogShape } from '../catalog';
 
 /**
  * Main pattern generator
@@ -59,7 +61,11 @@ export function generatePattern(
   let name = '';
 
   // Route to appropriate template
-  if (elementType === 'cape') {
+  const catalogShape = getCatalogShape(templateVariant);
+  if (catalogShape) {
+    template = new CatalogTemplate(catalogShape);
+    name = catalogShape.shortName;
+  } else if (elementType === 'cape') {
     switch (templateVariant) {
       case 'tattered':
         template = new CapeTattered();

@@ -27,7 +27,9 @@ export type TemplateVariant =
   | 'custom-wing'
   | 'tattered-wing'
   | 'traced-image'
-  | 'calibration-test';
+  | 'calibration-test'
+  /** Community catalogue shape, see src/catalog */
+  | `catalog:${string}`;
 
 export interface Point {
   x: number;
@@ -67,6 +69,8 @@ export interface PatternMetadata {
   parameters: Record<string, number | string | boolean>;
   createdAt: string;
   version: string;
+  /** Credit line for licensed source shapes (e.g. CC BY catalogue outlines) */
+  attribution?: string;
 }
 
 /**

@@ -4,6 +4,7 @@
  */
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { isCatalogVariant } from '../catalog';
 import { useEditorStore } from '../store/editor';
 import { generatePattern } from '../services/patternGenerator';
 import { exportSinglePatternSVG } from '../export/svg';
@@ -280,7 +281,7 @@ export default function PreviewCanvas() {
   }, [pattern, elementType, templateVariant, centered]);
 
   // --- Sail grommet dragging ---
-  const isSail = elementType === 'sail';
+  const isSail = elementType === 'sail' && !isCatalogVariant(templateVariant);
   const isCustomWing = elementType === 'wings' && templateVariant === 'custom-wing';
   const hasGrommets = isSail || isCustomWing;
   const isSquareSail = templateVariant === 'square-sail' || isCustomWing;

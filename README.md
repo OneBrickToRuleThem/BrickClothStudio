@@ -25,6 +25,8 @@
 | **Wing** | Tattered Wing, Custom Wing | 173×101 mm | Ball-joint holes, pin hole, decorative tear holes, side curve |
 | **Custom** | Traced Image | varies | Import PNG/JPG, auto-trace to cut path |
 
+**📚 Catalogue shapes.** Each element type also has a **Catalogue** list under its variants. These are 36 real-part outlines from the LDraw parts library (CC BY 4.0) plus community scans: 16 capes/cloaks, 9 skirts/kamas, 10 sails and 1 dragon wing. They load at real (1:1) size. You can scale them with Length/Width or mirror them. Cape and skirt neck holes follow the Attachment Hole setting and stay the same size when you scale the outline. Credits show in the panel and are written into exported SVGs. To add one, follow `tools/catalog/README.md`. New catalogue entries show up in the app automatically.
+
 ### Edge Styles
 
 17 edge styles available (16 decorative + none; not all elements support every style):
@@ -296,6 +298,8 @@ All contributions will be credited. Scans are used solely as dimensional referen
 ## Credits
 
 Created by [OneBrickToRuleThem](https://www.instagram.com/OneBrickToRuleThem) (Jason Gianou)
+
+Catalogue outlines derived from the [LDraw.org Parts Library](https://library.ldraw.org/) are licensed CC BY 4.0. Per-shape authors are listed in [`community-scans/catalog/README.md`](community-scans/catalog/README.md).
 
 Built for the LEGO minifigure customization community.
 

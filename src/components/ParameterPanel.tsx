@@ -8,6 +8,7 @@ import { useEditorStore } from '../store/editor';
 import { HOLE_STANDARDS, DEFAULT_HOLE_TYPE, SAIL_HOLE_STANDARDS, LEGO_GRID_SIZE } from '../utils/constants';
 import { EDGE_STYLE_NAMES } from '../geometry/edgeStyles';
 import { getDimensionRange, SAIL_MIN_STUDS, SAIL_MAX_STUDS } from '../utils/dimensions';
+import { getCatalogShape, CatalogShape } from '../catalog';
 
 const LDU_PER_MM = 2.5; // 1 LDU = 0.4mm
 
@@ -33,7 +34,9 @@ export default function ParameterPanel() {
   const { parameters, setParameter, resetToDefaults, elementType, templateVariant } = useEditorStore();
 
   // Fixed-shape cape variants that don't support edge styles, transformations, or cuts
-  const capeSupportsFeatures = elementType === 'cape' && !['top-single-hole', 'stepped-single-hole', 'man-bat-single-hole', 'wind-swept', 'phantom-shroud', 'seven-points'].includes(templateVariant);
+  const catalogShape = getCatalogShape(templateVariant);
+  const isCatalog = !!catalogShape;
+  const capeSupportsFeatures = !isCatalog && elementType === 'cape' && !['top-single-hole', 'stepped-single-hole', 'man-bat-single-hole', 'wind-swept', 'phantom-shroud', 'seven-points'].includes(templateVariant);
 
   const [openSections, setOpenSections] = useState<Record<string, boolean>>({
     transformations: false,
@@ -187,12 +190,16 @@ export default function ParameterPanel() {
           <CustomImagePanel parameters={parameters} setParameter={setParameter} />
         )}
 
-        {(elementType === 'sail' || (elementType === 'wings' && templateVariant === 'custom-wing')) && (
+        {catalogShape && (
+          <CatalogShapePanel shape={catalogShape} parameters={parameters} setParameter={setParameter} />
+        )}
+
+        {!isCatalog && (elementType === 'sail' || (elementType === 'wings' && templateVariant === 'custom-wing')) && (
           <SailParameterPanel parameters={parameters} setParameter={setParameter} />
         )}
 
         {/* --- Attachment Hole (all non-sail, non-flag, non-custom-wing elements) --- */}
-        {elementType !== 'sail' && elementType !== 'flag' && elementType !== 'custom' && !(elementType === 'wings' && templateVariant === 'custom-wing') && (
+        {elementType !== 'sail' && elementType !== 'flag' && elementType !== 'custom' && !(elementType === 'wings' && templateVariant === 'custom-wing') && !(isCatalog && elementType === 'wings') && (
         <section className="panel-section border-t pt-4">
           <button type="button" className="flex items-center justify-between w-full text-left" onClick={() => toggleSection('attachment')}>
             <h3 className="panel-section-title">Attachment Hole</h3>
@@ -768,7 +775,7 @@ export default function ParameterPanel() {
         )}
 
         {/* --- Kama / Mantle Bottom Edge --- */}
-        {(elementType === 'kama' || elementType === 'mantle') && (
+        {!isCatalog && (elementType === 'kama' || elementType === 'mantle') && (
         <section className="panel-section border-t pt-4">
           <button type="button" className="flex items-center justify-between w-full text-left" onClick={() => toggleSection('edgeStyles')}>
             <h3 className="panel-section-title">Bottom Edge</h3>
@@ -2735,5 +2742,60 @@ function NumberField({
       }}
       className={className}
     />
+  );
+}
+
+/**
+ * Info + options for community catalogue shapes (fixed outlines, scale only).
+ * Shows the required CC BY credit for LDraw-derived shapes.
+ */
+function CatalogShapePanel({ shape, parameters, setParameter }: {
+  shape: CatalogShape;
+  parameters: Record<string, number | string | boolean>;
+  setParameter: (key: string, value: number | string | boolean) => void;
+}) {
+  const w = parameters.width as number;
+  const h = parameters.length as number;
+  const realW = Math.round(shape.widthMm * 2) / 2;
+  const realH = Math.round(shape.heightMm * 2) / 2;
+  const atRealSize = Math.abs(w - realW) < 0.01 && Math.abs(h - realH) < 0.01;
+  return (
+    <section className="panel-section border-t pt-4">
+      <h3 className="panel-section-title">Catalogue Shape</h3>
+      <div className="mt-2 space-y-2 text-xs">
+        <p className="font-medium text-gray-800 dark:text-gray-200">{shape.name}</p>
+        {shape.source.unofficial && (
+          <p className="text-[10px] text-amber-700 dark:text-amber-400">⚠ From an unofficial LDraw part. Shape may change when it's reviewed.</p>
+        )}
+        {shape.notes && !/^Derived from an UNOFFICIAL/i.test(shape.notes) && (
+          <p className="text-[10px] text-gray-500">{shape.notes}</p>
+        )}
+        <p className="text-[10px] text-gray-500">
+          Fixed outline: scale with Length/Width. Real size {realW}×{realH}mm
+          {!atRealSize && (<>
+            {' · '}
+            <button type="button" className="text-blue-600 hover:text-blue-800 underline"
+              onClick={() => { setParameter('width', realW); setParameter('length', realH); }}>
+              reset to real size
+            </button>
+          </>)}
+        </p>
+        <label className="flex items-center gap-2 text-sm cursor-pointer">
+          <input type="checkbox" className="w-4 h-4"
+            checked={!!parameters.catalogMirror}
+            onChange={(e) => setParameter('catalogMirror', e.target.checked)} />
+          <span>Mirror (flip left ↔ right)</span>
+        </label>
+        <div className="mt-2 p-2 rounded bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-[10px] text-gray-600 dark:text-gray-400 space-y-0.5">
+          <p>Outline by {shape.source.author}</p>
+          <p>
+            <a href={shape.source.licenseUrl} target="_blank" rel="noreferrer" className="underline">{shape.source.license}</a>
+            {' · '}
+            <a href={shape.source.url} target="_blank" rel="noreferrer" className="underline">source</a>
+            {' · traced & scaled by Brick Cloth Studio'}
+          </p>
+        </div>
+      </div>
+    </section>
   );
 }
