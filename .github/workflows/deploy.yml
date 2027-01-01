@@ -1,29 +1,79 @@
-name: Deploy to GitHub Pages
+name: Deploy to GitHub Pages (prod + PR previews)
+
+# Production: main  -> https://brickclothstudio.com/
+# Test env:   PR #N -> https://brickclothstudio.com/preview/pr-N/
+# Previews are rebuilt whenever main changes or any PR is opened/updated/closed.
+# Only PRs from branches in THIS repo get previews (fork PRs are skipped for safety,
+# since pull_request_target runs with repo secrets/permissions).
 
 on:
   push:
     branches: [main]
-
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+  pull_request_target:
+    types: [opened, synchronize, reopened, closed]
+  workflow_dispatch:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
-      - run: npm ci
-      - run: npm run build
+
+      - name: Build production (main)
+        run: |
+          npm ci
+          npm run build
+
+      - name: Build PR previews
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -u
+          mkdir -p dist/preview
+          gh pr list --repo "$REPO" --state open --limit 50 \
+            --json number,title,headRefName,isCrossRepository \
+            --jq '.[] | select(.isCrossRepository == false) | [.number, .headRefName, .title] | @tsv' > prs.tsv || true
+          {
+            echo '<!doctype html><meta charset="utf-8"><title>Brick Cloth Studio previews</title>'
+            echo '<body style="font-family:sans-serif;max-width:640px;margin:2rem auto">'
+            echo '<h1>Brick Cloth Studio – PR previews</h1><p><a href="/">Production (main)</a></p><ul>'
+          } > dist/preview/index.html
+          while IFS=$'\t' read -r num branch title; do
+            [ -z "$num" ] && continue
+            echo "::group::PR #$num ($branch)"
+            out="$GITHUB_WORKSPACE/dist/preview/pr-$num"
+            wt="$RUNNER_TEMP/pr-$num"
+            status="ok"
+            if git fetch -q origin "pull/$num/head:pr-$num" && git worktree add -q "$wt" "pr-$num"; then
+              ( cd "$wt" && npm ci --no-audit --no-fund && npx tsc && npx vite build --base="/preview/pr-$num/" --outDir "$out" --emptyOutDir ) || status="failed"
+            else
+              status="failed"
+            fi
+            if [ "$status" != "ok" ]; then
+              mkdir -p "$out"
+              echo "<h1>PR #$num preview build failed</h1><p>See the Actions log.</p>" > "$out/index.html"
+            fi
+            safe_title=$(printf '%s' "$title" | sed 's/&/\&amp;/g; s/</\&lt;/g; s/>/\&gt;/g')
+            echo "<li><a href=\"/preview/pr-$num/\">PR #$num</a> – $safe_title <small>($branch, $status)</small></li>" >> dist/preview/index.html
+            echo "::endgroup::"
+          done < prs.tsv
+          echo '</ul></body>' >> dist/preview/index.html
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -31,9 +81,31 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  comment:
+    needs: deploy
+    if: github.event_name == 'pull_request_target' && github.event.action != 'closed' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Post / update preview link
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          body="🧪 **Test environment:** https://brickclothstudio.com/preview/pr-$PR/
+          Built from \`${SHA:0:7}\`. All open previews: https://brickclothstudio.com/preview/"
+          gh pr comment "$PR" --repo "$REPO" --edit-last --create-if-none --body "$body" \
+            || gh pr comment "$PR" --repo "$REPO" --body "$body"
