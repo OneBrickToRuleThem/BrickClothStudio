@@ -2,7 +2,8 @@
  * Element Type Selector Component
  */
 
-import React, { useMemo } from 'react';
+import React, { useMemo, useState, useEffect } from 'react';
+import { getCatalogShape, getCatalogShapesFor, isCatalogVariant } from '../catalog';
 import { useEditorStore, ELEMENT_DIMENSION_DEFAULTS } from '../store/editor';
 import { ElementType } from '../utils/types';
 import { generatePattern } from '../services/patternGenerator';
@@ -176,7 +177,10 @@ function VariantThumbnail({ elementType, variant, className }: { elementType: El
   const pathData = useMemo(() => {
     try {
       const key = `${elementType}:${variant}`;
-      const dims = ELEMENT_DIMENSION_DEFAULTS[key] || ELEMENT_DIMENSION_DEFAULTS[elementType] || { width: 40, length: 40 };
+      const shape = getCatalogShape(variant);
+      const dims = shape
+        ? { width: shape.widthMm, length: shape.heightMm }
+        : ELEMENT_DIMENSION_DEFAULTS[key] || ELEMENT_DIMENSION_DEFAULTS[elementType] || { width: 40, length: 40 };
       const params: Record<string, number | string | boolean> = {
         width: dims.width,
         length: dims.length,
@@ -202,7 +206,9 @@ function VariantThumbnail({ elementType, variant, className }: { elementType: El
       const pattern = generatePattern(elementType, variant as any, params);
       if (!pattern.cutPaths.length) return null;
       const bb = pattern.boundingBox;
-      return { d: pattern.cutPaths[0], viewBox: `${bb.x - 1} ${bb.y - 1} ${bb.width + 2} ${bb.height + 2}` };
+      // Catalogue shapes: show holes/cutouts too (compound evenodd path)
+      const d = shape ? pattern.cutPaths.join(' ') : pattern.cutPaths[0];
+      return { d, viewBox: `${bb.x - 1} ${bb.y - 1} ${bb.width + 2} ${bb.height + 2}` };
     } catch {
       return null;
     }
@@ -212,7 +218,7 @@ function VariantThumbnail({ elementType, variant, className }: { elementType: El
 
   return (
     <svg width={28} height={28} viewBox={pathData.viewBox} className={className} style={{ display: 'block' }}>
-      <path d={pathData.d} fill="currentColor" />
+      <path d={pathData.d} fill="currentColor" fillRule="evenodd" />
     </svg>
   );
 }
@@ -264,6 +270,7 @@ function ElementVariantSelector() {
 
   return (
     <div className="space-y-2">
+      {/* built-in parametric variants */}
       {currentVariants.map((variant) => (
         <button
           key={variant.value}
@@ -286,6 +293,57 @@ function ElementVariantSelector() {
           <span>{variant.label}</span>
         </button>
       ))}
+      <CatalogVariantList />
+    </div>
+  );
+}
+
+/**
+ * Community catalogue shapes for the current element type (from
+ * community-scans/catalog). Collapsible, with a filter once the list grows.
+ */
+function CatalogVariantList() {
+  const { elementType, templateVariant, switchVariant } = useEditorStore();
+  const shapes = useMemo(() => getCatalogShapesFor(elementType), [elementType]);
+  const [open, setOpen] = useState(() => isCatalogVariant(templateVariant));
+  const [query, setQuery] = useState('');
+  useEffect(() => { if (isCatalogVariant(templateVariant)) setOpen(true); }, [templateVariant]);
+
+  if (!shapes.length) return null;
+  const q = query.trim().toLowerCase();
+  const shown = q ? shapes.filter(s => s.name.toLowerCase().includes(q)) : shapes;
+
+  return (
+    <div className="pt-2 mt-2 border-t border-gray-200 dark:border-gray-600">
+      <button type="button" onClick={() => setOpen(o => !o)}
+        className="w-full flex items-center justify-between text-xs font-medium text-gray-600 dark:text-gray-300 py-1">
+        <span>📚 Catalogue <span className="text-gray-400">({shapes.length})</span></span>
+        <span className="text-gray-400">{open ? '▾' : '▸'}</span>
+      </button>
+      {open && (
+        <div className="space-y-1.5 mt-1">
+          {shapes.length > 6 && (
+            <input type="search" placeholder="Filter (e.g. 'scalloped', 'Batman', '56630')"
+              value={query} onChange={(e) => setQuery(e.target.value)}
+              className="w-full px-2 py-1 text-xs border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-800" />
+          )}
+          {shown.map((shape) => (
+            <button key={shape.variant} type="button" title={shape.name}
+              onClick={() => switchVariant(shape.variant as any)}
+              className={`w-full p-2 rounded text-xs text-left transition-colors flex items-center gap-2 ${
+                templateVariant === shape.variant
+                  ? 'bg-blue-500 text-white'
+                  : 'bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600 dark:text-gray-200'
+              }`}>
+              <VariantThumbnail elementType={elementType} variant={shape.variant}
+                className={`flex-shrink-0 ${templateVariant === shape.variant ? 'text-white' : 'text-gray-500 dark:text-gray-400'}`} />
+              <span className="leading-tight">{shape.shortName}</span>
+            </button>
+          ))}
+          {!shown.length && <p className="text-[10px] text-gray-400 px-1">No matches</p>}
+          <p className="text-[10px] text-gray-400 px-1">Outlines from the LDraw parts library (CC BY 4.0) and community scans. Credits are shown in the shape panel.</p>
+        </div>
+      )}
     </div>
   );
 }

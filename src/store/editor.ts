@@ -4,6 +4,7 @@
  */
 
 import { create } from 'zustand';
+import { getCatalogShape } from '../catalog';
 import {
   EditorState,
   ElementType,
@@ -258,6 +259,11 @@ export const ELEMENT_DIMENSION_DEFAULTS: Record<string, { width: number; length:
 };
 
 function getDimensionDefaults(elementType: string, templateVariant: string) {
+  // Catalogue shapes default to their real (1:1) size
+  const shape = getCatalogShape(templateVariant);
+  if (shape) {
+    return { width: Math.round(shape.widthMm * 2) / 2, length: Math.round(shape.heightMm * 2) / 2 };
+  }
   const key = `${elementType}:${templateVariant}`;
   return ELEMENT_DIMENSION_DEFAULTS[key] || ELEMENT_DIMENSION_DEFAULTS[elementType] || { width: 40, length: 40 };
 }

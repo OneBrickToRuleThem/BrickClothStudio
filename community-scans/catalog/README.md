@@ -1,10 +1,10 @@
 # Community Outline Catalogue
 
-Cut-ready **base outlines** for minifig-scale fabric elements (capes, cloaks, skirts/kamas, wings, sails). The app can offer them later as selectable starting designs. Each file is redistributable under its stated licence, and its attribution is embedded in the file.
+Cut-ready **base outlines** for minifig-scale fabric elements (capes, cloaks, skirts/kamas, wings, sails). The app offers them as selectable designs. Each file is redistributable under its stated licence, and its attribution is embedded in the file.
 
 **36 designs** · machine-readable index: [`catalog.json`](catalog.json)
 
-> Status: **data only**. The app does not load these files yet. `catalog.json` is the index for a future "design picker".
+> Status: **live in the app.** Every entry here appears under **📚 Catalogue** for its element type (variant id `catalog:<id>`, loaded by `src/catalog/index.ts`). Category mapping: cape/cloak → Cape, skirt/kama → Kama/Skirt, sail → Sail, wings → Wing.
 
 ## File format
 

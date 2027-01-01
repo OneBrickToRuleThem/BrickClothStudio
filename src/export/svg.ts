@@ -83,7 +83,8 @@ export function exportSinglePatternSVG(
   </defs>
 
   <!-- Pattern: ${escapeXML(pattern.name)} | ${pattern.metadata.elementType} / ${pattern.metadata.templateVariant} -->
-  <g transform="translate(${paddingX + shiftX}, ${paddingY + shiftY})">
+${pattern.metadata.attribution ? `  <!-- Shape credit: ${escapeXML(pattern.metadata.attribution).replace(/--/g, '- -')} -->
+` : ''}  <g transform="translate(${paddingX + shiftX}, ${paddingY + shiftY})">
 `;
 
   // Cut layer (always included)
