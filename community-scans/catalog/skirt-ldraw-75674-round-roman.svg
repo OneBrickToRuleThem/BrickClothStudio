@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Round Roman Skirt (LEGO 75674)
+  ID: skirt-ldraw-75674-round-roman
+  Category: skirt
+  Size: 23.884 x 23.487 mm
+  Source: https://library.ldraw.org/library/official/parts/75674.dat
+  Author: Magnus Forsberg [MagFors]; edits by OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.048 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="23.884mm" height="23.487mm" viewBox="0 0 23.884 23.487" data-catalog-id="skirt-ldraw-75674-round-roman">
+  <title>Round Roman Skirt (LEGO 75674)</title>
+  <path id="outline" class="outline" d="M11.738 4.374C11.895 4.372 11.991 4.562 12.14 4.368 12.22 4.264 12.981 1.419 13.099 1.022 13.212 0.641 13.29 0.059 13.786 0.005 14.206-0.04 14.778 0.216 15.186 0.321 16.728 0.719 18.302 1.549 19.534 2.548 19.896 2.841 20.945 3.671 20.832 4.15 20.728 4.589 19.087 6.266 18.689 6.717 18.531 6.896 17.942 7.429 18.026 7.665 18.128 7.949 19 7.543 19.214 7.472 19.813 7.274 22.191 6.323 22.642 6.594 23.002 6.81 23.443 8.572 23.549 9.033 24.234 12.016 23.812 13.952 22.798 16.765 22.644 16.833 22.543 16.936 22.366 16.956 21.747 17.028 19.188 15.873 18.35 15.705 18.21 15.677 18.139 15.751 18.013 15.756 18.055 15.872 18.021 15.969 18.095 16.086 18.505 16.731 19.525 17.716 20.072 18.332 20.342 18.636 20.877 19.043 20.848 19.494 20.826 19.837 19.873 20.648 19.586 20.885 18.332 21.923 16.727 22.759 15.144 23.151 14.787 23.24 13.966 23.563 13.64 23.428 13.227 23.257 13.162 22.681 13.051 22.307 12.734 21.235 12.429 20.165 12.157 19.081 11.951 18.983 11.969 18.993 11.76 19.077 11.514 19.909 10.924 22.543 10.58 23.128 10.46 23.332 10.301 23.367 10.119 23.487 8.035 22.98 6.151 22.334 4.451 20.977 4.106 20.702 3.014 19.846 3.049 19.407 3.082 18.997 3.551 18.636 3.807 18.347 4.313 17.773 5.437 16.658 5.803 16.09 5.879 15.971 5.839 15.874 5.882 15.756 5.757 15.751 5.686 15.677 5.547 15.705 4.687 15.878 2.199 17.026 1.546 16.957 1.368 16.939 1.268 16.84 1.113 16.774-0.369 12.822-0.38 10.618 1.135 6.677 1.292 6.616 1.387 6.518 1.568 6.509 2.044 6.484 3.951 7.232 4.528 7.423 4.747 7.496 5.728 7.916 5.851 7.696 5.889 7.629 5.832 7.531 5.873 7.465 5.155 6.654 4.437 5.843 3.721 5.032 3.466 4.743 2.997 4.371 3.048 3.939 3.088 3.609 3.826 3.043 4.079 2.801 5.207 1.724 6.977 0.815 8.476 0.392 8.866 0.282 10.001-0.127 10.332 0.071 10.702 0.292 10.761 0.868 10.872 1.244 11.18 2.284 11.474 3.323 11.738 4.374Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.947" cy="11.727" r="2.787" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="15.947" cy="11.727" r="2.787" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

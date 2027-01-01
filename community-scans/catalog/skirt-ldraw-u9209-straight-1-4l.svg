@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Skirt 1.4L Straight Bottom (BL 16816)
+  ID: skirt-ldraw-u9209-straight-1-4l
+  Category: skirt
+  Size: 44.284 x 19.279 mm
+  Source: https://library.ldraw.org/library/official/parts/u9209.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="44.284mm" height="19.279mm" viewBox="0 0 44.284 19.279" data-catalog-id="skirt-ldraw-u9209-straight-1-4l">
+  <title>Skirt 1.4L Straight Bottom (BL 16816)</title>
+  <path id="outline" class="outline" d="M8.454 8.045L8.491 8.082 13.801 8.066C13.802 6.795 13.557 2.033 14.036 1.176 14.294 0.715 14.743 0.327 15.257 0.18 16.122-0.068 19.996-0.064 20.837 0.217 21.244 0.353 21.614 0.68 21.845 1.034 22.515 2.059 22.179 6.61 22.179 8.045L22.217 8.082 35.813 8.079C35.817 6.591 35.48 2.02 36.212 0.96 36.448 0.618 36.845 0.304 37.25 0.194 38.129-0.047 42.144-0.083 42.949 0.246 43.401 0.431 43.781 0.79 43.998 1.225 44.484 2.199 44.203 5.408 44.203 6.629 44.202 10.842 44.202 15.054 44.201 19.266L0.095 19.279C0.091 15.07 0.087 10.861 0.083 6.652 0.082 5.42-0.202 2.24 0.284 1.251 0.502 0.808 0.857 0.453 1.313 0.256 2.037-0.058 6.386-0.05 7.145 0.229 7.495 0.357 7.842 0.634 8.055 0.936 8.807 2.007 8.454 6.544 8.454 8.045Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.254" cy="4.082" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.979" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="40.029" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

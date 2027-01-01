@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Cape with Stepped Shoulders, Single Hole (LEGO 101658, Gandalf 10316)
+  ID: cape-ldraw-101658-stepped-shoulders
+  Category: cape
+  Size: 41.009 x 35.638 mm
+  Source: https://library.ldraw.org/library/unofficial/parts/101658.dat
+  Author: Philippe Hurbain [Philo]; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.082 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="41.009mm" height="35.638mm" viewBox="0 0 41.009 35.638" data-catalog-id="cape-ldraw-101658-stepped-shoulders">
+  <title>Cape with Stepped Shoulders, Single Hole (LEGO 101658, Gandalf 10316)</title>
+  <path id="outline" class="outline" d="M28.522 8.589C29.303 9.593 29.976 10.696 30.69 11.75 34.422 17.269 37.688 23.103 41.009 28.877 40.399 29.463 39.808 30.166 39.13 30.671 38.382 31.228 35.682 32.553 34.756 32.932 33.752 33.344 32.666 33.616 31.634 33.95 22.996 36.752 12.285 36.068 4.203 31.885 3.45 31.495 2.601 31.16 1.898 30.684 1.206 30.216 0.608 29.486 0 28.911 3.861 22.153 7.819 14.807 12.478 8.589 16.238 7.919 14.561 5.848 15.443 3.489 16.207 1.444 18.19 0.075 20.363 0.003 22.573-0.071 24.84 1.365 25.571 3.474 26.403 5.875 24.85 7.934 28.522 8.589Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="20.513" cy="5.56" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

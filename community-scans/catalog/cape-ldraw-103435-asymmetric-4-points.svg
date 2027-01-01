@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Asymmetrical Cape, 4 Points (LEGO 103435, DREAMZzz/Dune)
+  ID: cape-ldraw-103435-asymmetric-4-points
+  Category: cape
+  Size: 40.063 x 36.577 mm
+  Source: https://library.ldraw.org/library/unofficial/parts/103435.dat
+  Author: Philippe Hurbain [Philo]; edits by Philo; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.08 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="40.063mm" height="36.577mm" viewBox="0 0 40.063 36.577" data-catalog-id="cape-ldraw-103435-asymmetric-4-points">
+  <title>Asymmetrical Cape, 4 Points (LEGO 103435, DREAMZzz/Dune)</title>
+  <path id="outline" class="outline" d="M11.334 0.003C11.521 0.23 11.697 0.525 11.915 0.722 12.899 1.615 14.671 1.714 15.81 1.08 16.229 0.847 16.73 0.033 17.088 0.009 17.733-0.035 18.442 0.103 19.088 0.147 21.465 0.311 23.818 0.47 25.791 1.988 27.581 3.363 28.956 5.084 30.071 7.041 30.521 7.83 30.775 8.798 31.104 9.645 32.084 12.172 32.997 14.74 34.051 17.237 35.668 21.065 38.171 24.172 40.063 27.775 39.645 28.094 39.235 28.476 38.783 28.745 37.651 29.42 35.634 29.982 34.323 30.114 32.627 30.285 29.554 30.202 28.091 30.778 27.843 31.392 27.872 31.961 27.766 32.601 27.708 32.95 27.588 33.293 27.497 33.634 27.282 33.769 27.051 33.968 26.807 34.04 26.286 34.195 24.63 33.936 24.001 33.897 22.513 33.803 18.511 33.377 17.303 33.486 16.956 33.517 16.602 33.662 16.266 33.753 16.079 34.036 15.811 34.331 15.692 34.649 15.456 35.284 15.733 36.027 15.034 36.437 14.367 36.827 12.482 36.303 11.773 36.082 9.743 35.451 5.886 34.006 3.976 33.755 2.936 33.618 1.306 35.188 0.384 35.672L0.325 35.662C-0.21 34.349 0.047 32.963 0.179 31.589 0.307 30.252 0.897 26.78 1.318 25.568 1.834 24.077 2.449 22.703 2.77 21.144 3.183 19.146 2.91 14.841 2.57 12.777 2.275 10.99 1.754 9.654 1.927 7.786 2.211 4.709 3.867 2.623 5.75 0.337Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="8.675" cy="5.999" r="2.551" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="19.675" cy="5.999" r="2.551" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="14.15" cy="11.999" r="0.958" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

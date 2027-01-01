@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Cape with Straight Side (LEGO 65384, Mandalorian)
+  ID: cape-ldraw-65384-straight-side
+  Category: cape
+  Size: 25.258 x 38.948 mm
+  Source: https://library.ldraw.org/library/official/parts/65384.dat
+  Author: Philippe Hurbain [Philo]; edits by Philo, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.078 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="25.258mm" height="38.948mm" viewBox="0 0 25.258 38.948" data-catalog-id="cape-ldraw-65384-straight-side">
+  <title>Cape with Straight Side (LEGO 65384, Mandalorian)</title>
+  <path id="outline" class="outline" d="M9.951 0.003C10.069 0.216 10.174 0.486 10.345 0.662 10.858 1.192 11.898 1.388 12.589 1.541L12.592 10.913C10.248 11.723 11.177 13.993 12.645 13.98 14.089 13.968 15.056 11.704 12.667 10.913L12.683 1.528C13.372 1.376 14.417 1.185 14.93 0.657 15.103 0.479 15.209 0.214 15.33 0 17.252 0.1 19.121 0.281 21.026 0.553 22.723 2.533 24.386 4.518 25.12 7.082 25.46 8.268 25.079 10.824 24.981 12.123 24.731 15.443 24.531 18.763 24.349 22.088 24.165 25.45 24.051 28.83 24.016 32.197 23.997 34.048 24.098 35.927 23.951 37.772 20.154 38.318 16.336 38.899 12.493 38.946 8.762 38.991 4.974 38.3 1.295 37.759 1.24 31.515 1.088 25.284 0.746 19.048 0.604 16.451 0.413 13.859 0.217 11.265 0.122 9.998-0.183 8.216 0.156 6.989 0.844 4.5 2.581 2.479 4.217 0.562 6.131 0.284 8.015 0.053 9.951 0.003Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.142" cy="5.975" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="18.117" cy="5.975" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Skirt 1.5L Fringed with Stepped Edge (LEGO 18200)
+  ID: skirt-ldraw-18200-fringed-stepped
+  Category: skirt
+  Size: 44.22 x 20.479 mm
+  Source: https://library.ldraw.org/library/official/parts/18200.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="44.22mm" height="20.479mm" viewBox="0 0 44.22 20.479" data-catalog-id="skirt-ldraw-18200-fringed-stepped">
+  <title>Skirt 1.5L Fringed with Stepped Edge (LEGO 18200)</title>
+  <path id="outline" class="outline" d="M8.4 8.045L8.437 8.082 13.747 8.066C13.748 6.795 13.503 2.033 13.982 1.176 14.24 0.715 14.688 0.327 15.203 0.18 16.068-0.068 19.942-0.064 20.783 0.217 21.19 0.353 21.56 0.68 21.791 1.034 22.461 2.059 22.125 6.61 22.125 8.045L22.162 8.082 35.759 8.079C35.763 6.745 35.513 1.965 36.086 1.067 36.317 0.705 36.671 0.382 37.079 0.23 37.889-0.071 41.957-0.057 42.795 0.211 43.263 0.362 43.65 0.715 43.894 1.134 44.421 2.038 44.149 4.147 44.149 5.214 44.148 8.406 44.148 11.599 44.147 14.791L43.559 15.354 41.6 15.37 41.203 15.773 41.197 17.191 40.709 17.754 38.95 17.77 38.553 18.173 38.547 19.966 38.059 20.479 11.44 20.479C11.323 20.325 11.178 20.172 11.092 19.997 10.928 19.663 11.016 18.647 11.012 18.232 10.896 18.141 10.79 18.039 10.651 17.981 10.343 17.853 9.281 17.93 8.89 17.929 8.756 17.788 8.595 17.652 8.527 17.463 8.417 17.156 8.481 16.197 8.475 15.82 8.319 15.706 8.164 15.566 7.977 15.507 7.621 15.396 6.625 15.473 6.2 15.47L5.678 15.016 5.675 13.395C5.525 13.26 5.411 13.1 5.211 13.033 4.861 12.915 3.701 13.005 3.265 13.004 3.15 12.858 3.008 12.713 2.939 12.537 2.809 12.207 2.882 11.359 2.875 10.97 2.723 10.846 2.593 10.69 2.399 10.63 2.078 10.53 0.878 10.605 0.465 10.604L0.028 10.166C0.028 8.063 0.028 5.959 0.028 3.855 0.028 2.924-0.15 1.812 0.384 0.995 0.621 0.633 0.979 0.333 1.399 0.204 2.246-0.055 6.282-0.071 7.094 0.23 7.548 0.398 7.93 0.771 8.161 1.187 8.654 2.074 8.4 6.754 8.4 8.045Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.2" cy="4.082" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.925" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="39.975" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

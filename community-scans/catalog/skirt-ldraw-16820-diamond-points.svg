@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Skirt 0.7L with 11 Diamond Points (LEGO 16820)
+  ID: skirt-ldraw-16820-diamond-points
+  Category: skirt
+  Size: 44.229 x 13.961 mm
+  Source: https://library.ldraw.org/library/official/parts/16820.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.088 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="44.229mm" height="13.961mm" viewBox="0 0 44.229 13.961" data-catalog-id="skirt-ldraw-16820-diamond-points">
+  <title>Skirt 0.7L with 11 Diamond Points (LEGO 16820)</title>
+  <path id="outline" class="outline" d="M8.431 8.045L8.468 8.082 13.778 8.066C13.779 6.795 13.534 2.033 14.013 1.176 14.271 0.715 14.72 0.327 15.234 0.18 16.099-0.068 19.973-0.064 20.814 0.217 21.221 0.353 21.591 0.68 21.822 1.034 22.492 2.059 22.156 6.61 22.156 8.045L22.194 8.082 35.79 8.079C35.795 6.411 35.798 4.744 35.803 3.077 35.815-0.445 37.723 0.082 40.464 0.082 41.517 0.082 42.701-0.101 43.555 0.655 44.395 1.399 44.181 2.716 44.181 3.715 44.181 6.271 44.423 8.981 43.811 11.483 43.624 12.247 43.188 13.644 42.334 13.922 41.229 14.282 40.897 12.137 40.19 11.959 39.714 11.84 38.987 13.864 38.207 13.942 37.193 14.043 36.631 11.85 36.066 11.954 35.552 12.049 35.069 13.661 34.353 13.903 33.403 14.224 32.776 12.345 32.072 11.935 31.519 12.451 30.715 14.312 29.795 13.873 29.271 13.624 28.471 11.907 28.088 11.948 27.386 12.023 27.095 14.173 25.947 13.929 25.212 13.773 24.586 11.922 24.105 11.945 23.505 11.975 23.095 13.932 22.111 13.943 21.156 13.954 20.72 11.953 20.121 11.946 19.647 11.939 19.03 13.764 18.276 13.924 17.137 14.166 16.842 12 16.138 11.949 15.692 11.917 15.005 13.751 14.294 13.92 13.137 14.196 12.885 12.049 12.154 11.952 11.664 11.887 11.022 13.869 10.167 13.941 9.162 14.025 8.958 12.442 8.295 12.01 7.754 11.657 7.009 13.857 6.185 13.949 5.148 14.064 4.887 12.135 4.187 11.959 3.428 11.768 2.848 15.19 1.368 13.463 1.207 13.275 1.044 13.101 0.935 12.876-0.31 10.295 0.056 7.107 0.056 4.325 0.056 3.357-0.187 2.007 0.334 1.146 0.574 0.75 0.844 0.454 1.276 0.262 2.001-0.059 6.344-0.051 7.114 0.226 7.569 0.389 7.954 0.764 8.187 1.178 8.685 2.066 8.431 6.751 8.431 8.045Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="4.231" cy="4.082" r="2.552" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.956" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="40.006" cy="4.082" r="2.55" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

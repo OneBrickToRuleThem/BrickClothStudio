@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: High Rounded Collar (LEGO 20551)
+  ID: cape-ldraw-20551-high-collar
+  Category: cape
+  Size: 30.585 x 16.997 mm
+  Source: https://library.ldraw.org/library/official/parts/20551.dat
+  Author: Philippe Hurbain [Philo]; edits by OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.061 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="30.585mm" height="16.997mm" viewBox="0 0 30.585 16.997" data-catalog-id="cape-ldraw-20551-high-collar">
+  <title>High Rounded Collar (LEGO 20551)</title>
+  <path id="outline" class="outline" d="M30.508 14.513C30.198 14.747 29.89 15.046 29.546 15.227 28.053 16.015 25.638 16.268 23.963 16.519 19.959 17.117 10.952 17.176 6.967 16.57 5.244 16.308 2.549 16.023 1.029 15.218 0.687 15.037 0.38 14.733 0.073 14.497 0.043 14.227-0.022 13.935 0.008 13.663 0.111 12.719 0.855 10.941 1.251 10.039 2.495 7.204 5.237 1.611 8.118 0.302 8.521 0.118 9.548 0.011 10.006 0.002 11.649-0.03 13.538 0.9 14.291 2.405 14.667 3.158 14.77 4.024 14.77 4.848 14.77 5.184 14.841 5.599 14.721 5.917 14.587 6.272 14.223 6.429 14.067 6.757 13.629 7.68 14.202 8.783 15.254 8.856 16.11 8.916 16.856 8.015 16.676 7.192 16.531 6.527 15.924 6.314 15.852 5.79 15.417 2.621 17.223 0.148 20.487 0.001 20.799-0.013 21.128 0.075 21.436 0.12 21.742 0.165 22.088 0.171 22.383 0.267 23.306 0.567 24.312 1.681 24.915 2.405 26.82 4.695 28.211 7.446 29.402 10.164 29.827 11.134 30.416 12.52 30.572 13.56 30.617 13.865 30.537 14.208 30.508 14.513Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="10.22" cy="4.351" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="20.382" cy="4.351" r="2.543" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

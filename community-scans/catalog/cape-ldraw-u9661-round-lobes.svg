@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Cape with Round Lobes (Castle / Dragon Masters)
+  ID: cape-ldraw-u9661-round-lobes
+  Category: cape
+  Size: 34.028 x 35.978 mm
+  Source: https://library.ldraw.org/library/unofficial/parts/u9661.dat
+  Author: Chris Böhnke [KnightOfTarenta]; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 180 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.072 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="34.028mm" height="35.978mm" viewBox="0 0 34.028 35.978" data-catalog-id="cape-ldraw-u9661-round-lobes">
+  <title>Cape with Round Lobes (Castle / Dragon Masters)</title>
+  <path id="outline" class="outline" d="M16.93 0.004C17.277-0.024 17.654 0.113 17.991 0.182 20.516 0.699 21.981 2.364 23.538 4.283 27.324 8.95 30.107 17.125 32.138 22.824 32.668 24.312 33.959 27.954 34.025 29.387 34.049 29.903 33.893 30.796 33.68 31.267 33.444 31.786 32.961 32.581 32.481 32.893 31.571 33.484 30.658 34.057 29.518 34.035 27.331 33.993 25.681 32.081 23.538 32.017 23.1 32.004 22.563 32.234 22.14 32.344 20.539 32.761 20.003 35.809 17.036 35.977 16.766 35.992 16.481 35.869 16.222 35.803 15.959 35.736 15.659 35.7 15.411 35.587 14.125 35.004 13.153 32.676 11.824 32.303 11.432 32.193 10.944 32.027 10.537 32.014 9.206 31.971 7.833 33.027 6.655 33.526 6.295 33.679 5.873 33.726 5.492 33.811 5.158 33.887 4.781 34.033 4.438 34.032 3.309 34.029 2.379 33.466 1.486 32.853 1.043 32.548 0.619 31.783 0.37 31.308 0.137 30.867-0.027 29.934 0.003 29.436 0.104 27.753 1.428 24.126 2.035 22.416 4.113 16.568 6.251 10.733 9.609 5.481 11.251 2.913 13.717 0.256 16.93 0.004Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="17.014" cy="4.996" r="2.353" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

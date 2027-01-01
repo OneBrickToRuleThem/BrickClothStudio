@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Sail 17 x 21 Triangular (LEGO 85651, Black Pearl)
+  ID: sail-ldraw-85651-17x21-triangle
+  Category: sail
+  Size: 139.082 x 166.428 mm
+  Source: https://library.ldraw.org/library/official/parts/85651.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee, Holly-Wood, OrionP; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.3 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="139.082mm" height="166.428mm" viewBox="0 0 139.082 166.428" data-catalog-id="sail-ldraw-85651-17x21-triangle">
+  <title>Sail 17 x 21 Triangular (LEGO 85651, Black Pearl)</title>
+  <path id="outline" class="outline" d="M131.804 0C136.505 0.102 140.37 5.1 138.678 9.692 136.874 14.59 124.279 30.941 120.492 36.207 108.943 52.266 96.628 67.788 84.263 83.224 70.049 100.968 55.653 118.621 40.281 135.378 32.319 144.058 24.573 153.199 15.88 161.162 12.311 164.432 7.977 168.738 3.031 164.948-3.955 159.598 3.09 151.416 4.747 145.262 9.567 127.371 11.892 108.99 12.309 90.457 12.746 71.073 10.688 51.532 6.426 32.648 5.535 28.7 4.349 24.756 2.97 20.949 2.108 18.569 0.439 16.31 0.138 13.758-0.055 12.121 0.308 10.986 1.072 9.553 3.905 4.239 9.978 6.344 14.515 7.414 26.9 10.338 39.837 11.06 52.528 11.216 72.254 11.458 91.552 8.73 110.953 5.497 115.115 4.803 130.411-0.03 131.804 0Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="131.34" cy="7.55" r="2.654" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.34" cy="13.15" r="2.654" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="7.34" cy="158.75" r="2.654" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>

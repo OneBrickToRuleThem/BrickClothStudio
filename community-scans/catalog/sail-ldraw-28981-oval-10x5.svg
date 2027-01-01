@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brick Cloth Studio - community outline catalogue
+  Name: Fabric Oval 10 x 5 (LEGO 28981, hammock / small sail)
+  ID: sail-ldraw-28981-oval-10x5
+  Category: sail
+  Size: 79.61 x 37.078 mm
+  Source: https://library.ldraw.org/library/official/parts/28981.dat
+  Author: Philippe Hurbain [Philo]; edits by cwdee; LDraw.org Parts Library
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Retrieved: 2026-12-17
+  Modifications: Flat (unformed) LDraw geometry projected onto its plane (XZ), converted LDU -> mm (1 LDU = 0.4 mm); rotated 0 deg so the attachment edge is at the top; outline traced from a 40 px/mm raster of the faces and simplified (tolerance 0.03 mm); facets smoothed into cubic Bezier curves (tools/catalog/smooth.mjs: corners > 40 deg kept sharp, fit tolerance 0.159 mm); near-circular holes replaced by fitted circles
+  LEGO(R) is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="79.61mm" height="37.078mm" viewBox="0 0 79.61 37.078" data-catalog-id="sail-ldraw-28981-oval-10x5">
+  <title>Fabric Oval 10 x 5 (LEGO 28981, hammock / small sail)</title>
+  <path id="outline" class="outline" d="M77.82 17.136L77.814 18.429 68.705 18.445C68.598 18.212 68.629 18.177 68.484 17.963 67.926 17.136 66.609 17.527 66.613 18.537 66.617 19.398 67.678 19.913 68.32 19.304 68.525 19.109 68.592 18.868 68.705 18.62L77.801 18.623 77.82 19.929C79.18 21.372 79.789 22.245 79.564 24.351 79.504 24.919 79.554 25.647 79.282 26.162 77.42 29.688 68.938 32.042 65.289 33.175 49.21 38.161 31.808 38.456 15.658 33.579 11.563 32.343 2.626 30.026 0.357 26.226 0.024 25.669 0.05 24.795 0.015 24.162-0.098 22.144 0.415 21.361 1.739 19.979L1.783 18.623 10.939 18.662C11.037 18.894 10.997 18.927 11.139 19.14 11.693 19.965 12.984 19.503 12.98 18.54 12.976 17.577 11.712 17.099 11.147 17.931 11.003 18.144 11.041 18.171 10.939 18.404L1.77 18.429 1.764 17.136C0.389 15.675-0.167 14.819 0.043 12.703 0.1 12.127 0.04 11.406 0.327 10.888 2.381 7.174 11.672 4.66 15.609 3.489 31.784-1.331 49.171-1.127 65.269 3.886 69.075 5.071 77.216 7.293 79.27 10.906 79.56 11.417 79.506 12.143 79.565 12.713 79.785 14.821 79.183 15.691 77.82 17.135Z" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="6.48" cy="13.02" r="2.536" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="73.117" cy="13.02" r="2.536" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="6.48" cy="24.058" r="2.536" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+  <circle class="hole" cx="73.117" cy="24.058" r="2.536" fill="none" stroke="#ff0000" stroke-width="0.1"/>
+</svg>
