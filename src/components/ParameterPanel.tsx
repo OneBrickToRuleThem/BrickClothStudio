@@ -7,8 +7,10 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { useEditorStore } from '../store/editor';
 import { HOLE_STANDARDS, DEFAULT_HOLE_TYPE, SAIL_HOLE_STANDARDS, LEGO_GRID_SIZE } from '../utils/constants';
 import { EDGE_STYLE_NAMES } from '../geometry/edgeStyles';
+import { getDimensionRange, SAIL_MIN_STUDS, SAIL_MAX_STUDS } from '../utils/dimensions';
 
 const LDU_PER_MM = 2.5; // 1 LDU = 0.4mm
+
 
 type MeasurementUnit = 'mm' | 'studs' | 'ldu' | 'plates' | 'inches';
 const UNIT_LABELS: Record<MeasurementUnit, string> = {
@@ -133,8 +135,7 @@ export default function ParameterPanel() {
             <DimensionSlider
               label="Length"
               unit={measureUnit}
-              min={elementType === 'flag' ? 15 : 20}
-              max={elementType === 'flag' ? 160 : elementType === 'mantle' ? 60 : 80}
+              {...getDimensionRange(elementType, templateVariant, 'length')}
               value={parameters.length as number}
               onChange={(value) => {
                 const oldLen = parameters.length as number;
@@ -148,8 +149,7 @@ export default function ParameterPanel() {
             <DimensionSlider
               label="Width"
               unit={measureUnit}
-              min={elementType === 'flag' ? 10 : 20}
-              max={elementType === 'flag' ? 60 : elementType === 'mantle' ? 60 : 80}
+              {...getDimensionRange(elementType, templateVariant, 'width')}
               value={parameters.width as number}
               onChange={(value) => {
                 const oldW = parameters.width as number;
@@ -928,6 +928,9 @@ function SailParameterPanel({ parameters, setParameter }: {
   const isPolygon = templateVariant === 'polygon-sail';
   const holeType = (parameters.sailHoleType as string) || 'grommet';
   const edgeStyles = EDGE_STYLE_NAMES;
+  // Grommet insets can go anywhere inside the sail (matches drag clamping in PreviewCanvas)
+  const insetMaxX = Math.max(2, ((parameters.width as number) || 60) - 2);
+  const insetMaxY = Math.max(2, ((parameters.length as number) || 60) - 2);
 
   return (
     <>
@@ -938,23 +941,17 @@ function SailParameterPanel({ parameters, setParameter }: {
         <div className="grid grid-cols-2 gap-x-3 gap-y-1 mt-1 text-xs">
           <div>
             <label className="text-gray-600">Width (studs)</label>
-            <input type="number" min={1} max={32} step={1}
+            <NumberField min={SAIL_MIN_STUDS} max={SAIL_MAX_STUDS} step={1} decimals={0}
               className="w-full border rounded px-2 py-1 text-xs"
               value={Math.round((parameters.width as number) / LEGO_GRID_SIZE)}
-              onChange={(e) => {
-                const studs = Math.max(1, parseInt(e.target.value) || 1);
-                setParameter('width', studs * LEGO_GRID_SIZE);
-              }} />
+              onCommit={(studs) => setParameter('width', Math.round(studs) * LEGO_GRID_SIZE)} />
           </div>
           <div>
             <label className="text-gray-600">Length (studs)</label>
-            <input type="number" min={1} max={32} step={1}
+            <NumberField min={SAIL_MIN_STUDS} max={SAIL_MAX_STUDS} step={1} decimals={0}
               className="w-full border rounded px-2 py-1 text-xs"
               value={Math.round((parameters.length as number) / LEGO_GRID_SIZE)}
-              onChange={(e) => {
-                const studs = Math.max(1, parseInt(e.target.value) || 1);
-                setParameter('length', studs * LEGO_GRID_SIZE);
-              }} />
+              onCommit={(studs) => setParameter('length', Math.round(studs) * LEGO_GRID_SIZE)} />
           </div>
         </div>
         <p className="text-[10px] text-gray-400 mt-1">{(parameters.width as number)}×{(parameters.length as number)}mm</p>
@@ -974,7 +971,7 @@ function SailParameterPanel({ parameters, setParameter }: {
                 setParameter('sailPolygonGrommetPositions', '[]');
               }} />
             <ParameterSlider label="Grommet inset (mm)" name="sailPolygonInset"
-              min={1} max={20} step={0.5}
+              min={1} max={Math.max(4, Math.floor(Math.min((parameters.width as number) || 60, (parameters.length as number) || 60) / 2))} step={0.5}
               value={(parameters.sailPolygonInset as number) ?? 4}
               onChange={(v) => {
                 setParameter('sailPolygonInset', v);
@@ -1342,53 +1339,37 @@ function SailParameterPanel({ parameters, setParameter }: {
             <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-xs">
               <div>
                 <label className="text-gray-600">TL inset X</label>
-                <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                  value={parameters.sailGrommetTLx as number || 4}
-                  onChange={(e) => setParameter('sailGrommetTLx', parseFloat(e.target.value) || 4)} />
+                <NumberField min={2} max={insetMaxX} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                  value={parameters.sailGrommetTLx as number || 4}                  onCommit={(v) => setParameter('sailGrommetTLx', v)} />
               </div>
               <div>
                 <label className="text-gray-600">TL inset Y</label>
-                <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                  value={parameters.sailGrommetTLy as number || 4}
-                  onChange={(e) => setParameter('sailGrommetTLy', parseFloat(e.target.value) || 4)} />
+                <NumberField min={2} max={insetMaxY} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                  value={parameters.sailGrommetTLy as number || 4}                  onCommit={(v) => setParameter('sailGrommetTLy', v)} />
               </div>
               {isSquare && <>
                 <div>
                   <label className="text-gray-600">TR inset X</label>
-                  <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                    value={parameters.sailGrommetTRx as number || 4}
-                    onChange={(e) => setParameter('sailGrommetTRx', parseFloat(e.target.value) || 4)} />
+                  <NumberField min={2} max={insetMaxX} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                    value={parameters.sailGrommetTRx as number || 4}                    onCommit={(v) => setParameter('sailGrommetTRx', v)} />
                 </div>
                 <div>
                   <label className="text-gray-600">TR inset Y</label>
-                  <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                    value={parameters.sailGrommetTRy as number || 4}
-                    onChange={(e) => setParameter('sailGrommetTRy', parseFloat(e.target.value) || 4)} />
+                  <NumberField min={2} max={insetMaxY} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                    value={parameters.sailGrommetTRy as number || 4}                    onCommit={(v) => setParameter('sailGrommetTRy', v)} />
                 </div>
               </>}
               <div>
                 <label className="text-gray-600">BL inset X</label>
-                <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                  value={parameters.sailGrommetBLx as number || 4}
-                  onChange={(e) => setParameter('sailGrommetBLx', parseFloat(e.target.value) || 4)} />
+                <NumberField min={2} max={insetMaxX} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                  value={parameters.sailGrommetBLx as number || 4}                  onCommit={(v) => setParameter('sailGrommetBLx', v)} />
               </div>
               <div>
                 <label className="text-gray-600">BL inset Y</label>
-                <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                  value={parameters.sailGrommetBLy as number || 4}
-                  onChange={(e) => setParameter('sailGrommetBLy', parseFloat(e.target.value) || 4)} />
+                <NumberField min={2} max={insetMaxY} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                  value={parameters.sailGrommetBLy as number || 4}                  onCommit={(v) => setParameter('sailGrommetBLy', v)} />
               </div>
               <div>
                 <label className="text-gray-600">BR inset X</label>
-                <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                  value={parameters.sailGrommetBRx as number || 4}
-                  onChange={(e) => setParameter('sailGrommetBRx', parseFloat(e.target.value) || 4)} />
+                <NumberField min={2} max={insetMaxX} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                  value={parameters.sailGrommetBRx as number || 4}                  onCommit={(v) => setParameter('sailGrommetBRx', v)} />
               </div>
               <div>
                 <label className="text-gray-600">BR inset Y</label>
-                <input type="number" min={2} max={20} step={0.5} className="w-full border rounded px-1 py-0.5 text-xs"
-                  value={parameters.sailGrommetBRy as number || 4}
-                  onChange={(e) => setParameter('sailGrommetBRy', parseFloat(e.target.value) || 4)} />
+                <NumberField min={2} max={insetMaxY} step={0.5} decimals={1} className="w-full border rounded px-1 py-0.5 text-xs"                  value={parameters.sailGrommetBRy as number || 4}                  onCommit={(v) => setParameter('sailGrommetBRy', v)} />
               </div>
             </div>
           </div>
@@ -2617,16 +2598,13 @@ function ParameterSlider({
     <div className="form-group">
       <label className="form-label flex justify-between items-center text-xs">
         <span>{label}</span>
-        <input
-          type="number"
+        <NumberField
           min={min}
           max={max}
           step={step}
-          value={value.toFixed(decimals)}
-          onChange={(e) => {
-            const v = parseFloat(e.target.value);
-            if (!isNaN(v)) onChange(Math.min(max, Math.max(min, v)));
-          }}
+          decimals={decimals}
+          value={value}
+          onCommit={onChange}
           className="font-mono bg-gray-100 px-2 py-0.5 rounded w-16 text-right text-xs border border-gray-300 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
         />
       </label>
@@ -2668,18 +2646,15 @@ function DimensionSlider({
     <div className="form-group">
       <label className="form-label flex justify-between items-center text-xs">
         <span>{label} ({unitLabel})</span>
-        <input
-          type="number"
-          min={(min * factor).toFixed(decimals)}
-          max={(max * factor).toFixed(decimals)}
+        <NumberField
+          min={min * factor}
+          max={max * factor}
           step={unit === 'mm' ? 0.5 : unit === 'ldu' ? 1 : unit === 'inches' ? 0.01 : 0.1}
-          value={displayVal.toFixed(decimals)}
-          onChange={(e) => {
-            const v = parseFloat(e.target.value);
-            if (!isNaN(v)) {
-              const mm = v / factor;
-              onChange(Math.min(max, Math.max(min, Math.round(mm * 2) / 2)));
-            }
+          decimals={decimals}
+          value={displayVal}
+          onCommit={(v) => {
+            const mm = Math.round((v / factor) * 2) / 2;
+            onChange(Math.min(max, Math.max(min, mm)));
           }}
           className="font-mono bg-gray-100 px-2 py-0.5 rounded w-20 text-right text-xs border border-gray-300 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
         />
@@ -2694,5 +2669,71 @@ function DimensionSlider({
         className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer"
       />
     </div>
+  );
+}
+
+/**
+ * Numeric text input that lets the user type freely.
+ *
+ * Previously inputs clamped on every keystroke, so typing "45" into a field
+ * with min=20 turned the first "4" into "20" and you could never get past it.
+ * Now we keep a local draft string while focused, push valid in-range values
+ * live, and only clamp/normalise on blur or Enter.
+ */
+function NumberField({
+  value,
+  min,
+  max,
+  step = 1,
+  decimals = 0,
+  onCommit,
+  className,
+}: {
+  value: number;
+  min: number;
+  max: number;
+  step?: number;
+  decimals?: number;
+  onCommit: (value: number) => void;
+  className?: string;
+}) {
+  const [draft, setDraft] = useState<string | null>(null);
+  const cancelRef = useRef(false);
+  const shown = draft ?? (Number.isFinite(value) ? value.toFixed(decimals) : '');
+
+  const finish = () => {
+    if (cancelRef.current) { cancelRef.current = false; setDraft(null); return; }
+    if (draft === null) return;
+    const v = parseFloat(draft);
+    if (!isNaN(v)) {
+      const clamped = Math.min(max, Math.max(min, v));
+      if (clamped !== value) onCommit(clamped);
+    }
+    setDraft(null);
+  };
+
+  return (
+    <input
+      type="number"
+      inputMode="decimal"
+      min={min}
+      max={max}
+      step={step}
+      value={shown}
+      onChange={(e) => {
+        const raw = e.target.value;
+        setDraft(raw);
+        const v = parseFloat(raw);
+        // Live-update the preview only when the value is already valid;
+        // partial entries (e.g. "4" on the way to "45") wait for blur/Enter.
+        if (!isNaN(v) && v >= min && v <= max) onCommit(v);
+      }}
+      onBlur={finish}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter') (e.target as HTMLInputElement).blur();
+        if (e.key === 'Escape') { cancelRef.current = true; (e.target as HTMLInputElement).blur(); }
+      }}
+      className={className}
+    />
   );
 }
